@@ -3809,6 +3809,7 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">🟢 06-12 22:00 <b>O'Higgins v Coquimbo Unido</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Primera División (82.5 −2.3)</td><td>— under +1%</td><td>U3.75 71.7% +1.1%<br>buy≥1.30 (+0.8% margin) · floor −6.3</td></tr></table>
 <table align="left"><tr><th align="left">🟢 06-12 22:00 <b>Universidad de Chile v Union La Calera</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Primera División (82.5 −2.3)</td><td>O1.5 79.4% +3.6%<br>buy≥1.34 (+6.4% margin)</td><td><b>Union La Calera U1.5</b> 75.4% +7.7%<br>buy≥1.38 (+4.2% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · DNB1 77.3% +16.1% · buy≥1.36 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">🟢 06-12 22:00 <b>Universidad de Concepción v Universidad Católica (CHI)</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Primera División (82.5 −2.3)</td><td>— under +1%</td><td><b>Universidad Católica (CHI) O0.5</b> 81.3% +12.5%<br>buy≥1.33 (+7.9% margin) · team</td></tr></table>
+<table align="left"><tr><th align="left">🟢 07-12 14:40 <b>Abha Club v Al-Kholood</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.7 +0.7)</td><td>U4.25 86.0% +3.8%<br>buy≥1.26 (+8.5% margin)</td><td>U3.75 72.3% +6.7%<br>buy≥1.33 (+4.0% margin) · floor −2.7</td></tr></table>
 
 <br clear="all">
 
@@ -4102,6 +4103,7 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">🔵 06-12 22:00 <b>O'Higgins v Coquimbo Unido</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Primera División (82.5 −2.3)</td><td>U4.25 86.5% <b>+0.8%</b><br>buy≥1.24 (+6.1% margin)</td><td>U3.75 71.7% +1.1%<br>buy≥1.30 (+0.8% margin) · floor −6.3</td></tr></table>
 <table align="left"><tr><th align="left">🔵 06-12 22:00 <b>Universidad de Chile v Union La Calera</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Primera División (82.5 −2.3)</td><td>O1.5 79.4% +3.6%<br>buy≥1.34 (+6.4% margin)</td><td><b>Union La Calera U1.5</b> 75.4% +7.7%<br>buy≥1.38 (+4.2% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · DNB1 77.3% +16.1% · buy≥1.36 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">🔵 06-12 22:00 <b>Universidad de Concepción v Universidad Católica (CHI)</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Primera División (82.5 −2.3)</td><td>U4.25 86.6% <b>+0.9%</b><br>buy≥1.24 (+6.2% margin)</td><td><b>Universidad Católica (CHI) O0.5</b> 81.3% +12.5%<br>buy≥1.33 (+7.9% margin) · team</td></tr></table>
+<table align="left"><tr><th align="left">🔵 07-12 14:40 <b>Abha Club v Al-Kholood</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.7 +0.7)</td><td>U4.25 86.0% +3.8%<br>buy≥1.26 (+8.5% margin)</td><td>U3.75 72.3% +6.7%<br>buy≥1.33 (+4.0% margin) · floor −2.7</td></tr></table>
 
 <br clear="all">
 
