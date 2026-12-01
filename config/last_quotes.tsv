@@ -5407,13 +5407,13 @@
 2026-12-04	Annecy FC v Stade Lavallois	1	O1.5	1.26	LeoVegas (SE)	1.26 LeoVegas (SE)|1.26 Unibet (SE)|1.26 Unibet (NL)
 2026-12-04	Annecy FC v Stade Lavallois	3	12	1.30	Pinnacle	1.30 Pinnacle|1.30 Coolbet|1.29 BetOnline.ag
 2026-12-04	Arminia Bielefeld v Dynamo Dresden	1	O1.5	1.34	BetOnline.ag	1.34 BetOnline.ag|1.28 Pinnacle|1.21 TOTO
-2026-12-04	Arminia Bielefeld v Dynamo Dresden	3	12	1.27	BetOnline.ag	1.27 BetOnline.ag|1.26 Pinnacle|1.26 Coolbet
+2026-12-04	Arminia Bielefeld v Dynamo Dresden	3	12	1.27	BetOnline.ag	1.27 BetOnline.ag|1.26 Unibet (SE)|1.26 Unibet (NL)
 2026-12-04	Bayern Munich v SC Paderborn	1	O1.5	1.10	Pinnacle	1.10 Pinnacle|1.09 BetOnline.ag|1.08 1xBet
 2026-12-04	Bayern Munich v SC Paderborn	3	DNB1	1.14	Winamax (FR)	1.14 Winamax (FR)|1.12 Winamax (DE)|1.12 888sport
 2026-12-04	Bologna v AS Roma	1	O1.5	1.37	Coolbet	1.37 Coolbet|1.36 BetAnything|1.31 BetOnline.ag
 2026-12-04	Bologna v AS Roma	3	12	1.29	1xBet	1.29 1xBet|1.28 Unibet (SE)|1.27 GTbets
-2026-12-04	Boulogne v Pau FC	1	O1.5	1.37	TOTO	1.37 TOTO|1.34 Coolbet|1.34 Betsson
-2026-12-04	Boulogne v Pau FC	3	12	1.35	Coolbet	1.35 Coolbet|1.33 Unibet (SE)|1.33 Unibet (NL)
+2026-12-04	Boulogne v Pau FC	1	O1.5	1.37	TOTO	1.37 TOTO|1.36 Coolbet|1.34 Betsson
+2026-12-04	Boulogne v Pau FC	3	12	1.34	Coolbet	1.34 Coolbet|1.33 Unibet (SE)|1.33 Unibet (NL)
 2026-12-04	Clermont v Metz	1	O1.5	1.26	Pinnacle	1.26 Pinnacle|1.23 Coolbet|1.22 Betsson
 2026-12-04	Clermont v Metz	3	12	1.31	Pinnacle	1.31 Pinnacle|1.31 Coolbet|1.29 1xBet
 2026-12-04	Dijon v Sochaux	1	O1.5	1.31	Pinnacle	1.31 Pinnacle|1.27 BetOnline.ag|1.22 LeoVegas (SE)
@@ -5434,7 +5434,7 @@
 2026-12-04	Molde v Viking FK	3	12	1.24	Betsson	1.24 Betsson|1.22 Coolbet|1.22 GTbets
 2026-12-04	Monterrey v Guadalajara	1	O1.5	1.30	Pinnacle	1.30 Pinnacle|1.29 Coolbet|1.28 William Hill
 2026-12-04	Neom v Al-Kholood	1	O1.5	1.25	Pinnacle	1.25 Pinnacle|1.22 Unibet (SE)|1.22 Unibet (NL)
-2026-12-04	Neom v Al-Kholood	3	DNB1	1.40	Winamax (FR)	1.40 Winamax (FR)|1.39 Winamax (DE)|1.37 Betclic (FR)
+2026-12-04	Neom v Al-Kholood	3	DNB1	1.37	William Hill	1.37 William Hill|1.37 1xBet|1.37 LeoVegas (SE)
 2026-12-04	Pisa v Sampdoria	1	O1.5	1.27	Pinnacle	1.27 Pinnacle|1.26 Coolbet|1.25 Nordic Bet
 2026-12-04	Pisa v Sampdoria	3	DNB1	1.47	Winamax (FR)	1.47 Winamax (FR)|1.46 Winamax (DE)|1.46 888sport
 2026-12-04	RKC Waalwijk v Jong AZ	1	O1.5	1.09	TOTO	1.09 TOTO|1.06 Unibet (NL)
@@ -5482,7 +5482,7 @@
 2026-12-05	Barcelona v Celta Vigo	1	O1.5	1.09	Pinnacle	1.09 Pinnacle|1.07 BetOnline.ag|1.06 1xBet
 2026-12-05	Barcelona v Celta Vigo	3	DNB1	1.08	Winamax (DE)	1.08 Winamax (DE)|1.08 Everygame|1.08 Unibet (FR)
 2026-12-05	Basaksehir v Fenerbahce	1	O1.5	1.21	BetOnline.ag	1.21 BetOnline.ag|1.15 TOTO|1.14 1xBet
-2026-12-05	Basaksehir v Fenerbahce	3	12	1.26	1xBet	1.26 1xBet|1.25 Tipico|1.25 Unibet (NL)
+2026-12-05	Basaksehir v Fenerbahce	3	12	1.26	1xBet	1.26 1xBet|1.25 Unibet (NL)|1.25 Unibet (SE)
 2026-12-05	Bayer Leverkusen v Borussia Monchengladbach	1	O1.5	1.10	Pinnacle	1.10 Pinnacle|1.10 1xBet|1.09 TOTO
 2026-12-05	Bayer Leverkusen v Borussia Monchengladbach	3	DNB1	1.17	Unibet (FR)	1.17 Unibet (FR)|1.16 Winamax (FR)|1.16 888sport
 2026-12-05	Bolton Wanderers v Blackburn Rovers	1	U4.5	1.18	TOTO	1.18 TOTO|1.16 Betsson|1.14 Nordic Bet
@@ -5626,7 +5626,7 @@
 2026-12-05	Urawa Red Diamonds v Nagoya Grampus	2	U3.75	1.45	1xBet	1.45 1xBet|1.44 William Hill|1.42 Marathon Bet
 2026-12-05	V-Varen Nagasaki v Shimizu S Pulse	1	U4.5	1.12	Pinnacle	1.12 Pinnacle|1.09 BetOnline.ag|1.08 1xBet
 2026-12-05	V-Varen Nagasaki v Shimizu S Pulse	3	DNB1	2.11	Unibet (FR)	2.11 Unibet (FR)|2.09 Betclic (FR)|2.08 888sport
-2026-12-05	Villarreal v Real Sociedad	1	O1.5	1.14	1xBet	1.14 1xBet|1.12 TOTO|1.11 Betsson
+2026-12-05	Villarreal v Real Sociedad	1	O1.5	1.14	1xBet	1.14 1xBet|1.12 TOTO|1.10 BetOnline.ag
 2026-12-05	Villarreal v Real Sociedad	3	12	1.26	1xBet	1.26 1xBet|1.24 BetOnline.ag|1.24 Pinnacle
 2026-12-05	Vålerenga v Rosenborg	1	O1.5	1.09	Pinnacle	1.09 Pinnacle|1.08 TOTO|1.07 Coolbet
 2026-12-05	Walsall v Crawley Town	1	U4.5	1.18	William Hill	1.18 William Hill|1.15 1xBet|1.15 Marathon Bet
@@ -5709,7 +5709,7 @@
 2026-12-06	Gamba Osaka v Yokohama F Marinos	1	U4.5	1.18	TOTO	1.18 TOTO|1.17 1xBet|1.14 Marathon Bet
 2026-12-06	Gamba Osaka v Yokohama F Marinos	2	U3.75	1.47	1xBet	1.47 1xBet|1.44 William Hill|1.44 Marathon Bet
 2026-12-06	Genclerbirligi SK v Eyüpspor	1	U4.5	1.15	TOTO	1.15 TOTO|1.12 1xBet|1.11 Pinnacle
-2026-12-06	Genclerbirligi SK v Eyüpspor	2	U3.75	1.36	1xBet	1.36 1xBet|1.34 Coolbet|1.34 GTbets
+2026-12-06	Genclerbirligi SK v Eyüpspor	2	U3.75	1.36	1xBet	1.36 1xBet|1.35 Coolbet|1.34 GTbets
 2026-12-06	Genclerbirligi SK v Eyüpspor	3	DNB1	1.25	Winamax (FR)	1.25 Winamax (FR)|1.24 LeoVegas (SE)|1.24 Winamax (DE)
 2026-12-06	Genoa v Torino	1	U4.5	1.11	Pinnacle	1.11 Pinnacle|1.09 BetAnything|1.09 1xBet
 2026-12-06	Getafe v Valencia	1	U3.5	1.17	1xBet	1.17 1xBet|1.15 William Hill|1.15 TOTO
@@ -5817,8 +5817,14 @@
 2026-12-07	Wisła Płock v Śląsk Wrocław	1	U4.5	1.20	TOTO	1.20 TOTO|1.15 1xBet|1.15 Marathon Bet
 2026-12-07	Wisła Płock v Śląsk Wrocław	2	U3.75	1.46	1xBet	1.46 1xBet|1.46 Marathon Bet|1.43 Betsson
 2026-12-07	Wisła Płock v Śląsk Wrocław	3	1X	1.27	Pinnacle	1.27 Pinnacle|1.25 Coolbet|1.25 1xBet
+2026-12-08	AEK Athens v Galatasaray	1	O1.5	1.22	Coolbet	1.22 Coolbet|1.17 1xBet|1.16 Nordic Bet
+2026-12-08	AEK Athens v Galatasaray	2	U4.5	1.33	Pinnacle	1.33 Pinnacle|1.29 1xBet|1.26 Unibet (SE)
 2026-12-08	Ascoli v Juve Stabia	1	U3.5	1.27	Unibet (NL)	1.27 Unibet (NL)|1.27 LeoVegas (SE)|1.27 Unibet (SE)
 2026-12-08	Ascoli v Juve Stabia	3	DNB1	1.57	Winamax (FR)	1.57 Winamax (FR)|1.57 Winamax (DE)|1.55 1xBet
+2026-12-08	Aston Villa v Paris Saint Germain	1	O1.5	1.15	1xBet	1.15 1xBet|1.12 Betsson|1.11 Nordic Bet
+2026-12-08	Aston Villa v Paris Saint Germain	2	U4.5	1.39	Pinnacle	1.39 Pinnacle|1.35 1xBet|1.33 LeoVegas (SE)
+2026-12-08	Barcelona v Manchester City	1	O1.5	1.08	Pinnacle	1.08 Pinnacle|1.07 1xBet|1.07 Coolbet
+2026-12-08	Barcelona v Manchester City	2	U4.5	1.67	1xBet	1.67 1xBet|1.65 LeoVegas (SE)|1.65 Unibet (SE)
 2026-12-08	Benevento v Padova	1	O1.5	1.21	Unibet (NL)	1.21 Unibet (NL)|1.21 Unibet (SE)|1.21 LeoVegas (SE)
 2026-12-08	Benevento v Padova	3	DNB1	1.40	Winamax (FR)	1.40 Winamax (FR)|1.39 Winamax (DE)|1.38 1xBet
 2026-12-08	Birmingham City v Watford	1	U4.5	1.13	Unibet (NL)	1.13 Unibet (NL)|1.13 LeoVegas (SE)|1.13 Unibet (SE)
@@ -5827,8 +5833,10 @@
 2026-12-08	Blackburn Rovers v Norwich City	3	12	1.31	LeoVegas (SE)	1.31 LeoVegas (SE)|1.27 Unibet (SE)|1.24 Unibet (NL)
 2026-12-08	Carrarese v Pisa	1	U3.5	1.37	William Hill	1.37 William Hill|1.36 1xBet|1.36 Marathon Bet
 2026-12-08	Carrarese v Pisa	3	12	1.30	Unibet (SE)	1.30 Unibet (SE)|1.30 Unibet (NL)|1.29 Coolbet
+2026-12-08	Manchester United v RB Leipzig	1	O1.5	1.10	1xBet	1.10 1xBet|1.08 Betsson|1.08 Nordic Bet
 2026-12-08	Millwall v Sheffield United	1	O1.5	1.21	Unibet (SE)	1.21 Unibet (SE)|1.21 Unibet (NL)|1.21 LeoVegas (SE)
 2026-12-08	Millwall v Sheffield United	3	12	1.34	LeoVegas (SE)	1.34 LeoVegas (SE)|1.28 Unibet (SE)|1.26 Unibet (NL)
+2026-12-08	Napoli v Club Brugge	1	O1.5	1.14	1xBet	1.14 1xBet|1.11 Betsson|1.11 Marathon Bet
 2026-12-08	Queens Park Rangers v Wolverhampton Wanderers	1	O1.5	1.22	Unibet (SE)	1.22 Unibet (SE)|1.22 LeoVegas (SE)|1.22 Unibet (NL)
 2026-12-08	Queens Park Rangers v Wolverhampton Wanderers	3	12	1.33	LeoVegas (SE)	1.33 LeoVegas (SE)|1.29 Unibet (SE)|1.26 Unibet (NL)
 2026-12-08	Sampdoria v Modena	1	O1.5	1.28	William Hill	1.28 William Hill|1.27 Coolbet|1.26 LeoVegas (SE)
@@ -5837,6 +5845,8 @@
 2026-12-08	Swansea City v Bolton Wanderers	3	12	1.27	LeoVegas (SE)	1.27 LeoVegas (SE)|1.22 Unibet (SE)|1.20 Unibet (NL)
 2026-12-08	Vicenza v Mantova	1	U3.5	1.39	1xBet	1.39 1xBet|1.39 Marathon Bet|1.39 Coolbet
 2026-12-08	Vicenza v Mantova	3	12	1.30	Coolbet	1.30 Coolbet|1.30 Nordic Bet|1.30 Betsson
+2026-12-08	Viking FK v Feyenoord	1	O1.5	1.12	1xBet	1.12 1xBet|1.09 Betsson|1.09 Nordic Bet
+2026-12-08	Viking FK v Feyenoord	2	U4.5	1.42	1xBet	1.42 1xBet|1.38 Marathon Bet|1.37 Pinnacle
 2026-12-08	West Bromwich Albion v Cardiff City	1	O1.5	1.12	Unibet (SE)	1.12 Unibet (SE)|1.12 Unibet (NL)|1.12 LeoVegas (SE)
 2026-12-08	West Bromwich Albion v Cardiff City	2	O2.25	1.48	Unibet (SE)	1.48 Unibet (SE)|1.48 Unibet (NL)|1.48 LeoVegas (SE)
 2026-12-08	West Bromwich Albion v Cardiff City	3	12	1.28	LeoVegas (SE)	1.28 LeoVegas (SE)|1.23 Unibet (SE)|1.21 Unibet (NL)
