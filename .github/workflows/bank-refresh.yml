@@ -90,54 +90,61 @@ jobs:
       - run: |
           git config user.name  "tempo-guard bot"
           git config user.email "noreply@anthropic.com"
-          for try in 1 2 3; do
-            git fetch origin main
-            git reset --hard origin/main
-            cd backend
-            python scripts/ingest_board.py
-            # National-team results come from ESPN directly rather than from
-            # the board, because a confederation code is fed by several slugs
-            # and nothing else fetches them. --since 2026 re-asks only the
-            # current year, which is a handful of requests, not the 15-season
-            # history.
-            python scripts/internationals.py --write --since 2026 || echo "international refresh failed, continuing"
-            python scripts/matchbank.py --since
-            python scripts/livebands.py
-            # The two-day profile review (the bettor, 28 Sep): a declined
-            # price profile that clears the bar upward is released back to
-            # the board, a counted one that clears it downward is declined.
-            # Written before the render so the board reads the new table.
-            python scripts/profile_review.py
-            # The verdict per declining rule — tier red, live unsafe on each
-            # lane (priced included since 21 Sep), strike combo — on the
-            # board's own settled cards first, the bank beside it. Report
-            # only; livebands above is what moves the bands.
-            python scripts/declinecheck.py
-            python scripts/drift.py
-            # The tier optimizer (the bettor, 4 Oct): re-measures the tier
-            # floors and the near-tier FROM bands (on at 81%+ on 15+, off
-            # under 81%) into config/tier_params.tsv, read by the render
-            # below and by every later render, so the board stays in sync.
-            python scripts/tier_optimize.py
-            # --allow-stale: a Polish or Algerian card waiting for a hand-set
-            # score is a sweep matter, not a bank matter. Without the flag
-            # board.verify refused the render and this job died on it on
-            # 15, 17 and 19 Sep — three refreshes that never committed the
-            # bands and the bank they had just measured.
-            python scripts/board.py --allow-stale
-            cd ..
-            git add -A data/ config/live_bands.tsv config/drift.tsv \
-                       config/profile_review.tsv config/tier_params.tsv config/tier_params_log.tsv config/band_log.tsv config/league_cell_log.tsv config/play_lock.tsv config/roi_log.tsv \
-                       config/declinecheck.tsv \
-                       config/ladder_rates.tsv \
-                       config/matchbank_retro.json \
-                       config/forward_log.tsv \
-                       config/reads_cache.json README.md web/live.json
-            if git diff --cached --quiet; then
-              echo "nothing changed"; exit 0
-            fi
-            git commit -q -m "bank refresh: $(date -u '+%Y-%m-%d %H:%M') UTC" \
-              -m "board results merged into the bank; live-safety bands re-measured on the last three weeks; board re-rendered"
+          # THE WORK RUNS ONCE (3 Dec). This loop used to reset onto main
+          # and redo the whole six-minute pass on every refused push, and
+          # with the sweep pushing every couple of minutes it lost the race
+          # three times running on 29 Nov and 2 Dec — two refreshes, and the
+          # profile mover inside them, thrown away. A refused push is now
+          # answered the way every other job answers one: merge what the
+          # sweep pushed, re-render on top, push again.
+          git fetch origin main
+          git reset --hard origin/main
+          cd backend
+          python scripts/ingest_board.py
+          # National-team results come from ESPN directly rather than from
+          # the board, because a confederation code is fed by several slugs
+          # and nothing else fetches them. --since 2026 re-asks only the
+          # current year, which is a handful of requests, not the 15-season
+          # history.
+          python scripts/internationals.py --write --since 2026 || echo "international refresh failed, continuing"
+          python scripts/matchbank.py --since
+          python scripts/livebands.py
+          # The two-day profile review (the bettor, 28 Sep): a declined
+          # price profile that clears the bar upward is released back to
+          # the board, a counted one that clears it downward is declined.
+          # Written before the render so the board reads the new table.
+          python scripts/profile_review.py
+          # The verdict per declining rule — tier red, live unsafe on each
+          # lane (priced included since 21 Sep), strike combo — on the
+          # board's own settled cards first, the bank beside it. Report
+          # only; livebands above is what moves the bands.
+          python scripts/declinecheck.py
+          python scripts/drift.py
+          # The tier optimizer (the bettor, 4 Oct): re-measures the tier
+          # floors and the near-tier FROM bands (on at 81%+ on 15+, off
+          # under 81%) into config/tier_params.tsv, read by the render
+          # below and by every later render, so the board stays in sync.
+          python scripts/tier_optimize.py
+          # --allow-stale: a Polish or Algerian card waiting for a hand-set
+          # score is a sweep matter, not a bank matter. Without the flag
+          # board.verify refused the render and this job died on it on
+          # 15, 17 and 19 Sep — three refreshes that never committed the
+          # bands and the bank they had just measured.
+          python scripts/board.py --allow-stale
+          cd ..
+          git add -A data/ config/live_bands.tsv config/drift.tsv \
+                     config/profile_review.tsv config/tier_params.tsv config/tier_params_log.tsv config/band_log.tsv config/league_cell_log.tsv config/play_lock.tsv config/roi_log.tsv \
+                     config/declinecheck.tsv \
+                     config/ladder_rates.tsv \
+                     config/matchbank_retro.json \
+                     config/forward_log.tsv \
+                     config/reads_cache.json README.md web/live.json
+          if git diff --cached --quiet; then
+            echo "nothing changed"; exit 0
+          fi
+          git commit -q -m "bank refresh: $(date -u '+%Y-%m-%d %H:%M') UTC" \
+            -m "board results merged into the bank; live-safety bands re-measured on the last three weeks; board re-rendered"
+          for try in $(seq 1 8); do
             if git push origin HEAD:main; then
               echo "pushed on try $try"
               # index.html/matchbank.json are served from the `site`
@@ -146,6 +153,18 @@ jobs:
                 echo "::warning::site publish failed"
               exit 0
             fi
-            echo "push refused on try $try — resetting onto main and running again"
+            echo "push refused on try $try — merging what the sweep pushed"
+            git fetch origin main
+            git merge -X ours --no-edit origin/main || {
+              for f in $(git diff --name-only --diff-filter=U); do
+                git checkout --ours -- "$f" || git checkout MERGE_HEAD -- "$f"
+                git add "$f"
+              done
+              git commit -q --no-edit
+            }
+            (cd backend && python scripts/board.py --allow-stale) || true
+            git add -A config README.md web/live.json
+            git diff --cached --quiet || git commit -q -m "re-render onto the sweep's push"
+            sleep $((RANDOM % 20 + 5))
           done
-          echo "could not push after 3 tries"; exit 1
+          echo "could not push after 8 tries"; exit 1
