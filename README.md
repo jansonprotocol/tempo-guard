@@ -3,11 +3,11 @@
 **▶ Live board: [jansonprotocol.github.io/tempo-guard](https://jansonprotocol.github.io/tempo-guard/)** — tabs, search, live scores, updated by the jobs below.
 
 
-## CURRENT CONFIRMED HITRATE: 85.1%
+## CURRENT CONFIRMED HITRATE: 84.9%
 
     lane                        Tip 1              Tip 2
-    all matches            1209 / 1421  85.1%    772 / 1113  69.4%
-    played lanes  >+1%     403 / 481  83.8%    766 / 1103  69.4%
+    all matches            1378 / 1624  84.9%    899 / 1299  69.2%
+    played lanes  >+1%     533 / 630  84.6%    893 / 1289  69.3%
     placed bets            281 / 361  77.8%    ROI -0.4%
 
 **All matches** is the engine: every fixture priced, bet or not. **Played lanes** is the same count over the lanes with real edge — what was buyable, tracked in its own block below. **Placed bets** is the book. Rendered by `python scripts/board.py` from `config/fixtures.tsv`, never typed · over/under markets only · live tips, not backtests
@@ -121,7 +121,7 @@ that premium the book is keeping the insurance money.
 > [!TIP]
 > The block the bankroll follows: every lane carrying an edge above **+1%**, Tip 1 and Tip 2 alike. A tip at zero edge is the base rate wearing a probability — measured over 7,576 tips, lanes under +1% stated edge returned +0.3 points of real edge against +1.7 to +4.3 for everything above. A cell below the threshold says so instead of hiding; the counter counts lanes, not cards.
 
-**Playable — 1169 / 1584   ·   73.8%**   ·   **Tip 1 — 403 / 481   ·   83.8%**   ·   **Tip 2 — 766 / 1103   ·   69.4%**
+**Playable — 1426 / 1919   ·   74.3%**   ·   **Tip 1 — 533 / 630   ·   84.6%**   ·   **Tip 2 — 893 / 1289   ·   69.3%**
 
 <table align="left"><tr><th align="left">✅ 0-0 · 02-09 00:30 <b>Londrina v Juventude</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Brasileirão Série B (83.6 −3.6)</td><td>— under +1%</td><td>✅ <b>Londrina U1.5</b> 75.0% +13.3%<br>buy≥1.39 (+4.2% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">✅ 2-0 · 02-09 12:00 <b>Cerezo Osaka v Kashiwa</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (90.6 +2.0)</td><td>— under +1%</td><td>✅ O1.75 78.1% +5.6%<br>buy≥1.39 (+4.3% margin) · floor −3.9</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ 12 75.9% +2.5% · buy≥1.38 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
@@ -4169,7 +4169,7 @@ that premium the book is keeping the insurance money.
 
 ## ⚪ Completed FUTURE match bettips
 
-**Tip 1 — 1209 / 1421   ·   85.1%**   ·   **Tip 2 — 772 / 1113   ·   69.4%**
+**Tip 1 — 1378 / 1624   ·   84.9%**   ·   **Tip 2 — 899 / 1299   ·   69.2%**
 
 <table align="left"><tr><th align="left">✅ 0-0 · 02-09 00:30 <b>Londrina v Juventude</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Brasileirão Série B (83.6 −3.6)</td><td>U3.0 82.0% <b>+0.6%</b><br>buy≥1.33 (+3.5% margin)</td><td>✅ <b>Londrina U1.5</b> 75.0% +13.3%<br>buy≥1.39 (+4.2% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">✅ 1-2 · 02-09 03:00 <b>Fortaleza CEIF v Once Caldas</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Categoría Primera A (88.0 capped)</td><td>U4.25 86.0% <b>−5.3%</b><br>buy≥1.19 (+5.4% margin)</td><td>— none</td></tr></table>
