@@ -6,8 +6,8 @@
 ## CURRENT CONFIRMED HITRATE: 85.0%
 
     lane                        Tip 1              Tip 2
-    all matches            1618 / 1904  85.0%    1067 / 1509  70.7%
-    played lanes  >+1%     577 / 683  84.5%    1060 / 1499  70.7%
+    all matches            1619 / 1905  85.0%    1067 / 1510  70.7%
+    played lanes  >+1%     577 / 683  84.5%    1060 / 1500  70.7%
     placed bets            281 / 361  77.8%    ROI -0.4%
 
 **All matches** is the engine: every fixture priced, bet or not. **Played lanes** is the same count over the lanes with real edge — what was buyable, tracked in its own block below. **Placed bets** is the book. Rendered by `python scripts/board.py` from `config/fixtures.tsv`, never typed · over/under markets only · live tips, not backtests
@@ -121,7 +121,7 @@ that premium the book is keeping the insurance money.
 > [!TIP]
 > The block the bankroll follows: every lane carrying an edge above **+1%**, Tip 1 and Tip 2 alike. A tip at zero edge is the base rate wearing a probability — measured over 7,576 tips, lanes under +1% stated edge returned +0.3 points of real edge against +1.7 to +4.3 for everything above. A cell below the threshold says so instead of hiding; the counter counts lanes, not cards.
 
-**Playable — 1637 / 2182   ·   75.0%**   ·   **Tip 1 — 577 / 683   ·   84.5%**   ·   **Tip 2 — 1060 / 1499   ·   70.7%**
+**Playable — 1637 / 2183   ·   75.0%**   ·   **Tip 1 — 577 / 683   ·   84.5%**   ·   **Tip 2 — 1060 / 1500   ·   70.7%**
 
 <table align="left"><tr><th align="left">✅ 0-0 · 02-09 00:30 <b>Londrina v Juventude</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Brasileirão Série B (83.6 −3.7)</td><td>— under +1%</td><td>✅ <b>Londrina U1.5</b> 75.0% +13.3%<br>buy≥1.39 (+4.2% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">✅ 2-0 · 02-09 12:00 <b>Cerezo Osaka v Kashiwa</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (90.7 +2.1)</td><td>— under +1%</td><td>✅ O1.75 78.1% +5.6%<br>buy≥1.39 (+4.3% margin) · floor −3.9</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ 12 75.9% +2.5% · buy≥1.38 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
@@ -3616,7 +3616,7 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">✅ 1-0 · 03-12 01:30 <b>Grêmio v Mirassol</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Brasileirão (75.8 −5.5)</td><td>U3.0 79.6% +4.7%<br>buy≥1.47 (+9.4% margin)</td><td>✅ U2.75 59.2% +5.8%<br>buy≥1.56 (+3.1% margin) · floor −15.8</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ DNB1 68.9% +2.8% · buy≥1.52 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">✅ 3-0 · 03-12 01:30 <b>Vasco da Gama v Vitoria</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Brasileirão (75.8 −5.5)</td><td>— under +1%</td><td>✅ O1.75 74.8% +2.8%<br>buy≥1.46 (+4.2% margin) · floor −0.2</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ 12 76.1% +2.4% · buy≥1.38 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">❌ 1-0 · 03-12 02:00 <b>St. Louis City SC v Los Angeles FC</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Major League Soccer (86.2 +6.0)</td><td>— under +1%</td><td>❌ <b>St. Louis City SC O1.5</b> 63.0% +10.3%<br>buy≥1.64 (+3.4% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ DNB1 75.4% +15.3% · buy≥1.39 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
-<table align="left"><tr><th align="left">🔴 LIVE 90'+14' 3-1 <b>San Jose Earthquakes v Houston Dynamo</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Major League Soccer (86.2 +6.0)</td><td>— under +1%</td><td>U3.75 63.2% +1.3%<br>buy≥1.45 (+0.2% margin) · floor −11.8 · <i>half gone</i></td></tr></table>
+<table align="left"><tr><th align="left">✅ 3-1 · 03-12 04:00 <b>San Jose Earthquakes v Houston Dynamo</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Major League Soccer (86.2 +6.0)</td><td>— under +1%</td><td>❌ U3.75 63.2% +1.3%<br>buy≥1.45 (+0.2% margin) · floor −11.8</td></tr></table>
 <table align="left"><tr><th align="left">🟢 03-12 15:40 <b>Al-Shabab v Al-Ettifaq</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.7 +0.7)</td><td>O1.5 82.1% +2.6%<br>buy≥1.25 (+2.5% margin)</td><td><b>Al-Shabab O0.5</b> 83.6% +5.8%<br>buy≥1.28 (+7.0% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">🟢 03-12 15:45 <b>Al-Taawoun v Abha Club</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.7 +0.7)</td><td>U3.0 80.5% +14.8%<br>buy≥1.38 (+4.5% margin)</td><td><b>Al-Taawoun U1.5</b> 71.7% +16.6%<br>buy≥1.45 (+4.0% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">🟢 03-12 18:30 <b>Al-Hilal v Diriyah Club</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.7 +0.7)</td><td>O1.5 83.0% +3.5%<br>buy≥1.24 (+3.2% margin)</td><td><b>Al-Hilal O1.5</b> 61.3% +16.4%<br>buy≥1.69 (+3.3% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · DNB1 82.4% +27.0% · buy≥1.27 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
@@ -3878,7 +3878,6 @@ that premium the book is keeping the insurance money.
 
 <table align="left"><tr><th align="left">🔵 01-12 20:45 <b>Tranmere Rovers v Salford City</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>League Two (85.4 −1.2)</td><td>U4.25 85.2% <b>−2.1%</b><br>buy≥1.24 (+4.0% margin)</td><td>O1.75 76.4% +2.5%<br>buy≥1.38 (+1.0% margin) · floor −1.6</td></tr></table>
 <table align="left"><tr><th align="left">🔵 02-12 01:00 <b>Monterrey v Guadalajara</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Liga MX (80.5 capped)</td><td>O1.5 0.0% <b>−96.7%</b><br>buy≥0.04 (−100.0% margin)</td><td><b>Guadalajara O0.5</b> 81.6% +11.2%<br>buy≥1.33 (+8.4% margin) · team</td></tr></table>
-<table align="left"><tr><th align="left">🔴 LIVE 90'+14' 3-1 <b>San Jose Earthquakes v Houston Dynamo</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Major League Soccer (86.2 +6.0)</td><td>U4.25 80.4% +1.0%<br>buy≥1.35 (+6.0% margin)<br><i>U4.25 holding · half safe · 79% · fair 1.26</i></td><td>U3.75 63.2% +1.3%<br>buy≥1.45 (+0.2% margin) · floor −11.8 · <i>half gone</i></td></tr></table>
 <table align="left"><tr><th align="left">🔵 03-12 15:40 <b>Al-Shabab v Al-Ettifaq</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.7 +0.7)</td><td>O1.5 82.1% +2.6%<br>buy≥1.25 (+2.5% margin)</td><td><b>Al-Shabab O0.5</b> 83.6% +5.8%<br>buy≥1.28 (+7.0% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">🔵 03-12 15:45 <b>Al-Taawoun v Abha Club</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.7 +0.7)</td><td>U3.0 80.5% +14.8%<br>buy≥1.38 (+4.5% margin)</td><td><b>Al-Taawoun U1.5</b> 71.7% +16.6%<br>buy≥1.45 (+4.0% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">🔵 03-12 18:30 <b>Al-Hilal v Diriyah Club</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.7 +0.7)</td><td>O1.5 83.0% +3.5%<br>buy≥1.24 (+3.2% margin)</td><td><b>Al-Hilal O1.5</b> 61.3% +16.4%<br>buy≥1.69 (+3.3% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · DNB1 82.4% +27.0% · buy≥1.27 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
@@ -4164,7 +4163,7 @@ that premium the book is keeping the insurance money.
 
 ## ⚪ Completed FUTURE match bettips
 
-**Tip 1 — 1618 / 1904   ·   85.0%**   ·   **Tip 2 — 1067 / 1509   ·   70.7%**
+**Tip 1 — 1619 / 1905   ·   85.0%**   ·   **Tip 2 — 1067 / 1510   ·   70.7%**
 
 <table align="left"><tr><th align="left">✅ 0-0 · 02-09 00:30 <b>Londrina v Juventude</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Brasileirão Série B (83.6 −3.7)</td><td>U3.0 82.0% <b>+0.6%</b><br>buy≥1.33 (+3.5% margin)</td><td>✅ <b>Londrina U1.5</b> 75.0% +13.3%<br>buy≥1.39 (+4.2% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">✅ 1-2 · 02-09 03:00 <b>Fortaleza CEIF v Once Caldas</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Categoría Primera A (88.2 capped)</td><td>U4.25 86.0% <b>−5.3%</b><br>buy≥1.19 (+5.4% margin)</td><td>— none</td></tr></table>
@@ -8437,6 +8436,7 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">✅ 3-0 · 03-12 01:30 <b>Vasco da Gama v Vitoria</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Brasileirão (75.8 −5.5)</td><td>U4.25 83.0% <b>−5.6%</b><br>buy≥1.25 (+6.8% margin)</td><td>✅ O1.75 74.8% +2.8%<br>buy≥1.46 (+4.2% margin) · floor −0.2</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ 12 76.1% +2.4% · buy≥1.38 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">❌ 1-0 · 03-12 02:00 <b>St. Louis City SC v Los Angeles FC</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Major League Soccer (86.2 +6.0)</td><td>O1.5 80.6% <b>−1.3%</b><br>buy≥1.28 (+6.1% margin)</td><td>❌ <b>St. Louis City SC O1.5</b> 63.0% +10.3%<br>buy≥1.64 (+3.4% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ DNB1 75.4% +15.3% · buy≥1.39 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">✅ 1-1 · 03-12 02:30 <b>Atlético Nacional v Independiente Santa Fe</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Primera A (88.2 capped)</td><td>O1.5 0.0% <b>−59.7%</b><br>buy≥0.01 (−100.0% margin)</td><td>— none</td></tr></table>
+<table align="left"><tr><th align="left">✅ 3-1 · 03-12 04:00 <b>San Jose Earthquakes v Houston Dynamo</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Major League Soccer (86.2 +6.0)</td><td>U4.25 80.4% +1.0%<br>buy≥1.35 (+6.0% margin)</td><td>❌ U3.75 63.2% +1.3%<br>buy≥1.45 (+0.2% margin) · floor −11.8</td></tr></table>
 <table align="left"><tr><th align="left">⚪ — postponed (Postponed), off the board until the fill re-adds it · 05-12 19:00 <b>Olympiakos Piraeus v AEK Athens</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Super League (78.3 −4.6)</td><td>O1.0 82.0% <b>−10.9%</b><br>buy≥1.17 (+6.6% margin)</td><td>— none</td></tr></table>
 
 <br clear="all">
