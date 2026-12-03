@@ -38,3 +38,5 @@
 2026-11-27 16:28	floor strong watch: 1.18 -> 1.16 (86.2% on 950)
 2026-11-27 16:28	medium 6–10% over: none -> skip (67.7% on 31, -7.2%)
 2026-11-27 16:28	medium 10%+ over: skip -> none (70.5% on 44, -2.6%)
+2026-12-03 15:03	from strong watch 10%+ under: off (100.0% on 5)
+2026-12-03 15:03	move MILD 3–6% over: decline -> none (80.0% on 60, +1.3%)
