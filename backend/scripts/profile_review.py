@@ -72,7 +72,7 @@ def cards() -> list[dict]:
         if not f.settled:
             continue
         key = w.profile_of(f)
-        if not key:
+        if not key or w.review_exempt(f):
             continue
         c = w.was_called(f)
         r = c["row"]

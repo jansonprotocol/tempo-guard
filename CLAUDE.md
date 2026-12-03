@@ -362,6 +362,15 @@ and writes `move` rows to config/tier_params.tsv:
   keeps counting and comes back by itself, and a promoted cell that slips
   reverts the same way.
 
+THE OLDER PROFILE REVIEW NOW FOLLOWS THE SAME ROI RULE (3 Dec, "yes" to
+the fix). `scripts/profile_review.py` (28 Sep) declines price cells on
+feed ROI, and on 3 Dec it declined the 10%+ under cells on both sides at
+85-86% — 67 pending cards off the board, 22 of them LIVE INPLAY GOOD, and
+715 settled ones out of the record. `webapp.review_exempt`: a watch or
+live card (profile_kind "watch") is neither measured by the review nor
+moved by it. LIVE INPLAY GOOD's record went from 196 to 388 cards
+(83.8%). The review still judges the play cells and the unlabelled ones.
+
 WHICH CARDS A CELL IS MEASURED ON. Only the ones a promotion would
 actually free: a red card never (the tier says avoid — releasing a red
 profile is scripts/profile_review.py's job), and nor does a card declined
@@ -638,6 +647,15 @@ market offered, never as what he would have got.
   card's "from" price is buy guidance, not a way to change its profile.
   This replaced the same day's "a play stays a play" lock
   (config/play_lock.tsv is kept as history, no longer read).
+  AND "ALL SEVEN RATES" IS LOCKED TOO (3 Dec, "yes" to the fix). It was
+  the one reading still re-made from the bank on every render, so a
+  finished card could change profile as its league's history filled in:
+  113 settled cards moved between 23 Nov and 3 Dec, and cells shrank by
+  themselves (plain play 0–3% over went 19 → 15 when five Russian cards
+  turned all-seven). `webapp.all_seven` now keeps the first answer in
+  `config/seven_lock.tsv` (merged as a union by .gitattributes, first
+  answer wins). Cards settled before 3 Dec carry the 3 Dec reading — the
+  original one was never stored — so nothing moved the day it went in.
   ONE EXCEPTION (4 Oct): a card no book has quoted that he bets on
   pre-kickoff takes the price he paid as its first-sight stamp
   (webapp.stamp_bets, book "<book> (his bet)").

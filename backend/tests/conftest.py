@@ -27,9 +27,9 @@ import pytest
 # than rebound, because callers hold references to these objects.
 _EMPTY = ("MARKET_BAR", "LIVE_BAR", "FROM_STATS",
           "BAND_MOVES", "MOVE_STATS", "_SEVEN_DONE", "_LIVE_HIST",
-          "_FIRST", "_LOCKS")
+          "_FIRST", "_LOCKS", "_SEVEN_NEW")
 _NONE = ("_QUOTES", "_SLICES", "_LOGGED", "_FROZEN", "_REVIEW", "_BOOK",
-         "_COUNTRIES", "_LEAGUE_NAMES", "_LEAGUE_FROZEN")
+         "_COUNTRIES", "_LEAGUE_NAMES", "_LEAGUE_FROZEN", "_SEVEN_LOCK")
 
 
 @pytest.fixture(autouse=True)
@@ -67,5 +67,13 @@ def _clear_webapp_caches():
             load()
 
     reset()
-    yield
+    # A test reads the real seven-rates lock but never writes it: a render
+    # or a mover run inside a test would otherwise append to
+    # config/seven_lock.tsv answers made on a test's fake forward log.
+    real_write = w.seven_lock_write
+    w.seven_lock_write = lambda: 0
+    try:
+        yield
+    finally:
+        w.seven_lock_write = real_write
     reset()

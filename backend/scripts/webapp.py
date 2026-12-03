@@ -1228,15 +1228,66 @@ def all_seven(f, label: str | None) -> bool:
         return False
     if (key, label) in _SEVEN_DONE:
         return _SEVEN_DONE[(key, label)]
+    # LOCKED AT FIRST SIGHT (3 Dec). The seven rates are read off the bank,
+    # which grows every refresh, so the same finished card could pass the
+    # test one week and fail it the next — 113 settled cards changed
+    # profile between 23 Nov and 3 Dec that way, and cells shrank by
+    # themselves. The first answer a card gets is now kept in
+    # config/seven_lock.tsv and every later reading returns it.
+    lk = (f.kickoff.split(" ")[0], f.teams, str(label or ""))
+    lock = _seven_lock()
+    if lk in lock:
+        _SEVEN_DONE[(key, label)] = lock[lk]
+        return lock[lk]
     _SEVEN_BUSY.add(key)
     try:
         _SEVEN_DONE[(key, label)] = got = _all_seven(f, label)
+        lock[lk] = got
+        _SEVEN_NEW[lk] = got
         return got
     finally:
         _SEVEN_BUSY.discard(key)
 
 
 _SEVEN_DONE: dict = {}      # one answer per card and label per render
+SEVEN_LOCK = ROOT / "config" / "seven_lock.tsv"
+_SEVEN_LOCK = None          # (date, fixture, label) -> bool, read once
+_SEVEN_NEW: dict = {}       # locked during this run, not yet on file
+_SL_HEAD = (
+    "# Every card's \"all seven rates at 80%+\" answer, kept from the first\n"
+    "# time it was read (bettor, 4 Oct: \"everything must get locked as soon\n"
+    "# as a card comes in\"). Cards settled before 3 Dec carry the reading of\n"
+    "# 3 Dec, when the lock went in; every later card its first reading.\n"
+    "# date\tfixture\tlabel\tseven\n")
+
+
+def _seven_lock() -> dict:
+    global _SEVEN_LOCK
+    if _SEVEN_LOCK is None:
+        _SEVEN_LOCK = {}
+        if SEVEN_LOCK.exists():
+            for ln in SEVEN_LOCK.read_text().splitlines():
+                if ln.startswith("#") or not ln.strip():
+                    continue
+                q = ln.split("\t")
+                if len(q) >= 4:
+                    # first answer wins: two jobs can append the same card,
+                    # and .gitattributes merges the file as a union
+                    _SEVEN_LOCK.setdefault((q[0], q[1], q[2]), q[3] == "1")
+    return _SEVEN_LOCK
+
+
+def seven_lock_write() -> int:
+    """Append the answers locked during this run; returns how many."""
+    if not _SEVEN_NEW:
+        return 0
+    new = dict(_SEVEN_NEW)
+    _SEVEN_NEW.clear()
+    head = "" if SEVEN_LOCK.exists() else _SL_HEAD
+    with SEVEN_LOCK.open("a") as fh:
+        fh.write(head + "".join(f"{d}\t{fx}\t{lab}\t{int(v)}\n"
+                                for (d, fx, lab), v in sorted(new.items())))
+    return len(new)
 
 
 # THE TIERS (the bettor, 2 Oct), on counted cards only:
@@ -3571,9 +3622,26 @@ def update_play_locks(fixtures) -> int:
     return len(new)
 
 
+def review_exempt(f) -> bool:
+    """Is this a watch or live card, which the review leaves alone.
+
+    THE REVIEW READS FEED ROI, AND FOR THESE IT MEANS NOTHING (the bettor,
+    14 Oct: "ignore ROI in WATCH/LIVE profiles"; applied to this review on
+    3 Dec, after it declined the 10%+ under cells on both sides at 85-86%
+    and took 22 LIVE INPLAY GOOD cards off the board). A watch or live
+    card is bought in play at a price the feed never printed, so its
+    first-sight return is not his. The band mover already judges these
+    on hit rate alone; the review now neither measures them nor moves
+    them, and keeps its job on the play cells."""
+    pb = card_profile(f)
+    return bool(pb) and profile_kind(pb[0]) == "watch"
+
+
 def review_move(f) -> str | None:
     """'release' or 'decline' where the review changes this card's
     status, else None."""
+    if review_exempt(f):
+        return None
     base = _declined_base(f)
     key = profile_of(f, base)
     lab = review_label(key) if key else None
@@ -8803,6 +8871,7 @@ async function askAthena() {{
 </body></html>"""
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(page)
+    seven_lock_write()
     _check_js(page)
     print(f"web app rendered: {OUT.relative_to(OUT.parents[2])} "
           f"({len(page) // 1024}KB)")

@@ -147,7 +147,7 @@ jobs:
             # history from growing at all.
             git add -A config/fixtures.tsv README.md web/live.json \
                        config/forward_log.tsv config/reads_cache.json \
-                       config/live_log.tsv config/band_log.tsv config/league_cell_log.tsv config/play_lock.tsv config/roi_log.tsv || true
+                       config/live_log.tsv config/band_log.tsv config/league_cell_log.tsv config/seven_lock.tsv config/play_lock.tsv config/roi_log.tsv || true
             # Every pass commits — but not every commit is a deploy. The
             # page polls web/live.json from the repository between
             # deploys, so a goal or a minute goes out as a small "live

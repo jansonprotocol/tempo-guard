@@ -300,6 +300,7 @@ def main() -> None:
             "# kind\ttier\tvalue/band\tn|state\thit|n\tbreak-even|hit\tnote\n"
             "# medband\tband\tstate\tn\thit\troi\thard since\n")
     PARAMS.write_text(head + "".join("\t".join(r) + "\n" for r in rows))
+    w.seven_lock_write()
     if changes:
         new_log = not LOG.exists()
         with LOG.open("a") as fh:
