@@ -3,8 +3,14 @@
 # A fix is an alias in config/team_aliases.json where the club is stored under another
 # spelling, or nothing at all where the league has no store — then there is no history
 # to price it with and the refusal is the right answer.
-# as of 2026-12-03 04:53 UTC
+# as of 2026-12-04 05:53 UTC
 # code	fixture	why
 GRE-SL	Kalamata FC v Levadiakos	home name unresolved
 UCL	Villarreal v Sabah FK	away name unresolved
+UECL	Riga FC v Atalanta BC	home name unresolved
+UECL	FC Iberia 1999 v Red Star Belgrade	home name unresolved
+UECL	Getafe v Inter Club d'Escaldes	away name unresolved
+UECL	KF Egnatia v FK Kauno Žalgiris	home name unresolved
+UEL	Omonoia FC v Celtic	home name unresolved
+UEL	Real Sociedad v Torreense	away name unresolved
 PER-L1	TBD Home v Alianza Lima	home name unresolved
