@@ -6,8 +6,8 @@
 ## CURRENT CONFIRMED HITRATE: 84.9%
 
     lane                        Tip 1              Tip 2
-    all matches            1379 / 1625  84.9%    900 / 1300  69.2%
-    played lanes  >+1%     534 / 631  84.6%    894 / 1290  69.3%
+    all matches            1380 / 1626  84.9%    901 / 1301  69.3%
+    played lanes  >+1%     535 / 632  84.7%    895 / 1291  69.3%
     placed bets            281 / 361  77.8%    ROI -0.4%
 
 **All matches** is the engine: every fixture priced, bet or not. **Played lanes** is the same count over the lanes with real edge — what was buyable, tracked in its own block below. **Placed bets** is the book. Rendered by `python scripts/board.py` from `config/fixtures.tsv`, never typed · over/under markets only · live tips, not backtests
@@ -121,7 +121,7 @@ that premium the book is keeping the insurance money.
 > [!TIP]
 > The block the bankroll follows: every lane carrying an edge above **+1%**, Tip 1 and Tip 2 alike. A tip at zero edge is the base rate wearing a probability — measured over 7,576 tips, lanes under +1% stated edge returned +0.3 points of real edge against +1.7 to +4.3 for everything above. A cell below the threshold says so instead of hiding; the counter counts lanes, not cards.
 
-**Playable — 1428 / 1921   ·   74.3%**   ·   **Tip 1 — 534 / 631   ·   84.6%**   ·   **Tip 2 — 894 / 1290   ·   69.3%**
+**Playable — 1430 / 1923   ·   74.4%**   ·   **Tip 1 — 535 / 632   ·   84.7%**   ·   **Tip 2 — 895 / 1291   ·   69.3%**
 
 <table align="left"><tr><th align="left">✅ 0-0 · 02-09 00:30 <b>Londrina v Juventude</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Brasileirão Série B (83.6 −3.6)</td><td>— under +1%</td><td>✅ <b>Londrina U1.5</b> 75.0% +13.3%<br>buy≥1.39 (+4.2% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">✅ 2-0 · 02-09 12:00 <b>Cerezo Osaka v Kashiwa</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (90.6 +2.0)</td><td>— under +1%</td><td>✅ O1.75 78.1% +5.6%<br>buy≥1.39 (+4.3% margin) · floor −3.9</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ 12 75.9% +2.5% · buy≥1.38 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
@@ -3625,7 +3625,7 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">❌ 0-0 · 04-12 04:00 <b>Monterrey v Guadalajara</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Liga MX (80.5 capped)</td><td>— under +1%</td><td>❌ <b>Guadalajara O0.5</b> 81.6% +11.0%<br>buy≥1.33 (+8.4% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">❌ 1-0 · 04-12 10:30 <b>FC Tokyo v Kawasaki Frontale</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (90.6 +2.0)</td><td>O1.5 83.6% +10.4%<br>buy≥1.25 (+4.6% margin)</td><td>❌ <b>FC Tokyo O1.5</b> 59.6% +19.3%<br>buy≥1.73 (+3.2% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ DNB1 84.9% +29.3% · buy≥1.24 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">✅ 1-3 · 04-12 13:40 <b>Neom v Al-Kholood</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.5 +0.7)</td><td>— under +1%</td><td>❌ <b>Neom O1.5</b> 57.4% +12.6%<br>buy≥1.79 (+3.0% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · ❌ DNB1 75.9% +20.6% · buy≥1.38 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
-<table align="left"><tr><th align="left">🔴 LIVE 90'+2' 2-2 <b>Al-Khaleej v Al-Ittihad</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.5 +0.7)</td><td>O1.5 80.7% +1.3%<br>buy≥1.26 (+1.5% margin)<br><i>O1.5 holding · ✓ landed · as good as landed</i><br><i>also live: U4.5 flip 80% fair 1.26</i></td><td><b>Al-Ittihad O0.5</b> 83.7% +10.9%<br>buy≥1.28 (+7.1% margin) · team · <i>✓ landed</i></td></tr></table>
+<table align="left"><tr><th align="left">✅ 2-2 · 04-12 13:55 <b>Al-Khaleej v Al-Ittihad</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.5 +0.7)</td><td>O1.5 80.7% +1.3%<br>buy≥1.26 (+1.5% margin)</td><td>✅ <b>Al-Ittihad O0.5</b> 83.7% +10.9%<br>buy≥1.28 (+7.1% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">🟢 04-12 16:15 <b>Al-Ahli v Al-Faisaly KSA FC</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.5 +0.7)</td><td>O1.5 85.0% +5.5%<br>buy≥1.27 (+8.0% margin)</td><td><b>Al-Ahli O1.5</b> 72.0% +27.1%<br>buy≥1.44 (+4.0% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · DNB1 82.4% +27.1% · buy≥1.27 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">🟢 04-12 17:30 <b>FC Dynamo Makhachkala v Kryliya Sovetov</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Premier League (84.8 −1.5)</td><td>U3.0 79.2% +6.3%<br>buy≥1.41 (+4.4% margin)</td><td>U2.75 58.7% +7.6%<br>buy≥1.58 (+3.1% margin) · floor −19.3</td></tr></table>
 <table align="left"><tr><th align="left">🟢 04-12 18:00 <b>Wieczysta Kraków v Korona Kielce</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Ekstraklasa (80.3 −5.3)</td><td>— under +1%</td><td>U3.75 73.1% +2.7%<br>buy≥1.29 (+1.6% margin) · floor −4.9</td></tr></table>
@@ -3895,7 +3895,6 @@ that premium the book is keeping the insurance money.
 > [!NOTE]
 > Every fixture Athena has priced that has not finished, playable or not — this and the completed block are the ENGINE's record. The typed source is `config/fixtures.tsv`; grade a fixture there and re-render with `python scripts/board.py`. The numbers after each league are its **(hit gap)** over its last 200 replayed matches — read the gap before trusting a row.
 
-<table align="left"><tr><th align="left">🔴 LIVE 90'+2' 2-2 <b>Al-Khaleej v Al-Ittihad</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.5 +0.7)</td><td>O1.5 80.7% +1.3%<br>buy≥1.26 (+1.5% margin)<br><i>O1.5 holding · ✓ landed · as good as landed</i><br><i>also live: U4.5 flip 80% fair 1.26</i></td><td><b>Al-Ittihad O0.5</b> 83.7% +10.9%<br>buy≥1.28 (+7.1% margin) · team · <i>✓ landed</i></td></tr></table>
 <table align="left"><tr><th align="left">🔵 04-12 16:15 <b>Al-Ahli v Al-Faisaly KSA FC</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.5 +0.7)</td><td>O1.5 85.0% +5.5%<br>buy≥1.27 (+8.0% margin)</td><td><b>Al-Ahli O1.5</b> 72.0% +27.1%<br>buy≥1.44 (+4.0% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · DNB1 82.4% +27.1% · buy≥1.27 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">🔵 04-12 17:30 <b>FC Dynamo Makhachkala v Kryliya Sovetov</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Premier League (84.8 −1.5)</td><td>U3.0 79.2% +6.3%<br>buy≥1.41 (+4.4% margin)</td><td>U2.75 58.7% +7.6%<br>buy≥1.58 (+3.1% margin) · floor −19.3</td></tr></table>
 <table align="left"><tr><th align="left">🔵 04-12 18:00 <b>Wieczysta Kraków v Korona Kielce</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Ekstraklasa (80.3 −5.3)</td><td>U4.25 86.2% <b>+0.6%</b><br>buy≥1.24 (+7.2% margin)</td><td>U3.75 73.1% +2.7%<br>buy≥1.29 (+1.6% margin) · floor −4.9</td></tr></table>
@@ -4209,7 +4208,7 @@ that premium the book is keeping the insurance money.
 
 ## ⚪ Completed FUTURE match bettips
 
-**Tip 1 — 1379 / 1625   ·   84.9%**   ·   **Tip 2 — 900 / 1300   ·   69.2%**
+**Tip 1 — 1380 / 1626   ·   84.9%**   ·   **Tip 2 — 901 / 1301   ·   69.3%**
 
 <table align="left"><tr><th align="left">✅ 0-0 · 02-09 00:30 <b>Londrina v Juventude</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Brasileirão Série B (83.6 −3.6)</td><td>U3.0 82.0% <b>+0.6%</b><br>buy≥1.33 (+3.5% margin)</td><td>✅ <b>Londrina U1.5</b> 75.0% +13.3%<br>buy≥1.39 (+4.2% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">✅ 1-2 · 02-09 03:00 <b>Fortaleza CEIF v Once Caldas</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Categoría Primera A (88.0 capped)</td><td>U4.25 86.0% <b>−5.3%</b><br>buy≥1.19 (+5.4% margin)</td><td>— none</td></tr></table>
@@ -8493,6 +8492,7 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">❌ 0-0 · 04-12 04:00 <b>Monterrey v Guadalajara</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Liga MX (80.5 capped)</td><td>O1.5 0.0% <b>−96.7%</b><br>buy≥0.04 (−100.0% margin)</td><td>❌ <b>Guadalajara O0.5</b> 81.6% +11.0%<br>buy≥1.33 (+8.4% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">❌ 1-0 · 04-12 10:30 <b>FC Tokyo v Kawasaki Frontale</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (90.6 +2.0)</td><td>O1.5 83.6% +10.4%<br>buy≥1.25 (+4.6% margin)</td><td>❌ <b>FC Tokyo O1.5</b> 59.6% +19.3%<br>buy≥1.73 (+3.2% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ DNB1 84.9% +29.3% · buy≥1.24 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">✅ 1-3 · 04-12 13:40 <b>Neom v Al-Kholood</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.5 +0.7)</td><td>O1.5 80.2% <b>+0.7%</b><br>buy≥1.26 (+1.2% margin)</td><td>❌ <b>Neom O1.5</b> 57.4% +12.6%<br>buy≥1.79 (+3.0% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · ❌ DNB1 75.9% +20.6% · buy≥1.38 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
+<table align="left"><tr><th align="left">✅ 2-2 · 04-12 13:55 <b>Al-Khaleej v Al-Ittihad</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.5 +0.7)</td><td>O1.5 80.7% +1.3%<br>buy≥1.26 (+1.5% margin)</td><td>✅ <b>Al-Ittihad O0.5</b> 83.7% +10.9%<br>buy≥1.28 (+7.1% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">⚪ — postponed (Postponed), off the board until the fill re-adds it · 05-12 19:00 <b>Olympiakos Piraeus v AEK Athens</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Super League (78.3 −4.5)</td><td>O1.0 82.0% <b>−10.9%</b><br>buy≥1.17 (+6.6% margin)</td><td>— none</td></tr></table>
 
 <br clear="all">
