@@ -11,7 +11,7 @@
 # every INT-* code pooled under league 'INT' (source 'family'), read only
 # where the league's own row is thin, at the same floor.
 # Thresholds: safe >= 79, cautious >= 77, else unsafe.
-# written	2026-12-03
+# written	2026-12-04
 # The 'flip' rows: priced plays with that tag that also print that lane,
 # paired on the board's last 21 days — n cards where tip 1 graded and
 # that lane won or lost (a push on the lane is no bet), hit = THAT lane,
@@ -20,10 +20,10 @@
 # settled cards, red out; 'decline' under 77% on 15+ cards, else
 # 'keep', the seed under the floor. A declined combo files under Declined.
 # league	lane	band	n	hit	said	label	source
-*	athena	+1 up	14540	83.5	82.6	safe	global
-*	athena	−1..+1	6914	83.7	83.2	safe	global
+*	athena	+1 up	14536	83.5	82.6	safe	global
+*	athena	−1..+1	6913	83.7	83.2	safe	global
 *	athena	−4..−1	3684	86.3	84.4	safe	global
-*	athena	−4 down	3483	87.3	82.5	safe	global
+*	athena	−4 down	3484	87.3	82.5	safe	global
 *	watch	+1 up	972	82.6	82.1	safe	global
 *	watch	−1..+1	387	85.8	81.4	safe	global
 *	watch	−4..−1	265	86.0	84.4	safe	global
@@ -107,7 +107,7 @@ ENG-L2	athena	−4..−1	174	87.9	85.2	safe	league
 ENG-NL	athena	+1 up	581	85.4	82.9	safe	league
 ENG-NL	athena	−1..+1	162	84.6	81.3	safe	league
 ENG-NL	athena	−4..−1	5	60.0	76.1	safe	thin
-ENG-PL	athena	+1 up	308	86.7	84.3	safe	league
+ENG-PL	athena	+1 up	309	86.7	84.3	safe	league
 ENG-PL	athena	−1..+1	69	88.4	81.4	safe	league
 ENG-PL	athena	−4..−1	6	33.3	78.9	safe	thin
 ENG-PL	watch	+1 up	147	83.7	83.7	safe	league
@@ -234,7 +234,7 @@ MAR-BP	athena	−4 down	89	94.4	86.0	safe	league
 MEX-LMX	athena	+1 up	9	88.9	84.4	safe	thin
 MEX-LMX	athena	−1..+1	224	79.5	80.8	safe	league
 MEX-LMX	athena	−4..−1	409	80.7	82.9	safe	league
-MEX-LMX	athena	−4 down	17	88.2	47.8	safe	thin
+MEX-LMX	athena	−4 down	18	83.3	45.1	safe	thin
 MLS	athena	+1 up	131	86.3	81.3	safe	league
 MLS	athena	−1..+1	436	79.4	80.4	safe	league
 MLS	athena	−4..−1	233	78.1	80.5	cautious	league
@@ -287,8 +287,8 @@ RSA-PL	athena	−4 down	57	93.0	89.6	safe	league
 RUS-PL	athena	+1 up	138	84.1	79.9	safe	league
 RUS-PL	athena	−1..+1	205	87.8	86.8	safe	league
 RUS-PL	athena	−4..−1	66	84.8	85.0	safe	league
-SAU-PL	athena	+1 up	497	85.7	83.7	safe	league
-SAU-PL	athena	−1..+1	95	82.1	81.1	safe	league
+SAU-PL	athena	+1 up	492	85.8	83.7	safe	league
+SAU-PL	athena	−1..+1	94	81.9	81.2	safe	league
 SAU-PL	athena	−4..−1	6	83.3	76.5	safe	thin
 SCO-CH	athena	+1 up	203	90.6	89.1	safe	league
 SCO-CH	athena	−1..+1	98	81.6	87.3	safe	league
@@ -352,38 +352,38 @@ UKR-PL	athena	+1 up	269	81.4	81.2	safe	league
 UKR-PL	athena	−1..+1	28	82.1	77.7	safe	thin
 UKR-PL	athena	−4..−1	2	50.0	84.3	safe	thin
 UKR-PL	athena	−4 down	108	90.7	84.3	safe	league
-flipbank	flip	unsafe tip3	295	78.6	70.5	flipped	bank
-flip	flip	unsafe tip3	61	77.0	73.8	hold	board
-flipbank	flip	unsafe tip2	567	62.3	71.6	hold	bank
-flip	flip	unsafe tip2	76	68.4	72.4	hold	board
-flipbank	flip	cautious tip3	67	68.7	74.6	hold	bank
-flip	flip	cautious tip3	65	72.3	80.0	hold	board
-flipbank	flip	cautious tip2	146	65.1	76.0	hold	bank
-flip	flip	cautious tip2	135	66.7	80.0	hold	board
-flipbank	flip	safe tip3	165	80.0	73.9	flipped	bank
-flip	flip	safe tip3	26	76.9	80.8	flipped	bank
-flipbank	flip	safe tip2	189	75.1	79.4	hold	bank
-flip	flip	safe tip2	26	69.2	80.8	hold	bank
-combobank	athena	clean	21794	84.6	83.3	keep	bank
-combo	athena	clean	1083	86.3	83.3	keep	board
+flipbank	flip	unsafe tip3	273	78.0	71.1	flipped	bank
+flip	flip	unsafe tip3	62	79.0	74.2	hold	board
+flipbank	flip	unsafe tip2	564	61.9	71.6	hold	bank
+flip	flip	unsafe tip2	77	68.8	72.7	hold	board
+flipbank	flip	cautious tip3	124	81.5	70.2	flipped	bank
+flip	flip	cautious tip3	77	72.7	80.5	hold	board
+flipbank	flip	cautious tip2	168	73.2	76.2	hold	bank
+flip	flip	cautious tip2	139	65.5	79.1	hold	board
+flipbank	flip	safe tip3	130	73.8	76.2	hold	bank
+flip	flip	safe tip3	11	72.7	72.7	hold	bank
+flipbank	flip	safe tip2	170	69.4	79.4	hold	bank
+flip	flip	safe tip2	16	68.8	81.2	hold	bank
+combobank	athena	clean	21790	84.5	83.3	keep	bank
+combo	athena	clean	1085	86.3	83.2	keep	board
 combobank	athena	score under 0	4090	82.6	82.1	keep	bank
 combo	athena	score under 0	120	79.2	82.6	keep	board
 combobank	athena	score under 0 + over lane	2737	81.9	79.8	keep	bank
 combo	athena	score under 0 + over lane	174	86.2	80.6	keep	board
 combobank	priced	priced play	568	74.6	82.3	decline	bank
-combo	priced	priced play	677	77.7	82.3	keep	board
+combo	priced	priced play	679	77.6	82.2	keep	board
 combobank	priced	score under 0 + priced play	245	73.9	81.9	decline	bank
-combo	priced	score under 0 + priced play	222	78.8	81.0	keep	board
+combo	priced	score under 0 + priced play	219	78.5	81.0	keep	board
 combobank	priced	score under 0 + priced play + over lane	320	72.2	79.0	decline	bank
 combo	priced	score under 0 + priced play + over lane	186	78.0	81.0	keep	board
 combobank	watch	score under 0 + watch card	431	81.0	82.1	keep	bank
-combo	watch	score under 0 + watch card	241	80.1	81.4	keep	board
+combo	watch	score under 0 + watch card	244	80.3	81.4	keep	board
 combobank	watch	score under 0 + watch card + over lane	378	84.1	80.0	keep	bank
 combo	watch	score under 0 + watch card + over lane	168	78.6	79.7	keep	board
 combobank	watch	watch card	1015	84.2	83.5	keep	bank
-combo	watch	watch card	776	81.6	81.3	keep	board
+combo	watch	watch card	777	81.6	81.3	keep	board
 release	O1.0	under 75	6	83.3	0.0	declined	too few
-release	O1.5	under 75	286	79.7	61.8	released	halves 77.9/80.9
+release	O1.5	under 75	287	79.4	61.5	released	halves 78.1/80.3
 release	U2.75	under 75	1	0.0	62.6	declined	too few
 release	U3.0	under 75	229	73.4	74.2	declined	halves 70.1/79.3
 release	U4.25	under 75	1	100.0	64.3	declined	too few

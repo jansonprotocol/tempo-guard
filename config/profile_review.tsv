@@ -4,7 +4,7 @@
 # board; 'release' puts a declined one back; 'hold' does nothing.
 # Bar: n>=30, >=10 a half, |ROI|>=5%, both halves one side of zero, |t|>=2.33.
 # group	side	band	n	hit	roi	half_a	half_b	t	label
-counted	O	10%+ under	223	86.1	-6.2	-4.5	-7.9	-2.44	decline
+counted	O	10%+ under	225	85.8	-6.6	-5.3	-7.8	-2.57	decline
 counted	O	5–10% under	0						hold
 counted	O	3–5% under	20	95.0	+11.6	+19.0	+4.3	+1.97	hold
 counted	O	0–3% under	62	75.8	-5.4	+1.5	-12.3	-0.78	hold
@@ -15,7 +15,7 @@ counted	O	10%+ over	0						hold
 counted	U	10%+ under	182	84.6	-8.1	-10.4	-5.8	-2.76	decline
 counted	U	5–10% under	0						hold
 counted	U	3–5% under	143	79.7	-9.1	-16.2	-2.1	-2.35	decline
-counted	U	0–3% under	171	83.0	+0.5	+0.3	+0.8	+0.16	hold
+counted	U	0–3% under	172	83.1	+0.6	+0.6	+0.7	+0.18	hold
 counted	U	0–3% over	18	77.8	-3.4	-15.8	+8.9	-0.27	hold
 counted	U	3–6% over	56	82.1	+4.1	+8.0	+0.2	+0.62	hold
 counted	U	6–10% over	39	74.4	-0.5	+6.6	-7.2	-0.05	hold
@@ -24,7 +24,7 @@ rule	O	10%+ under	60	93.3	+3.9	+3.9	+3.8	+1.07	hold
 rule	O	5–10% under	0						hold
 rule	O	3–5% under	67	74.6	-7.2	-14.0	-0.7	-1.09	hold
 rule	O	0–3% under	82	75.6	-2.7	-2.4	-3.0	-0.45	hold
-rule	O	0–3% over	124	74.2	-4.7	+3.8	-13.1	-0.92	hold
+rule	O	0–3% over	125	73.6	-5.4	+3.8	-14.4	-1.06	hold
 rule	O	3–6% over	109	75.2	-2.3	-7.5	+2.8	-0.43	hold
 rule	O	6–10% over	44	77.3	+0.3	-3.8	+4.4	+0.03	hold
 rule	O	10%+ over	63	65.1	+48.3	+106.1	-7.7	+1.49	hold
@@ -32,7 +32,7 @@ rule	U	10%+ under	7	85.7	-3.9	-23.7	+11.0	-0.24	hold
 rule	U	5–10% under	0						hold
 rule	U	3–5% under	82	76.8	-4.6	+3.3	-12.5	-0.78	hold
 rule	U	0–3% under	84	77.4	+0.7	-4.0	+5.5	+0.12	hold
-rule	U	0–3% over	106	78.3	-1.5	-3.8	+0.9	-0.29	hold
+rule	U	0–3% over	107	78.5	-1.1	-3.8	+1.5	-0.22	hold
 rule	U	3–6% over	69	79.7	+6.8	+5.8	+7.8	+1.03	hold
 rule	U	6–10% over	74	75.7	+4.4	+3.4	+5.5	+0.64	hold
 rule	U	10%+ over	122	74.6	+9.7	+3.4	+16.0	+1.61	hold
