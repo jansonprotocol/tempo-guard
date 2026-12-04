@@ -3887,6 +3887,7 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">🟢 10-12 21:00 <b>Hearts v FK Borac Banja Luka</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Conference League (86.4 +0.7)</td><td>— under +1%</td><td>O1.75 77.1% +2.3%<br>buy≥1.35 (+1.1% margin) · floor −4.9</td></tr></table>
 <table align="left"><tr><th align="left">🟢 10-12 21:00 <b>Sint Truiden v Ajax</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Conference League (86.4 +0.7)</td><td>U4.25 88.9% +2.3%<br>buy≥1.20 (+5.6% margin)</td><td>U3.75 75.4% +3.6%<br>buy≥1.29 (+4.2% margin) · floor −6.6</td></tr></table>
 <table align="left"><tr><th align="left">🟢 10-12 21:00 <b>Salzburg v Sparta Prague</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Europa League (85.4 +0.1)</td><td>U4.25 86.7% +2.8%<br>buy≥1.23 (+5.4% margin)</td><td>U3.75 72.0% +4.0%<br>buy≥1.34 (+4.0% margin) · floor −10.0</td></tr></table>
+<table align="left"><tr><th align="left">🟢 11-12 12:40 <b>Al-Qadsiah v Al-Fateh</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.5 +0.7)</td><td>O1.5 82.5% +3.2%<br>buy≥1.25 (+2.9% margin)</td><td><b>Al-Qadsiah O1.5</b> 68.0% +23.3%<br>buy≥1.53 (+3.8% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · DNB1 86.9% +31.6% · buy≥1.21 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 
 <br clear="all">
 
@@ -4203,6 +4204,7 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">🔵 10-12 21:00 <b>Lyon v Union Saint-Gilloise</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Europa League (85.4 +0.1)</td><td>U4.25 84.3% <b>+0.3%</b><br>buy≥1.26 (+4.3% margin)</td><td>— none</td></tr></table>
 <table align="left"><tr><th align="left">🔵 10-12 21:00 <b>PFC Levski Sofia v Lillestrom</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Europa League (85.4 +0.1)</td><td>— no tip: engine abstained (thin history or an unresolved name)</td><td>—</td></tr></table>
 <table align="left"><tr><th align="left">🔵 10-12 21:00 <b>Salzburg v Sparta Prague</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Europa League (85.4 +0.1)</td><td>U4.25 86.7% +2.8%<br>buy≥1.23 (+5.4% margin)</td><td>U3.75 72.0% +4.0%<br>buy≥1.34 (+4.0% margin) · floor −10.0</td></tr></table>
+<table align="left"><tr><th align="left">🔵 11-12 12:40 <b>Al-Qadsiah v Al-Fateh</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.5 +0.7)</td><td>O1.5 82.5% +3.2%<br>buy≥1.25 (+2.9% margin)</td><td><b>Al-Qadsiah O1.5</b> 68.0% +23.3%<br>buy≥1.53 (+3.8% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · DNB1 86.9% +31.6% · buy≥1.21 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 
 <br clear="all">
 
