@@ -4,35 +4,38 @@
 # must not move on its own, or an improvement cannot be told from a
 # ruler that shifted. A flag is an invitation to look, not a verdict.
 # thresholds: label 2 points, side 2 points, bar 0.02, floor 200 cards
-# written	2026-12-05
+# written	2026-12-07
 # check	subject	n	measured	code_says	delta	flag
 label	green+	623	92.78	92.10	0.68	0
-label	green	9046	88.14	88.00	0.14	0
-label	orange	15143	83.59	82.90	0.69	0
-label	released	286	79.72	80.90	-1.18	0
-label	pink	6395	78.08	78.30	-0.22	0
-label	super red	283	74.91	77.05	-2.14	1
-label	red	1650	73.88	75.70	-1.82	0
-side	claim 70-76: over vs under	1954	76.59	73.47	3.12	1
-side	claim 76-80: over vs under	6259	78.93	76.85	2.08	1
-side	claim 80-85: over vs under	14838	82.49	83.74	-1.26	0
-side	claim 85-90: over vs under	8825	89.12	87.72	1.40	0
-ladder	green+ over green	9669	92.78	88.14	4.64	0
-ladder	green over orange	24189	88.14	83.59	4.55	0
-ladder	orange over pink	21538	83.59	78.08	5.51	0
-bar	85+ at 1.14	486	0.09	0.51	-0.05	1
-bar	80–85 at 1.18	1599	-2.17	-1.92	-0.09	1
-bar	75–80 at 1.31	642	-1.50	1.68	-0.04	1
-strong	star at +6.34 vs the rest	48	68.75	74.04	-5.29	0
-strong	star ROI vs the rest	48	-12.77	-2.94	-9.83	0
+label	green	9054	88.18	88.00	0.18	0
+label	orange	15184	83.52	82.90	0.62	0
+label	released	291	79.73	80.90	-1.17	0
+label	pink	6397	78.07	78.30	-0.23	0
+label	super red	288	75.69	77.05	-1.36	0
+label	red	1657	73.99	75.70	-1.71	0
+side	claim 70-76: over vs under	1963	76.82	73.67	3.15	1
+side	claim 76-80: over vs under	6259	78.90	76.85	2.05	1
+side	claim 80-85: over vs under	14878	82.34	83.71	-1.37	0
+side	claim 85-90: over vs under	8832	89.23	87.75	1.49	0
+ladder	green+ over green	9677	92.78	88.18	4.59	0
+ladder	green over orange	24238	88.18	83.52	4.66	0
+ladder	orange over pink	21581	83.52	78.07	5.45	0
+bar	85+ at 1.14	483	0.46	0.70	-0.05	1
+bar	80–85 at 1.18	1594	-2.09	-1.82	-0.09	1
+bar	75–80 at 1.31	638	-1.53	1.68	-0.04	1
+strong	star at +6.34 vs the rest	48	68.75	74.30	-5.55	0
+strong	star ROI vs the rest	48	-12.67	-2.62	-10.04	0
 cell	SUI-SL unders	183	76.50	83.23	-6.73	0
-cell	NOR-EL unders	203	78.33	83.88	-5.55	0
-cell	ESP-LL overs	206	82.52	78.47	4.05	0
+cell	NOR-EL unders	208	77.40	83.81	-6.41	0
 cell	SCO-L2 unders	164	85.37	81.30	4.07	0
 cell	CRO-1L unders	268	90.30	86.15	4.15	0
 cell	SUI-SL overs	258	86.05	81.64	4.40	0
 cell	SCO-L1 unders	233	89.70	85.20	4.50	0
-cell	TUR-SL unders	439	88.61	84.05	4.56	0
+cell	TUR-SL unders	441	88.66	84.06	4.60	0
 cell	UCL overs	268	84.70	79.92	4.78	0
-cell	COL-PA unders	359	91.09	85.91	5.18	0
+cell	NED-ED overs	236	89.41	84.35	5.06	0
+cell	GRE-SL overs	191	85.86	80.76	5.10	0
+cell	COL-PA unders	358	91.06	85.91	5.15	0
+cell	ESP-LL overs	190	84.21	78.77	5.44	0
+cell	SCO-PL overs	164	86.59	80.27	6.31	0
 cell	INT-UEFA overs	155	87.10	80.42	6.68	0
