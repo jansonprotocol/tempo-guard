@@ -604,6 +604,24 @@ market offered, never as what he would have got.
   which is the engine answering honestly rather than the board going
   blank.
 
+## Season restarts
+
+- **A RESULT IS FILED BY ITS OWN DATE.** (8 Dec, "yes" to the fix, on
+  "are we prepared for season restarts?") The store keeps one file per
+  league per season, and the season list was hand-written, ending at
+  2026 / 2026-27; every new result went under its last key. From 1 Jan
+  the 23 calendar-year leagues (Brazil, Argentina, MLS, Japan, the
+  Nordics, most of South America, the internationals) would have filed
+  2027 under 2026 — table position and season stage reading one season
+  that never ended, and topup_espn fetching 2026 for ever. Now
+  `LeagueSource.season_of(date)` decides (calendar year, or July-to-June),
+  `default_seasons` and `all_seasons` follow today's date, and
+  ingest_board and topup_espn write each row into its own season's file,
+  creating the new one on its first result. The same day, 16 files
+  carrying the wrong kind of label were folded into the right ones (162
+  August-September results of ten calendar-year leagues had gone into
+  "2026-27"; five Brazil Série A matches had been stored twice).
+
 ## Archiving a session
 
 - **Keep the odds with the cards.** (1 Oct, on finding the older archives

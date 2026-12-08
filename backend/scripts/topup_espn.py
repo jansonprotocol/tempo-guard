@@ -86,7 +86,8 @@ def topup(code: str, dry: bool = False) -> tuple[int, list[str]]:
         if getattr(r, "hthg", None) is not None and not pd.isna(r.hthg):
             ht = dict(hthg=int(r.hthg), htag=int(r.htag))
         rows.append(dict(date=pd.Timestamp(r.date), home=rh, away=ra,
-                         hg=int(r.hg), ag=int(r.ag), season=season,
+                         hg=int(r.hg), ag=int(r.ag),
+                         season=src.season_of(pd.Timestamp(r.date).date()),
                          league_code=code, country="", status="result", **ht))
     cur = store.load(code, season)
     seen = set(zip(cur["date"], cur["home"], cur["away"])) if not cur.empty else set()
@@ -120,9 +121,18 @@ def topup(code: str, dry: bool = False) -> tuple[int, list[str]]:
                 cur.at[i, "hthg"], cur.at[i, "htag"] = ht[k]
                 filled += 1
     if (fresh or filled) and not dry:
-        out = pd.concat([cur, pd.DataFrame(fresh)], ignore_index=True) \
-            if fresh and not cur.empty else (pd.DataFrame(fresh) if fresh else cur)
+        # Each fresh row into its own season's file (8 Dec): the fetched
+        # year and the current season agree almost always, but a row from
+        # either side of a season boundary still lands where it belongs.
+        mine = [x for x in fresh if x["season"] == season]
+        out = pd.concat([cur, pd.DataFrame(mine)], ignore_index=True) \
+            if mine and not cur.empty else (pd.DataFrame(mine) if mine else cur)
         store.save(code, season, out)
+        for other in sorted({x["season"] for x in fresh} - {season}):
+            part = pd.DataFrame([x for x in fresh if x["season"] == other])
+            old = store.load(code, other)
+            store.save(code, other, pd.concat([old, part], ignore_index=True)
+                       if not old.empty else part)
     if filled:
         skipped.append(f"{code}: half-time filled on {filled} stored rows")
     return len(fresh), skipped

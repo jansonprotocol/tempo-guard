@@ -19,6 +19,7 @@ used by the results pipeline but are what a future lineup/player layer reads.
 from __future__ import annotations
 
 from dataclasses import dataclass
+from datetime import date
 from typing import Optional
 
 OPENFOOTBALL_ORG = "https://github.com/openfootball"
@@ -74,11 +75,31 @@ class LeagueSource:
         Brazil, MLS, Japan, the Nordics — are keyed "2025". Getting this wrong
         simply finds no file, so each league states which convention it uses.
         """
+        # FROM THE DATE, NOT A LIST (8 Dec). This was ["2024", "2025",
+        # "2026"] / ["...", "2026-27"] by hand, and everything new is filed
+        # under the LAST key — so from 1 Jan 2027 every new-season result of
+        # the 23 calendar-year leagues would have gone into "2026", their
+        # tables and season stage reading one season that never ended, and
+        # topup_espn would have kept fetching 2026. The current season is
+        # now worked out from today, the way season_of works it out for a
+        # match.
+        cur = self.season_of(date.today())
         if self.calendar_year:
-            return ["2024", "2025", "2026"]
-        return ["2024-25", "2025-26", "2026-27"]
+            y = int(cur)
+            return [str(y - 2), str(y - 1), cur]
+        y = int(cur[:4])
+        return [f"{y - 2}-{str(y - 1)[2:]}", f"{y - 1}-{str(y)[2:]}", cur]
 
-    def all_seasons(self, since: int = 2000, until: int = 2026) -> list[str]:
+    def season_of(self, day) -> str:
+        """The season key a match played on `day` belongs to: its year for
+        a calendar-year league, else the July-to-June season it falls in
+        ("2026-27" for anything from 1 Jul 2026 to 30 Jun 2027)."""
+        if self.calendar_year:
+            return str(day.year)
+        start = day.year if day.month >= 7 else day.year - 1
+        return f"{start}-{str(start + 1)[2:]}"
+
+    def all_seasons(self, since: int = 2000, until: int | None = None) -> list[str]:
         """
         Every season key this league could have, oldest first.
 
@@ -87,6 +108,8 @@ class LeagueSource:
         thousands of matches per league, far more than one season provides.
         Keys that have no file upstream are skipped by the loader.
         """
+        if until is None:
+            until = int(self.season_of(date.today())[:4])
         if self.calendar_year:
             return [str(y) for y in range(since, until + 1)]
         return [f"{y}-{str(y + 1)[2:]}" for y in range(since, until + 1)]

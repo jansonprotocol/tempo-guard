@@ -44,9 +44,13 @@ SCORE = re.compile(r"(\d+)-(\d+)")
 # league into a second season file beside the provider's, and the exact
 # (date, home, away) check in that file could not see the provider's row
 # in the other — 27 matches counted twice by 12 Sep.
-def _season(code: str) -> str:
+def _season(code: str, day: str) -> str:
+    """The season the match played on `day` belongs to (8 Dec: by its own
+    date, not the newest key in a list — the list ended at 2026 and every
+    2027 result would have been filed under it)."""
     from app.data import sources
-    return sources.get(code).default_seasons()[-1]
+    import datetime as _dt
+    return sources.get(code).season_of(_dt.date.fromisoformat(day))
 
 
 def _already_stored(have, date, home, away, hg, ag) -> bool:
@@ -187,12 +191,11 @@ def main() -> None:
             continue
         rows.setdefault(code, []).append(dict(
             date=pd.Timestamp(c[0].split(" ")[0]), home=rh, away=ra,
-            hg=int(m.group(1)), ag=int(m.group(2)), season=_season(code),
+            hg=int(m.group(1)), ag=int(m.group(2)),
+            season=_season(code, c[0].split(" ")[0]),
             league_code=code, country="", status="result"))
 
     for code, new in sorted(rows.items()):
-        season = _season(code)
-        cur = store.load(code, season)
         # Against EVERY season file the store holds for the league, not
         # only the one being written to, and with the day-shift rule.
         allr = store.load_results(code)
@@ -202,10 +205,15 @@ def main() -> None:
                  if not _already_stored(have, r["date"], r["home"], r["away"], r["hg"], r["ag"])]
         if not fresh:
             continue
-        add = pd.DataFrame(fresh)
-        merged = pd.concat([cur, add], ignore_index=True) \
-            if not cur.empty else add
-        store.save(code, season, merged)
+        # Each result into its own season's file, which a new season
+        # creates the first time one of its results arrives.
+        for season in sorted({r["season"] for r in fresh}):
+            part = [r for r in fresh if r["season"] == season]
+            cur = store.load(code, season)
+            add = pd.DataFrame(part)
+            merged = pd.concat([cur, add], ignore_index=True) \
+                if not cur.empty else add
+            store.save(code, season, merged)
         added[code] = len(fresh)
 
     for code, n in sorted(added.items()):
