@@ -4117,6 +4117,7 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">🟢 16-12 15:45 <b>Al-Shabab v Neom</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.2 +0.7)</td><td>O1.5 81.0% +1.4%<br>buy≥1.26 (+1.7% margin)</td><td>O2.25 59.0% +2.1%<br>buy≥1.51 (−0.1% margin) · floor −16.0</td></tr></table>
 <table align="left"><tr><th align="left">🟢 16-12 18:00 <b>Atromitos Athens v AEK Athens</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Super League (79.5 −4.7)</td><td>O1.5 78.8% +4.8%<br>buy≥1.39 (+9.2% margin)</td><td>O2.25 55.7% +6.6%<br>buy≥1.63 (+2.8% margin) · floor −19.3</td></tr></table>
 <table align="left"><tr><th align="left">🟢 16-12 18:30 <b>Al-Fayha v Al-Nassr</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.2 +0.7)</td><td>O1.5 83.9% +4.3%<br>buy≥1.28 (+7.2% margin)</td><td><b>Al-Nassr O1.5</b> 57.7% +19.5%<br>buy≥1.79 (+3.0% margin) · team</td></tr></table>
+<table align="left"><tr><th align="left">🟢 16-12 20:00 <b>Jagiellonia Białystok v Pogoń Szczecin</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Ekstraklasa (80.0 −4.9)</td><td>— under +1%</td><td>U4.25 62.2% +18.2%<br>buy≥1.78 (+3.4% margin) · floor −15.8</td></tr><tr><td colspan="3"><sub>Tip 3 · 12 76.9% +2.4% · buy≥1.37 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 
 <br clear="all">
 
@@ -4422,6 +4423,7 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">🔵 16-12 15:45 <b>Al-Shabab v Neom</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.2 +0.7)</td><td>O1.5 81.0% +1.4%<br>buy≥1.26 (+1.7% margin)</td><td>O2.25 59.0% +2.1%<br>buy≥1.51 (−0.1% margin) · floor −16.0</td></tr></table>
 <table align="left"><tr><th align="left">🔵 16-12 18:00 <b>Atromitos Athens v AEK Athens</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Super League (79.5 −4.7)</td><td>O1.5 78.8% +4.8%<br>buy≥1.39 (+9.2% margin)</td><td>O2.25 55.7% +6.6%<br>buy≥1.63 (+2.8% margin) · floor −19.3</td></tr></table>
 <table align="left"><tr><th align="left">🔵 16-12 18:30 <b>Al-Fayha v Al-Nassr</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.2 +0.7)</td><td>O1.5 83.9% +4.3%<br>buy≥1.28 (+7.2% margin)</td><td><b>Al-Nassr O1.5</b> 57.7% +19.5%<br>buy≥1.79 (+3.0% margin) · team</td></tr></table>
+<table align="left"><tr><th align="left">🔵 16-12 20:00 <b>Jagiellonia Białystok v Pogoń Szczecin</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Ekstraklasa (80.0 −4.9)</td><td>O1.5 85.9% <b>−9.8%</b><br>buy≥1.18 (+7.2% margin)</td><td>U4.25 62.2% +18.2%<br>buy≥1.78 (+3.4% margin) · floor −15.8</td></tr><tr><td colspan="3"><sub>Tip 3 · 12 76.9% +2.4% · buy≥1.37 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 
 <br clear="all">
 
