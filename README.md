@@ -6,8 +6,8 @@
 ## CURRENT CONFIRMED HITRATE: 84.8%
 
     lane                        Tip 1              Tip 2
-    all matches            1466 / 1728  84.8%    965 / 1390  69.4%
-    played lanes  >+1%     584 / 688  84.9%    959 / 1382  69.4%
+    all matches            1467 / 1729  84.8%    965 / 1391  69.4%
+    played lanes  >+1%     585 / 689  84.9%    959 / 1383  69.3%
     placed bets            281 / 362  77.6%    ROI -0.7%
 
 **All matches** is the engine: every fixture priced, bet or not. **Played lanes** is the same count over the lanes with real edge — what was buyable, tracked in its own block below. **Placed bets** is the book. Rendered by `python scripts/board.py` from `config/fixtures.tsv`, never typed · over/under markets only · live tips, not backtests
@@ -121,7 +121,7 @@ that premium the book is keeping the insurance money.
 > [!TIP]
 > The block the bankroll follows: every lane carrying an edge above **+1%**, Tip 1 and Tip 2 alike. A tip at zero edge is the base rate wearing a probability — measured over 7,576 tips, lanes under +1% stated edge returned +0.3 points of real edge against +1.7 to +4.3 for everything above. A cell below the threshold says so instead of hiding; the counter counts lanes, not cards.
 
-**Playable — 1543 / 2070   ·   74.5%**   ·   **Tip 1 — 584 / 688   ·   84.9%**   ·   **Tip 2 — 959 / 1382   ·   69.4%**
+**Playable — 1544 / 2072   ·   74.5%**   ·   **Tip 1 — 585 / 689   ·   84.9%**   ·   **Tip 2 — 959 / 1383   ·   69.3%**
 
 <table align="left"><tr><th align="left">✅ 0-0 · 02-09 00:30 <b>Londrina v Juventude</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Brasileirão Série B (83.1 −4.1)</td><td>— under +1%</td><td>✅ <b>Londrina U1.5</b> 75.0% +13.3%<br>buy≥1.39 (+4.2% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">✅ 2-0 · 02-09 12:00 <b>Cerezo Osaka v Kashiwa</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (89.8 +1.5)</td><td>— under +1%</td><td>✅ O1.75 78.1% +5.6%<br>buy≥1.39 (+4.3% margin) · floor −3.9</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ 12 75.9% +2.5% · buy≥1.38 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
@@ -3880,8 +3880,8 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">✅ 2-2 · 10-12 01:30 <b>Atlético Nacional v Once Caldas</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Primera A (88.9 capped)</td><td>— under +1%</td><td>✅ <b>Once Caldas O0.5</b> 84.0% +22.4%<br>buy≥1.29 (+8.1% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">✅ 2-0 · 10-12 01:30 <b>Independiente Santa Fe v Independiente Medellín</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Primera A (88.9 capped)</td><td>— under +1%</td><td>❌ <b>Independiente Medellín O1.5</b> 67.4% +42.5%<br>buy≥1.54 (+3.7% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">✅ 0-0 · 10-12 13:30 <b>Abha Club v Al-Riyadh</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.2 +0.7)</td><td>U3.0 75.6% +9.9%<br>buy≥1.51 (+4.2% margin)</td><td>✅ U4.25 85.8% +3.5%<br>buy≥1.23 (+8.5% margin) · lower edge</td></tr></table>
-<table align="left"><tr><th align="left">🔴 LIVE 90'+5' 3-1 <b>Al-Faisaly KSA FC v Al-Khaleej</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.2 +0.7)</td><td>U4.25 85.2% +2.9%<br>buy≥1.25 (+4.8% margin)<br><i>U4.25 holding · half safe · 81% · fair 1.23</i></td><td>U3.75 69.7% +4.0%<br>buy≥1.37 (+3.9% margin) · floor −5.3 · <i>half gone</i></td></tr></table>
-<table align="left"><tr><th align="left">🔴 LIVE 50' 0-2 <b>FC Kairat v Universitatea Craiova</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Conference League (86.4 +0.7)</td><td>U4.25 89.2% +2.6%<br>buy≥1.20 (+5.7% margin)<br><i>U4.25 holding · room for 2 · half from the 2nd · 87% · fair 1.15</i><br><i>also live: O3.5 flip 36% fair 2.79 · U3.5 tighter 64% fair 1.56</i></td><td>U3.75 75.8% +4.0%<br>buy≥1.28 (+4.2% margin) · floor −6.2 · <i>room for 1</i></td></tr></table>
+<table align="left"><tr><th align="left">✅ 3-1 · 10-12 15:45 <b>Al-Faisaly KSA FC v Al-Khaleej</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.2 +0.7)</td><td>U4.25 85.2% +2.9%<br>buy≥1.25 (+4.8% margin)</td><td>❌ U3.75 69.7% +4.0%<br>buy≥1.37 (+3.9% margin) · floor −5.3</td></tr></table>
+<table align="left"><tr><th align="left">🔴 LIVE 53' 0-2 <b>FC Kairat v Universitatea Craiova</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Conference League (86.4 +0.7)</td><td>U4.25 89.2% +2.6%<br>buy≥1.20 (+5.7% margin)<br><i>U4.25 holding · room for 2 · half from the 2nd · 88% · fair 1.13</i><br><i>also live: U3.5 tighter 67% fair 1.49 · O2.5 flip 69% fair 1.45</i></td><td>U3.75 75.8% +4.0%<br>buy≥1.28 (+4.2% margin) · floor −6.2 · <i>room for 1</i></td></tr></table>
 <table align="left"><tr><th align="left">🟢 10-12 18:30 <b>Diriyah Club v Al-Fayha</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.2 +0.7)</td><td>U4.25 86.0% +3.7%<br>buy≥1.25 (+8.5% margin)</td><td>U3.75 73.1% +7.4%<br>buy≥1.32 (+4.1% margin) · floor −1.9</td></tr></table>
 <table align="left"><tr><th align="left">🟢 10-12 18:45 <b>KuPS Kuopio v PFC CSKA Sofia</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Conference League (86.4 +0.7)</td><td>U4.25 90.2% +3.6%<br>buy≥1.22 (+9.3% margin)</td><td>U3.75 77.5% +5.7%<br>buy≥1.26 (+4.3% margin) · floor −4.5</td></tr></table>
 <table align="left"><tr><th align="left">🟢 10-12 18:45 <b>SC Freiburg v Panathinaikos FC</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Conference League (86.4 +0.7)</td><td>— under +1%</td><td>O1.75 76.2% +1.4%<br>buy≥1.37 (+1.0% margin) · floor −5.8</td></tr></table>
@@ -4126,8 +4126,7 @@ that premium the book is keeping the insurance money.
 > [!NOTE]
 > Every fixture Athena has priced that has not finished, playable or not — this and the completed block are the ENGINE's record. The typed source is `config/fixtures.tsv`; grade a fixture there and re-render with `python scripts/board.py`. The numbers after each league are its **(hit gap)** over its last 200 replayed matches — read the gap before trusting a row.
 
-<table align="left"><tr><th align="left">🔴 LIVE 90'+5' 3-1 <b>Al-Faisaly KSA FC v Al-Khaleej</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.2 +0.7)</td><td>U4.25 85.2% +2.9%<br>buy≥1.25 (+4.8% margin)<br><i>U4.25 holding · half safe · 81% · fair 1.23</i></td><td>U3.75 69.7% +4.0%<br>buy≥1.37 (+3.9% margin) · floor −5.3 · <i>half gone</i></td></tr></table>
-<table align="left"><tr><th align="left">🔴 LIVE 50' 0-2 <b>FC Kairat v Universitatea Craiova</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Conference League (86.4 +0.7)</td><td>U4.25 89.2% +2.6%<br>buy≥1.20 (+5.7% margin)<br><i>U4.25 holding · room for 2 · half from the 2nd · 87% · fair 1.15</i><br><i>also live: O3.5 flip 36% fair 2.79 · U3.5 tighter 64% fair 1.56</i></td><td>U3.75 75.8% +4.0%<br>buy≥1.28 (+4.2% margin) · floor −6.2 · <i>room for 1</i></td></tr></table>
+<table align="left"><tr><th align="left">🔴 LIVE 53' 0-2 <b>FC Kairat v Universitatea Craiova</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Conference League (86.4 +0.7)</td><td>U4.25 89.2% +2.6%<br>buy≥1.20 (+5.7% margin)<br><i>U4.25 holding · room for 2 · half from the 2nd · 88% · fair 1.13</i><br><i>also live: U3.5 tighter 67% fair 1.49 · O2.5 flip 69% fair 1.45</i></td><td>U3.75 75.8% +4.0%<br>buy≥1.28 (+4.2% margin) · floor −6.2 · <i>room for 1</i></td></tr></table>
 <table align="left"><tr><th align="left">🔵 10-12 18:30 <b>Diriyah Club v Al-Fayha</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.2 +0.7)</td><td>U4.25 86.0% +3.7%<br>buy≥1.25 (+8.5% margin)</td><td>U3.75 73.1% +7.4%<br>buy≥1.32 (+4.1% margin) · floor −1.9</td></tr></table>
 <table align="left"><tr><th align="left">🔵 10-12 18:45 <b>FC Copenhagen v FC Lugano</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Conference League (86.4 +0.7)</td><td>— no tip: engine abstained (thin history or an unresolved name)</td><td>—</td></tr></table>
 <table align="left"><tr><th align="left">🔵 10-12 18:45 <b>KuPS Kuopio v PFC CSKA Sofia</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Conference League (86.4 +0.7)</td><td>U4.25 90.2% +3.6%<br>buy≥1.22 (+9.3% margin)</td><td>U3.75 77.5% +5.7%<br>buy≥1.26 (+4.3% margin) · floor −4.5</td></tr></table>
@@ -4407,7 +4406,7 @@ that premium the book is keeping the insurance money.
 
 ## ⚪ Completed FUTURE match bettips
 
-**Tip 1 — 1466 / 1728   ·   84.8%**   ·   **Tip 2 — 965 / 1390   ·   69.4%**
+**Tip 1 — 1467 / 1729   ·   84.8%**   ·   **Tip 2 — 965 / 1391   ·   69.4%**
 
 <table align="left"><tr><th align="left">✅ 0-0 · 02-09 00:30 <b>Londrina v Juventude</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Brasileirão Série B (83.1 −4.1)</td><td>U3.0 82.0% <b>+0.6%</b><br>buy≥1.33 (+3.5% margin)</td><td>✅ <b>Londrina U1.5</b> 75.0% +13.3%<br>buy≥1.39 (+4.2% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">✅ 1-2 · 02-09 03:00 <b>Fortaleza CEIF v Once Caldas</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Categoría Primera A (88.9 capped)</td><td>U4.25 86.0% <b>−5.3%</b><br>buy≥1.19 (+5.4% margin)</td><td>— none</td></tr></table>
@@ -8977,6 +8976,7 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">✅ 2-2 · 10-12 01:30 <b>Atlético Nacional v Once Caldas</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Primera A (88.9 capped)</td><td>O1.5 0.0% <b>−60.1%</b><br>buy≥1.04 (−99.9% margin)</td><td>✅ <b>Once Caldas O0.5</b> 84.0% +22.4%<br>buy≥1.29 (+8.1% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">✅ 2-0 · 10-12 01:30 <b>Independiente Santa Fe v Independiente Medellín</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Primera A (88.9 capped)</td><td>O1.5 0.0% <b>−60.1%</b><br>buy≥0.99 (−99.9% margin)</td><td>❌ <b>Independiente Medellín O1.5</b> 67.4% +42.5%<br>buy≥1.54 (+3.7% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">✅ 0-0 · 10-12 13:30 <b>Abha Club v Al-Riyadh</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.2 +0.7)</td><td>U3.0 75.6% +9.9%<br>buy≥1.51 (+4.2% margin)</td><td>✅ U4.25 85.8% +3.5%<br>buy≥1.23 (+8.5% margin) · lower edge</td></tr></table>
+<table align="left"><tr><th align="left">✅ 3-1 · 10-12 15:45 <b>Al-Faisaly KSA FC v Al-Khaleej</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.2 +0.7)</td><td>U4.25 85.2% +2.9%<br>buy≥1.25 (+4.8% margin)</td><td>❌ U3.75 69.7% +4.0%<br>buy≥1.37 (+3.9% margin) · floor −5.3</td></tr></table>
 
 <br clear="all">
 
