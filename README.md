@@ -3,10 +3,10 @@
 **▶ Live board: [jansonprotocol.github.io/tempo-guard](https://jansonprotocol.github.io/tempo-guard/)** — tabs, search, live scores, updated by the jobs below.
 
 
-## CURRENT CONFIRMED HITRATE: 84.8%
+## CURRENT CONFIRMED HITRATE: 84.9%
 
     lane                        Tip 1              Tip 2
-    all matches            1472 / 1735  84.8%    968 / 1395  69.4%
+    all matches            1473 / 1736  84.9%    968 / 1395  69.4%
     played lanes  >+1%     587 / 692  84.8%    962 / 1387  69.4%
     placed bets            281 / 362  77.6%    ROI -0.7%
 
@@ -4128,8 +4128,6 @@ that premium the book is keeping the insurance money.
 > Every fixture Athena has priced that has not finished, playable or not — this and the completed block are the ENGINE's record. The typed source is `config/fixtures.tsv`; grade a fixture there and re-render with `python scripts/board.py`. The numbers after each league are its **(hit gap)** over its last 200 replayed matches — read the gap before trusting a row.
 
 <table align="left"><tr><th align="left">🔵 10-12 18:45 <b>FC Copenhagen v FC Lugano</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Conference League (86.4 +0.7)</td><td>— no tip: engine abstained (thin history or an unresolved name)</td><td>—</td></tr></table>
-<table align="left"><tr><th align="left">🔴 LIVE 90'+4' 2-2 <b>Jagiellonia Białystok v Crystal Palace</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Europa League (85.4 +0.1)</td><td>U4.25 84.1% <b>+0.2%</b><br>buy≥1.26 (+4.2% margin)<br><i>U4.25 holding · half safe · 81% · fair 1.24</i></td><td>— none</td></tr></table>
-<table align="left"><tr><th align="left">🔴 LIVE 90'+9' 2-1 <b>Rennes v Dinamo Zagreb</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Europa League (85.4 +0.1)</td><td>— no tip: engine abstained (thin history or an unresolved name)</td><td>—</td></tr></table>
 <table align="left"><tr><th align="left">🔵 10-12 21:00 <b>Leicester City v Sheffield Wednesday</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>League One (80.2 −2.4)</td><td>O1.5 75.5% +1.8%<br>buy≥1.36 (+2.3% margin)</td><td><b>Leicester City O0.5</b> 80.0% +3.6%<br>buy≥1.36 (+8.7% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · DNB1 68.5% +10.3% · buy≥1.53 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">🔵 10-12 21:00 <b>AGF Aarhus v FC Twente Enschede</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Conference League (86.4 +0.7)</td><td>— no tip: engine abstained (thin history or an unresolved name)</td><td>—</td></tr></table>
 <table align="left"><tr><th align="left">🔵 10-12 21:00 <b>Brighton and Hove Albion v AS Monaco</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Conference League (86.4 +0.7)</td><td>— no tip: engine abstained (thin history or an unresolved name)</td><td>—</td></tr></table>
@@ -4396,7 +4394,7 @@ that premium the book is keeping the insurance money.
 
 ## ⚪ Completed FUTURE match bettips
 
-**Tip 1 — 1472 / 1735   ·   84.8%**   ·   **Tip 2 — 968 / 1395   ·   69.4%**
+**Tip 1 — 1473 / 1736   ·   84.9%**   ·   **Tip 2 — 968 / 1395   ·   69.4%**
 
 <table align="left"><tr><th align="left">✅ 0-0 · 02-09 00:30 <b>Londrina v Juventude</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Brasileirão Série B (83.1 −4.1)</td><td>U3.0 82.0% <b>+0.6%</b><br>buy≥1.33 (+3.5% margin)</td><td>✅ <b>Londrina U1.5</b> 75.0% +13.3%<br>buy≥1.39 (+4.2% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">✅ 1-2 · 02-09 03:00 <b>Fortaleza CEIF v Once Caldas</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Categoría Primera A (88.9 capped)</td><td>U4.25 86.0% <b>−5.3%</b><br>buy≥1.19 (+5.4% margin)</td><td>— none</td></tr></table>
@@ -8978,8 +8976,10 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">❌ 1-4 · 10-12 18:45 <b>Anderlecht v TSG Hoffenheim</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Europa League (85.4 +0.1)</td><td>U4.25 85.8% +1.8%<br>buy≥1.24 (+5.1% margin)</td><td>❌ U3.75 70.6% +2.6%<br>buy≥1.32 (+0.7% margin) · floor −11.4</td></tr></table>
 <table align="left"><tr><th align="left">❌ 2-3 · 10-12 18:45 <b>FC Ararat-Armenia v NEC Nijmegen</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Europa League (85.4 +0.1)</td><td>U4.25 85.7% +1.8%<br>buy≥1.24 (+5.1% margin)</td><td>❌ U3.75 70.6% +2.6%<br>buy≥1.32 (+0.7% margin) · floor −11.4</td></tr></table>
 <table align="left"><tr><th align="left">❌ 1-5 · 10-12 18:45 <b>Hapoel Be'er Sheva v Juventus</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Europa League (85.4 +0.1)</td><td>U4.25 83.6% <b>−0.3%</b><br>buy≥1.26 (+3.8% margin)</td><td>— none</td></tr></table>
+<table align="left"><tr><th align="left">✅ 2-2 · 10-12 18:45 <b>Jagiellonia Białystok v Crystal Palace</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Europa League (85.4 +0.1)</td><td>U4.25 84.1% <b>+0.2%</b><br>buy≥1.26 (+4.2% margin)</td><td>— none</td></tr></table>
 <table align="left"><tr><th align="left">✅ 1-1 · 10-12 18:45 <b>Marseille v Celta Vigo</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Europa League (85.4 +0.1)</td><td>U4.25 84.0% <b>+0.1%</b><br>buy≥1.26 (+4.1% margin)</td><td>— none</td></tr></table>
 <table align="left"><tr><th align="left">⚪ 1-1 (no tip) · 10-12 18:45 <b>NK Celje v Olympiakos Piraeus</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Europa League (85.4 +0.1)</td><td>— no tip: engine abstained (thin history or an unresolved name)</td><td>—</td></tr></table>
+<table align="left"><tr><th align="left">⚪ 2-1 (no tip) · 10-12 18:45 <b>Rennes v Dinamo Zagreb</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Europa League (85.4 +0.1)</td><td>— no tip: engine abstained (thin history or an unresolved name)</td><td>—</td></tr></table>
 
 <br clear="all">
 
