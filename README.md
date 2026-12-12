@@ -6,8 +6,8 @@
 ## CURRENT CONFIRMED HITRATE: 84.5%
 
     lane                        Tip 1              Tip 2
-    all matches            1627 / 1926  84.5%    1072 / 1545  69.4%
-    played lanes  >+1%     641 / 757  84.7%    1066 / 1536  69.4%
+    all matches            1628 / 1927  84.5%    1073 / 1546  69.4%
+    played lanes  >+1%     641 / 757  84.7%    1067 / 1537  69.4%
     placed bets            281 / 362  77.6%    ROI -0.7%
 
 **All matches** is the engine: every fixture priced, bet or not. **Played lanes** is the same count over the lanes with real edge — what was buyable, tracked in its own block below. **Placed bets** is the book. Rendered by `python scripts/board.py` from `config/fixtures.tsv`, never typed · over/under markets only · live tips, not backtests
@@ -121,7 +121,7 @@ that premium the book is keeping the insurance money.
 > [!TIP]
 > The block the bankroll follows: every lane carrying an edge above **+1%**, Tip 1 and Tip 2 alike. A tip at zero edge is the base rate wearing a probability — measured over 7,576 tips, lanes under +1% stated edge returned +0.3 points of real edge against +1.7 to +4.3 for everything above. A cell below the threshold says so instead of hiding; the counter counts lanes, not cards.
 
-**Playable — 1707 / 2293   ·   74.4%**   ·   **Tip 1 — 641 / 757   ·   84.7%**   ·   **Tip 2 — 1066 / 1536   ·   69.4%**
+**Playable — 1708 / 2294   ·   74.5%**   ·   **Tip 1 — 641 / 757   ·   84.7%**   ·   **Tip 2 — 1067 / 1537   ·   69.4%**
 
 <table align="left"><tr><th align="left">✅ 0-0 · 02-09 00:30 <b>Londrina v Juventude</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Brasileirão Série B (83.1 −4.1)</td><td>— under +1%</td><td>✅ <b>Londrina U1.5</b> 75.0% +13.3%<br>buy≥1.39 (+4.2% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">✅ 2-0 · 02-09 12:00 <b>Cerezo Osaka v Kashiwa</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (89.8 +1.5)</td><td>— under +1%</td><td>✅ O1.75 78.1% +5.6%<br>buy≥1.39 (+4.3% margin) · floor −3.9</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ 12 75.9% +2.5% · buy≥1.38 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
@@ -3925,8 +3925,8 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">❌ 2-3 · 11-12 20:45 <b>Udinese v Frosinone</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Serie A (88.2 capped)</td><td>— under +1%</td><td>✅ <b>Frosinone O1.5</b> 51.9% +16.7%<br>buy≥1.97 (+2.4% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ 12 77.2% +4.1% · buy≥1.36 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">✅ 0-2 · 11-12 20:45 <b>Genk v Leuven</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (84.8 +0.3)</td><td>— under +1%</td><td>❌ <b>Genk O1.5</b> 59.3% +14.9%<br>buy≥1.74 (+3.1% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · ❌ DNB1 76.3% +17.4% · buy≥1.38 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">✅ 1-1 · 11-12 21:15 <b>Académico de Viseu v Arouca</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Liga Portugal (79.7 −2.6)</td><td>U3.0 76.0% +3.7%<br>buy≥1.51 (+4.7% margin)</td><td>— none</td></tr></table>
-<table align="left"><tr><th align="left">🔴 LIVE 90'+1' 1-2 <b>Cerezo Osaka v FC Machida Zelvia</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (89.8 +1.5)</td><td>— under +1%</td><td><b>FC Machida Zelvia O0.5</b> 81.2% +12.1%<br>buy≥1.29 (+4.5% margin) · team · <i>✓ landed</i></td></tr></table>
-<table align="left"><tr><th align="left">🔴 LIVE 90'+1' 3-2 <b>Shimizu S Pulse v Vissel Kobe</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (89.8 +1.5)</td><td>— under +1%</td><td><b>Vissel Kobe O0.5</b> 80.4% +11.3%<br>buy≥1.30 (+4.5% margin) · team · <i>✓ landed</i></td></tr></table>
+<table align="left"><tr><th align="left">✅ 1-2 · 12-12 06:00 <b>Cerezo Osaka v FC Machida Zelvia</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (89.8 +1.5)</td><td>— under +1%</td><td>✅ <b>FC Machida Zelvia O0.5</b> 81.2% +12.1%<br>buy≥1.29 (+4.5% margin) · team</td></tr></table>
+<table align="left"><tr><th align="left">🔴 LIVE 90'+5' 3-2 <b>Shimizu S Pulse v Vissel Kobe</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (89.8 +1.5)</td><td>— under +1%</td><td><b>Vissel Kobe O0.5</b> 80.4% +11.3%<br>buy≥1.30 (+4.5% margin) · team · <i>✓ landed</i></td></tr></table>
 <table align="left"><tr><th align="left">🟢 12-12 08:00 <b>Gamba Osaka v Tokyo Verdy</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (89.8 +1.5)</td><td>U4.25 90.1% +2.2%<br>buy≥1.17 (+5.0% margin)</td><td>U3.75 79.3% +5.6%<br>buy≥1.24 (+4.4% margin) · floor −2.7</td></tr><tr><td colspan="3"><sub>Tip 3 · 1X 73.2% +5.4% · buy≥1.43 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">🟢 12-12 13:00 <b>Eintracht Braunschweig v Karlsruher SC</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>2. Bundesliga (83.0 +0.0)</td><td>U4.25 84.6% +2.7%<br>buy≥1.23 (+5.6% margin)</td><td>U3.75 72.4% +7.1%<br>buy≥1.33 (+4.0% margin) · floor −2.6</td></tr><tr><td colspan="3"><sub>Tip 3 · DNB1 70.0% +10.0% · buy≥1.50 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">🟢 12-12 13:00 <b>Hertha Berlin v SV Darmstadt 98</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>2. Bundesliga (83.0 +0.0)</td><td>— under +1%</td><td><b>Hertha Berlin O1.5</b> 63.1% +13.6%<br>buy≥1.64 (+3.4% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · DNB1 83.6% +23.7% · buy≥1.26 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
@@ -4164,8 +4164,7 @@ that premium the book is keeping the insurance money.
 
 <table align="left"><tr><th align="left">🔵 11-12 18:00 <b>Wisła Płock v Raków Częstochowa</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Ekstraklasa (80.0 −4.9)</td><td>U4.25 86.2% <b>+0.6%</b><br>buy≥1.24 (+7.2% margin)</td><td>U3.75 73.4% +3.0%<br>buy≥1.29 (+1.8% margin) · floor −4.6</td></tr></table>
 <table align="left"><tr><th align="left">🔵 11-12 20:30 <b>Legia Warszawa v Pogoń Szczecin</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Ekstraklasa (80.0 −4.9)</td><td>U4.25 83.9% <b>−1.7%</b><br>buy≥1.29 (+6.7% margin)</td><td>O1.75 77.9% +1.9%<br>buy≥1.40 (+5.2% margin) · floor −0.1</td></tr></table>
-<table align="left"><tr><th align="left">🔴 LIVE 90'+1' 1-2 <b>Cerezo Osaka v FC Machida Zelvia</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (89.8 +1.5)</td><td>U4.25 87.1% <b>−0.8%</b><br>buy≥1.20 (+2.9% margin)<br><i>U4.25 holding · room for 1 · half from the 1st · 98% · fair 1.02</i></td><td><b>FC Machida Zelvia O0.5</b> 81.2% +12.1%<br>buy≥1.29 (+4.5% margin) · team · <i>✓ landed</i></td></tr></table>
-<table align="left"><tr><th align="left">🔴 LIVE 90'+1' 3-2 <b>Shimizu S Pulse v Vissel Kobe</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (89.8 +1.5)</td><td>U4.25 87.2% <b>−0.6%</b><br>buy≥1.20 (+3.0% margin)<br><i>U4.25 holding · ✗ gone</i></td><td><b>Vissel Kobe O0.5</b> 80.4% +11.3%<br>buy≥1.30 (+4.5% margin) · team · <i>✓ landed</i></td></tr></table>
+<table align="left"><tr><th align="left">🔴 LIVE 90'+5' 3-2 <b>Shimizu S Pulse v Vissel Kobe</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (89.8 +1.5)</td><td>U4.25 87.2% <b>−0.6%</b><br>buy≥1.20 (+3.0% margin)<br><i>U4.25 holding · ✗ gone</i></td><td><b>Vissel Kobe O0.5</b> 80.4% +11.3%<br>buy≥1.30 (+4.5% margin) · team · <i>✓ landed</i></td></tr></table>
 <table align="left"><tr><th align="left">🔵 12-12 08:00 <b>Gamba Osaka v Tokyo Verdy</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (89.8 +1.5)</td><td>U4.25 90.1% +2.2%<br>buy≥1.17 (+5.0% margin)</td><td>U3.75 79.3% +5.6%<br>buy≥1.24 (+4.4% margin) · floor −2.7</td></tr><tr><td colspan="3"><sub>Tip 3 · 1X 73.2% +5.4% · buy≥1.43 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">🔵 12-12 11:30 <b>Erzurum BB v Kasimpasa SK</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Süper Lig (87.3 −0.8)</td><td>U4.25 84.5% <b>+0.2%</b><br>buy≥1.27 (+6.1% margin)</td><td>— none</td></tr></table>
 <table align="left"><tr><th align="left">🔵 12-12 13:00 <b>Eintracht Braunschweig v Karlsruher SC</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>2. Bundesliga (83.0 +0.0)</td><td>U4.25 84.6% +2.7%<br>buy≥1.23 (+5.6% margin)</td><td>U3.75 72.4% +7.1%<br>buy≥1.33 (+4.0% margin) · floor −2.6</td></tr><tr><td colspan="3"><sub>Tip 3 · DNB1 70.0% +10.0% · buy≥1.50 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
@@ -4422,7 +4421,7 @@ that premium the book is keeping the insurance money.
 
 ## ⚪ Completed FUTURE match bettips
 
-**Tip 1 — 1627 / 1926   ·   84.5%**   ·   **Tip 2 — 1072 / 1545   ·   69.4%**
+**Tip 1 — 1628 / 1927   ·   84.5%**   ·   **Tip 2 — 1073 / 1546   ·   69.4%**
 
 <table align="left"><tr><th align="left">✅ 0-0 · 02-09 00:30 <b>Londrina v Juventude</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Brasileirão Série B (83.1 −4.1)</td><td>U3.0 82.0% <b>+0.6%</b><br>buy≥1.33 (+3.5% margin)</td><td>✅ <b>Londrina U1.5</b> 75.0% +13.3%<br>buy≥1.39 (+4.2% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">✅ 1-2 · 02-09 03:00 <b>Fortaleza CEIF v Once Caldas</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Categoría Primera A (88.9 capped)</td><td>U4.25 86.0% <b>−5.3%</b><br>buy≥1.19 (+5.4% margin)</td><td>— none</td></tr></table>
@@ -9056,6 +9055,7 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">✅ 1-0 · 11-12 21:00 <b>Bolton Wanderers v Wrexham AFC</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Championship (77.7 −3.9)</td><td>U4.25 83.6% <b>−4.4%</b><br>buy≥1.21 (+6.2% margin)</td><td>— none</td></tr></table>
 <table align="left"><tr><th align="left">❌ 0-0 · 11-12 21:00 <b>Elche CF v Sevilla</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>LaLiga (81.5 −2.9)</td><td>O1.5 75.6% <b>+0.8%</b><br>buy≥1.34 (+1.0% margin)</td><td>— none</td></tr></table>
 <table align="left"><tr><th align="left">✅ 1-1 · 11-12 21:15 <b>Académico de Viseu v Arouca</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Liga Portugal (79.7 −2.6)</td><td>U3.0 76.0% +3.7%<br>buy≥1.51 (+4.7% margin)</td><td>— none</td></tr></table>
+<table align="left"><tr><th align="left">✅ 1-2 · 12-12 06:00 <b>Cerezo Osaka v FC Machida Zelvia</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (89.8 +1.5)</td><td>U4.25 87.1% <b>−0.8%</b><br>buy≥1.20 (+2.9% margin)</td><td>✅ <b>FC Machida Zelvia O0.5</b> 81.2% +12.1%<br>buy≥1.29 (+4.5% margin) · team</td></tr></table>
 
 <br clear="all">
 
