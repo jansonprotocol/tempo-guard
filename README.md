@@ -6,7 +6,7 @@
 ## CURRENT CONFIRMED HITRATE: 84.4%
 
     lane                        Tip 1              Tip 2
-    all matches            1657 / 1963  84.4%    1100 / 1580  69.6%
+    all matches            1658 / 1964  84.4%    1100 / 1580  69.6%
     played lanes  >+1%     652 / 770  84.7%    1093 / 1570  69.6%
     placed bets            281 / 362  77.6%    ROI -0.7%
 
@@ -4260,7 +4260,6 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">🔵 12-12 20:15 <b>Śląsk Wrocław v Górnik Zabrze</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Ekstraklasa (80.0 −4.9)</td><td>U4.25 86.2% <b>+0.6%</b><br>buy≥1.26 (+7.2% margin)</td><td>— none</td></tr></table>
 <table align="left"><tr><th align="left">🔵 12-12 20:30 <b>BSC Young Boys v FC Lausanne-Sport</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Super League (83.4 +0.9)</td><td>O1.5 83.9% +2.8%<br>buy≥1.25 (+5.3% margin)</td><td><b>BSC Young Boys O1.5</b> 73.8% +23.9%<br>buy≥1.41 (+4.1% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · DNB1 86.9% +28.2% · buy≥1.21 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">🔵 13-12 01:00 <b>Guadalajara v Cruz Azul</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Liga MX (80.7 capped)</td><td>O1.5 69.3% <b>+0.0%</b><br>buy≥1.01 (+0.6% margin)</td><td><b>Guadalajara O1.5</b> 79.4% +31.1%<br>buy≥1.34 (+6.7% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · 12 83.2% +8.6% · buy≥1.26 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
-<table align="left"><tr><th align="left">🔴 LIVE 90'+5' 0-3 <b>Urawa Red Diamonds v Kawasaki Frontale</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (89.8 +1.5)</td><td>U4.25 87.3% <b>−0.5%</b><br>buy≥1.19 (+3.1% margin)<br><i>U4.25 holding · room for 1 · half from the 1st · 98% · fair 1.02</i></td><td>— none</td></tr></table>
 <table align="left"><tr><th align="left">🔵 13-12 11:30 <b>Kocaelispor v Genclerbirligi SK</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Süper Lig (87.3 −0.8)</td><td>U4.25 84.7% <b>+0.4%</b><br>buy≥1.19 (+6.1% margin)</td><td><b>Genclerbirligi SK U1.5</b> 75.4% +10.2%<br>buy≥1.38 (+4.3% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · DNB1 70.4% +9.5% · buy≥1.49 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">🔵 13-12 12:15 <b>PSV Eindhoven v SC Telstar</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Eredivisie (86.7 +0.4)</td><td>O1.5 87.2% +4.8%<br>buy≥1.23 (+9.0% margin)</td><td><b>PSV Eindhoven O1.5</b> 72.6% +22.7%<br>buy≥1.43 (+4.1% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · DNB1 83.4% +25.7% · buy≥1.26 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">🔵 13-12 12:15 <b>Korona Kielce v Jagiellonia Białystok</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Ekstraklasa (80.0 −4.9)</td><td>U4.25 86.2% <b>+0.6%</b><br>buy≥1.24 (+7.2% margin)</td><td>U3.75 72.7% +2.4%<br>buy≥1.29 (+1.3% margin) · floor −5.3</td></tr></table>
@@ -4501,7 +4500,7 @@ that premium the book is keeping the insurance money.
 
 ## ⚪ Completed FUTURE match bettips
 
-**Tip 1 — 1657 / 1963   ·   84.4%**   ·   **Tip 2 — 1100 / 1580   ·   69.6%**
+**Tip 1 — 1658 / 1964   ·   84.4%**   ·   **Tip 2 — 1100 / 1580   ·   69.6%**
 
 <table align="left"><tr><th align="left">✅ 0-0 · 02-09 00:30 <b>Londrina v Juventude</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Brasileirão Série B (83.1 −4.1)</td><td>U3.0 82.0% <b>+0.6%</b><br>buy≥1.33 (+3.5% margin)</td><td>✅ <b>Londrina U1.5</b> 75.0% +13.3%<br>buy≥1.39 (+4.2% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">✅ 1-2 · 02-09 03:00 <b>Fortaleza CEIF v Once Caldas</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Categoría Primera A (88.9 capped)</td><td>U4.25 86.0% <b>−5.3%</b><br>buy≥1.19 (+5.4% margin)</td><td>— none</td></tr></table>
@@ -9242,6 +9241,7 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">✅ 1-3 · 13-12 06:00 <b>Kyoto Purple Sanga v JEF United Chiba</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (89.8 +1.5)</td><td>U4.25 86.1% <b>−1.7%</b><br>buy≥1.20 (+2.2% margin)</td><td>✅ O1.75 75.4% +2.2%<br>buy≥1.40 (+1.0% margin) · floor −6.6</td></tr></table>
 <table align="left"><tr><th align="left">✅ 1-3 · 13-12 07:00 <b>Avispa Fukuoka v FC Tokyo</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (89.8 +1.5)</td><td>U4.25 84.3% <b>−3.5%</b><br>buy≥1.22 (+1.4% margin)</td><td>✅ <b>FC Tokyo O1.5</b> 60.4% +27.0%<br>buy≥1.71 (+3.2% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ DNB2 79.5% +35.6% · buy≥1.32 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">✅ 1-1 · 13-12 07:00 <b>Nagoya Grampus v Mito HollyHock</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (89.8 +1.5)</td><td>U4.25 90.0% +2.2%<br>buy≥1.17 (+5.0% margin)</td><td>✅ <b>Mito HollyHock U1.5</b> 75.0% +8.4%<br>buy≥1.39 (+4.2% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · ◦ DNB1 68.6% +12.5% · buy≥1.53 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
+<table align="left"><tr><th align="left">✅ 0-3 · 13-12 07:00 <b>Urawa Red Diamonds v Kawasaki Frontale</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (89.8 +1.5)</td><td>U4.25 87.3% <b>−0.5%</b><br>buy≥1.19 (+3.1% margin)</td><td>— none</td></tr></table>
 
 <br clear="all">
 
