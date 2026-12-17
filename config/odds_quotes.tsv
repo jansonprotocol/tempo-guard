@@ -11,11 +11,11 @@ Al-Hilal v Abha Club	3	DNB1	1.04	1.07	Winamax (FR)	1.04	11	1.07 Winamax (FR)|1.0
 Wisła Płock v Lech Poznań	1	O1.5	1.14	1.32	Pinnacle	1.14	14	1.32 Pinnacle|1.28 BetOnline.ag|1.28 Coolbet
 Wisła Płock v Lech Poznań	3	12	1.22	1.28	Pinnacle	1.25	18	1.28 Pinnacle|1.25 BetOnline.ag|1.25 Coolbet
 AS Monaco v Lincoln Red Imps FC	1	O1.5	1.03	1.03	1xBet		2	1.03 1xBet|1.01 Betsson
-AS Monaco v Lincoln Red Imps FC	2	O2.25	1.13	1.16	1xBet	1.10	9	1.16 1xBet|1.16 Betsson|1.15 Nordic Bet
-Ajax v Getafe	1	U4.5	1.21	1.24	1xBet	1.18	8	1.24 1xBet|1.22 Marathon Bet|1.21 LeoVegas (SE)
-Ajax v Getafe	2	U3.75	1.56	1.61	1xBet	1.54	8	1.61 1xBet|1.58 Marathon Bet|1.57 LeoVegas (SE)
-FC Lugano v Sint Truiden	1	U4.5	1.21	1.36	Pinnacle	1.15	9	1.36 Pinnacle|1.28 1xBet|1.24 Marathon Bet
-FC Lugano v Sint Truiden	2	U3.75	1.58	1.86	Pinnacle	1.47	9	1.86 Pinnacle|1.69 1xBet|1.64 Marathon Bet
+AS Monaco v Lincoln Red Imps FC	2	O2.25	1.12	1.16	1xBet	1.10	9	1.16 1xBet|1.16 Betsson|1.15 Nordic Bet
+Ajax v Getafe	1	U4.5	1.24	1.35	Pinnacle	1.18	9	1.35 Pinnacle|1.27 1xBet|1.25 Nordic Bet
+Ajax v Getafe	2	U3.75	1.63	1.85	Pinnacle	1.54	9	1.85 Pinnacle|1.67 Nordic Bet|1.66 1xBet
+FC Lugano v Sint Truiden	1	U4.5	1.21	1.35	Pinnacle	1.15	9	1.35 Pinnacle|1.28 1xBet|1.24 Marathon Bet
+FC Lugano v Sint Truiden	2	U3.75	1.58	1.85	Pinnacle	1.47	9	1.85 Pinnacle|1.69 1xBet|1.64 Marathon Bet
 FC Midtjylland v Hajduk Split	1	O1.5	1.18	1.32	BetOnline.ag	1.14	9	1.32 BetOnline.ag|1.32 Coolbet|1.27 Pinnacle
 FC Midtjylland v Hajduk Split	2	O2.25	1.66	2.08	BetOnline.ag	1.56	9	2.08 BetOnline.ag|2.06 Coolbet|1.85 Pinnacle
 FC Nordsjaelland v KuPS Kuopio	1	U4.5	1.42	1.48	1xBet	1.35	9	1.48 1xBet|1.43 Coolbet|1.43 Marathon Bet
@@ -29,7 +29,7 @@ Crewe Alexandra v Salford City	3	12	1.24	1.27	Unibet (NL)	1.27	15	1.27 Unibet (N
 Amed SK v Goztepe	1	O1.5	1.21	1.26	1xBet	1.17	15	1.26 1xBet|1.26 Pinnacle|1.23 TOTO
 Amed SK v Goztepe	2	O2.25	1.76	1.83	1xBet	1.65	14	1.83 1xBet|1.83 Pinnacle|1.76 Betsson
 Amed SK v Goztepe	3	12	1.28	1.32	1xBet	1.28	20	1.32 1xBet|1.31 GTbets|1.30 Pinnacle
-Kasimpasa SK v Fenerbahce	1	O1.5	1.12	1.26	Pinnacle	1.12	15	1.26 Pinnacle|1.23 Coolbet|1.22 BetOnline.ag
+Kasimpasa SK v Fenerbahce	1	O1.5	1.12	1.28	Pinnacle	1.12	15	1.28 Pinnacle|1.23 Coolbet|1.22 BetOnline.ag
 Kasimpasa SK v Fenerbahce	3	12	1.17	1.21	1xBet	1.19	20	1.21 1xBet|1.19 Unibet (SE)|1.19 Unibet (NL)
 1. FC Nürnberg v VfL Osnabrück	1	U4.5	1.14	1.20	TOTO	1.18	14	1.20 TOTO|1.18 LeoVegas (SE)|1.18 Unibet (NL)
 1. FC Nürnberg v VfL Osnabrück	2	U3.75	1.47	1.54	LeoVegas (SE)	1.54	13	1.54 LeoVegas (SE)|1.54 Unibet (NL)|1.54 Unibet (SE)
@@ -64,8 +64,8 @@ Cambridge United v Stevenage	3	DNB1	1.60	1.63	BetOnline.ag	1.58	14	1.63 BetOnlin
 Lecce v Inter Milan	1	O1.5	1.08	1.13	1xBet	1.08	17	1.13 1xBet|1.12 TOTO|1.11 Coolbet
 Lecce v Inter Milan	3	DNB2	1.14	1.18	Winamax (DE)	1.14	22	1.18 Winamax (DE)|1.16 PMU (FR)|1.15 Betclic (FR)
 West Bromwich Albion v Sheffield United	1	O1.5	1.30	1.34	TOTO	1.29	15	1.34 TOTO|1.33 Betsson|1.33 Nordic Bet
-Vancouver Whitecaps FC v New England Revolution	1	U4.5	1.14	1.19	1xBet	1.17	16	1.19 1xBet|1.18 TOTO|1.17 LeoVegas (SE)
-Vancouver Whitecaps FC v New England Revolution	2	U3.75	1.44	1.50	1xBet	1.48	15	1.50 1xBet|1.48 LeoVegas (SE)|1.48 Unibet (NL)
+Vancouver Whitecaps FC v New England Revolution	1	U4.5	1.14	1.19	1xBet	1.17	16	1.19 1xBet|1.18 TOTO|1.17 Nordic Bet
+Vancouver Whitecaps FC v New England Revolution	2	U3.75	1.44	1.50	1xBet	1.48	15	1.50 1xBet|1.48 Nordic Bet|1.48 Betsson
 Vancouver Whitecaps FC v New England Revolution	3	DNB1	1.25	1.28	Winamax (FR)	1.27	21	1.28 Winamax (FR)|1.27 PMU (FR)|1.27 888sport
 JEF United Chiba v Cerezo Osaka	1	U4.5	1.10	1.13	TOTO	1.10	13	1.13 TOTO|1.12 Pinnacle|1.12 1xBet
 JEF United Chiba v Cerezo Osaka	3	12	1.27	1.32	Pinnacle	1.26	18	1.32 Pinnacle|1.32 1xBet|1.31 BetOnline.ag
