@@ -3,6 +3,7 @@
 # A fix is an alias in config/team_aliases.json where the club is stored under another
 # spelling, or nothing at all where the league has no store — then there is no history
 # to price it with and the refusal is the right answer.
-# as of 2026-12-19 10:42 UTC
+# as of 2026-12-20 10:45 UTC
 # code	fixture	why
 GRE-SL	OFI Crete v Kalamata FC	away name unresolved
+NOR-EL	HamKam v Kongsvinger	away name unresolved
