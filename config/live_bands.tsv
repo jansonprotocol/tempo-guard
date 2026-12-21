@@ -11,7 +11,7 @@
 # every INT-* code pooled under league 'INT' (source 'family'), read only
 # where the league's own row is thin, at the same floor.
 # Thresholds: safe >= 79, cautious >= 77, else unsafe.
-# written	2026-12-19
+# written	2026-12-21
 # The 'flip' rows: priced plays with that tag that also print that lane,
 # paired on the board's last 21 days — n cards where tip 1 graded and
 # that lane won or lost (a push on the lane is no bet), hit = THAT lane,
@@ -20,18 +20,18 @@
 # settled cards, red out; 'decline' under 77% on 15+ cards, else
 # 'keep', the seed under the floor. A declined combo files under Declined.
 # league	lane	band	n	hit	said	label	source
-*	athena	+1 up	14314	83.5	82.6	safe	global
-*	athena	−1..+1	6865	83.4	82.7	safe	global
-*	athena	−4..−1	3698	86.4	84.3	safe	global
-*	athena	−4 down	3632	86.8	82.6	safe	global
-*	watch	+1 up	917	82.7	82.1	safe	global
-*	watch	−1..+1	368	85.6	81.5	safe	global
-*	watch	−4..−1	252	86.1	84.4	safe	global
-*	watch	−4 down	193	79.8	84.0	safe	global
-*	priced	+1 up	616	72.6	81.2	unsafe	global
-*	priced	−1..+1	246	76.0	79.8	unsafe	global
-*	priced	−4..−1	117	75.2	83.5	unsafe	global
-*	priced	−4 down	83	72.3	84.1	unsafe	global
+*	athena	+1 up	14345	83.5	82.6	safe	global
+*	athena	−1..+1	6866	83.5	82.6	safe	global
+*	athena	−4..−1	3710	86.4	84.3	safe	global
+*	athena	−4 down	3652	86.6	82.6	safe	global
+*	watch	+1 up	916	82.6	82.1	safe	global
+*	watch	−1..+1	363	85.4	81.5	safe	global
+*	watch	−4..−1	248	86.3	84.4	safe	global
+*	watch	−4 down	192	79.7	84.0	safe	global
+*	priced	+1 up	618	72.8	81.1	unsafe	global
+*	priced	−1..+1	243	76.1	79.8	unsafe	global
+*	priced	−4..−1	117	75.2	83.4	unsafe	global
+*	priced	−4 down	82	72.0	84.1	unsafe	global
 ALG-L1	athena	+1 up	88	86.4	85.4	safe	league
 ALG-L1	athena	−1..+1	14	92.9	82.6	safe	thin
 ALG-L1	athena	−4..−1	44	97.7	89.2	safe	thin
@@ -47,10 +47,10 @@ AUT-BL	athena	+1 up	130	80.0	78.6	safe	league
 AUT-BL	athena	−1..+1	21	85.7	76.7	safe	thin
 AUT-BL	athena	−4..−1	148	86.5	82.7	safe	league
 AUT-BL	athena	−4 down	11	90.9	82.6	safe	thin
-BEL-PL	athena	+1 up	153	85.0	81.1	safe	league
+BEL-PL	athena	+1 up	152	84.9	81.2	safe	league
 BEL-PL	athena	−1..+1	141	88.7	82.9	safe	league
-BEL-PL	athena	−4..−1	8	62.5	75.6	safe	thin
-BEL-PL	athena	−4 down	47	78.7	85.3	safe	thin
+BEL-PL	athena	−4..−1	9	66.7	75.5	safe	thin
+BEL-PL	athena	−4 down	54	81.5	85.3	safe	league
 BEL-PL	watch	+1 up	64	85.9	83.8	safe	league
 BEL-PL	watch	−1..+1	59	84.7	83.3	safe	league
 BEL-PL	watch	−4..−1	6	83.3	76.0	safe	thin
@@ -90,54 +90,54 @@ EGY-PL	athena	+1 up	234	82.5	82.2	safe	league
 EGY-PL	athena	−1..+1	27	70.4	79.2	safe	thin
 EGY-PL	athena	−4..−1	2	100.0	84.5	safe	thin
 EGY-PL	athena	−4 down	144	86.8	84.4	safe	league
-ENG-CH	athena	+1 up	337	77.4	78.3	cautious	league
+ENG-CH	athena	+1 up	339	77.6	78.3	cautious	league
 ENG-CH	athena	−1..+1	3	100.0	74.7	safe	thin
-ENG-CH	athena	−4 down	177	91.0	83.6	safe	league
-ENG-CH	watch	+1 up	70	80.0	78.1	safe	league
+ENG-CH	athena	−4 down	176	90.9	83.6	safe	league
+ENG-CH	watch	+1 up	70	80.0	78.0	safe	league
 ENG-CH	watch	−1..+1	2	100.0	72.9	safe	thin
-ENG-CH	watch	−4 down	39	82.1	83.6	safe	thin
+ENG-CH	watch	−4 down	38	81.6	83.6	safe	thin
 ENG-CH	priced	+1 up	32	84.4	79.5	unsafe	thin
 ENG-CH	priced	−1..+1	2	50.0	72.4	unsafe	thin
 ENG-CH	priced	−4 down	8	75.0	83.6	unsafe	thin
 ENG-CH	priced	all	42	81.0	79.9	cautious	thin
-ENG-L1	athena	+1 up	358	81.0	77.7	safe	league
+ENG-L1	athena	+1 up	354	81.1	77.7	safe	league
 ENG-L1	athena	−1..+1	15	80.0	73.2	safe	thin
-ENG-L1	athena	−4 down	298	85.6	83.1	safe	league
-ENG-L2	athena	+1 up	343	85.4	86.9	safe	league
-ENG-L2	athena	−1..+1	269	85.5	87.2	safe	league
-ENG-L2	athena	−4..−1	179	87.2	85.2	safe	league
-ENG-L2	athena	−4 down	5	100.0	85.2	safe	thin
+ENG-L1	athena	−4 down	302	85.1	83.1	safe	league
+ENG-L2	athena	+1 up	339	85.5	86.9	safe	league
+ENG-L2	athena	−1..+1	262	85.1	87.2	safe	league
+ENG-L2	athena	−4..−1	183	86.9	85.3	safe	league
+ENG-L2	athena	−4 down	11	72.7	85.3	safe	thin
 ENG-NL	athena	+1 up	581	85.4	82.9	safe	league
 ENG-NL	athena	−1..+1	162	84.6	81.3	safe	league
 ENG-NL	athena	−4..−1	5	60.0	76.1	safe	thin
-ENG-PL	athena	+1 up	322	86.6	84.2	safe	league
-ENG-PL	athena	−1..+1	71	88.7	81.5	safe	league
+ENG-PL	athena	+1 up	325	86.8	84.2	safe	league
+ENG-PL	athena	−1..+1	73	87.7	81.5	safe	league
 ENG-PL	athena	−4..−1	6	33.3	78.9	safe	thin
-ENG-PL	watch	+1 up	141	84.4	83.7	safe	league
-ENG-PL	watch	−1..+1	37	81.1	81.0	safe	thin
+ENG-PL	watch	+1 up	140	84.3	83.7	safe	league
+ENG-PL	watch	−1..+1	35	80.0	81.0	safe	thin
 ENG-PL	watch	−4..−1	3	100.0	78.5	safe	thin
-ENG-PL	priced	+1 up	109	75.2	83.3	unsafe	league
-ENG-PL	priced	−1..+1	50	78.0	81.1	cautious	league
+ENG-PL	priced	+1 up	108	75.9	83.3	unsafe	league
+ENG-PL	priced	−1..+1	48	79.2	81.0	unsafe	thin
 ENG-PL	priced	−4..−1	1	0.0	78.4	unsafe	thin
-ENG-PL	priced	all	160	75.6	82.5	unsafe	pooled
+ENG-PL	priced	all	157	76.4	82.6	unsafe	pooled
 ESP-L2	athena	+1 up	10	80.0	75.2	safe	thin
-ESP-L2	athena	−1..+1	177	77.4	77.6	cautious	league
-ESP-L2	athena	−4 down	361	85.9	84.3	safe	league
+ESP-L2	athena	−1..+1	175	77.7	77.6	cautious	league
+ESP-L2	athena	−4 down	365	85.2	84.3	safe	league
 ESP-L2	watch	+1 up	1	100.0	85.1	safe	thin
-ESP-L2	watch	−1..+1	44	84.1	78.6	safe	thin
+ESP-L2	watch	−1..+1	41	82.9	78.4	safe	thin
 ESP-L2	watch	−4 down	74	77.0	84.3	cautious	league
-ESP-L2	priced	−1..+1	35	74.3	78.0	unsafe	thin
-ESP-L2	priced	−4 down	43	67.4	84.3	unsafe	thin
-ESP-L2	priced	all	78	70.5	81.5	unsafe	pooled
-ESP-LL	athena	+1 up	371	81.7	79.1	safe	league
+ESP-L2	priced	−1..+1	34	73.5	77.9	unsafe	thin
+ESP-L2	priced	−4 down	42	66.7	84.3	unsafe	thin
+ESP-L2	priced	all	76	69.7	81.4	unsafe	pooled
+ESP-LL	athena	+1 up	372	82.0	79.1	safe	league
 ESP-LL	athena	−1..+1	3	100.0	73.6	safe	thin
 ESP-LL	athena	−4..−1	147	93.2	84.7	safe	league
 ESP-LL	watch	+1 up	42	95.2	78.7	safe	thin
-ESP-LL	watch	−4..−1	31	83.9	84.8	safe	thin
+ESP-LL	watch	−4..−1	29	82.8	84.8	safe	thin
 ESP-LL	priced	+1 up	31	74.2	78.6	unsafe	thin
 ESP-LL	priced	−1..+1	4	50.0	73.6	unsafe	thin
-ESP-LL	priced	−4..−1	12	66.7	83.8	unsafe	thin
-ESP-LL	priced	all	47	70.2	79.5	cautious	thin
+ESP-LL	priced	−4..−1	12	66.7	82.8	unsafe	thin
+ESP-LL	priced	all	47	70.2	79.3	cautious	thin
 FIN-VL	athena	+1 up	163	83.4	83.6	safe	league
 FIN-VL	athena	−1..+1	139	82.7	83.9	safe	league
 FIN-VL	athena	−4..−1	50	86.0	81.9	safe	league
@@ -152,26 +152,26 @@ FRA-L1	priced	+1 up	36	61.1	79.6	unsafe	thin
 FRA-L1	priced	−1..+1	27	81.5	79.5	unsafe	thin
 FRA-L1	priced	−4..−1	20	75.0	83.3	unsafe	thin
 FRA-L1	priced	all	83	71.1	80.4	unsafe	pooled
-FRA-L2	athena	+1 up	128	72.7	80.1	unsafe	league
+FRA-L2	athena	+1 up	129	72.9	80.1	unsafe	league
 FRA-L2	athena	−1..+1	5	80.0	78.2	safe	thin
 FRA-L2	athena	−4..−1	5	80.0	83.3	safe	thin
-FRA-L2	athena	−4 down	298	88.3	84.0	safe	league
+FRA-L2	athena	−4 down	297	88.2	84.0	safe	league
 FRA-L2	watch	+1 up	23	78.3	80.4	safe	thin
 FRA-L2	watch	−4 down	77	80.5	84.0	safe	league
 FRA-L2	priced	+1 up	19	57.9	80.1	unsafe	thin
 FRA-L2	priced	−4 down	32	78.1	84.0	unsafe	thin
 FRA-L2	priced	all	51	70.6	82.5	unsafe	pooled
-GER-B2	athena	+1 up	244	84.8	83.5	safe	league
+GER-B2	athena	+1 up	251	84.5	83.5	safe	league
 GER-B2	athena	−1..+1	111	83.8	81.2	safe	league
 GER-B2	athena	−4..−1	7	71.4	78.9	safe	thin
 GER-B2	watch	+1 up	136	80.1	83.4	safe	league
-GER-B2	watch	−1..+1	51	84.3	81.1	safe	league
+GER-B2	watch	−1..+1	52	84.6	81.1	safe	league
 GER-B2	watch	−4..−1	1	100.0	79.2	safe	thin
-GER-B2	priced	+1 up	43	79.1	83.5	unsafe	thin
+GER-B2	priced	+1 up	42	78.6	83.5	unsafe	thin
 GER-B2	priced	−1..+1	12	75.0	80.9	unsafe	thin
-GER-B2	priced	all	55	78.2	82.9	cautious	pooled
-GER-BL	athena	+1 up	322	87.0	83.5	safe	league
-GER-BL	athena	−1..+1	77	81.8	80.6	safe	league
+GER-B2	priced	all	54	77.8	82.9	cautious	pooled
+GER-BL	athena	+1 up	327	86.9	83.5	safe	league
+GER-BL	athena	−1..+1	80	82.5	80.6	safe	league
 GER-BL	athena	−4..−1	6	66.7	81.5	safe	thin
 GER-BL	watch	+1 up	93	81.7	83.2	safe	league
 GER-BL	watch	−1..+1	33	87.9	81.4	safe	thin
@@ -179,7 +179,7 @@ GER-BL	watch	−4..−1	1	100.0	80.6	safe	thin
 GER-BL	priced	+1 up	51	68.6	82.8	unsafe	league
 GER-BL	priced	−1..+1	15	86.7	82.5	unsafe	thin
 GER-BL	priced	all	66	72.7	82.8	unsafe	pooled
-GRE-SL	athena	+1 up	162	84.0	78.7	safe	league
+GRE-SL	athena	+1 up	167	83.2	78.7	safe	league
 GRE-SL	athena	−4..−1	3	100.0	72.4	safe	thin
 GRE-SL	athena	−4 down	129	90.7	82.1	safe	league
 GRE-SL	watch	+1 up	24	70.8	78.3	safe	thin
@@ -209,9 +209,9 @@ INT-UEFA	athena	−4 down	33	75.8	80.8	safe	thin
 IRL-PD	athena	+1 up	1	100.0	73.2	safe	thin
 IRL-PD	athena	−1..+1	131	72.5	76.5	unsafe	league
 IRL-PD	athena	−4 down	206	88.3	84.8	safe	league
-ITA-SA	athena	+1 up	24	95.8	80.8	safe	thin
-ITA-SA	athena	−1..+1	16	81.2	73.0	safe	thin
-ITA-SA	athena	−4..−1	301	90.0	85.8	safe	league
+ITA-SA	athena	+1 up	25	92.0	80.7	safe	thin
+ITA-SA	athena	−1..+1	17	82.4	73.0	safe	thin
+ITA-SA	athena	−4..−1	306	90.2	85.8	safe	league
 ITA-SA	athena	−4 down	7	100.0	84.0	safe	thin
 ITA-SA	watch	−4..−1	121	89.3	85.9	safe	league
 ITA-SA	watch	−4 down	3	100.0	84.0	safe	thin
@@ -219,14 +219,14 @@ ITA-SA	priced	+1 up	1	100.0	79.0	unsafe	thin
 ITA-SA	priced	−1..+1	16	93.8	73.3	unsafe	thin
 ITA-SA	priced	−4..−1	55	80.0	85.9	safe	league
 ITA-SA	priced	all	72	83.3	83.0	safe	pooled
-ITA-SB	athena	+1 up	348	80.5	78.1	safe	league
+ITA-SB	athena	+1 up	356	80.9	78.0	safe	league
 ITA-SB	athena	−1..+1	91	80.2	77.0	safe	league
 ITA-SB	athena	−4..−1	8	50.0	76.2	safe	thin
-ITA-SB	watch	+1 up	41	85.4	77.5	safe	thin
+ITA-SB	watch	+1 up	40	85.0	77.4	safe	thin
 ITA-SB	watch	−1..+1	8	62.5	76.5	safe	thin
-ITA-SB	priced	+1 up	48	81.2	75.7	unsafe	thin
+ITA-SB	priced	+1 up	51	82.4	75.6	safe	league
 ITA-SB	priced	−1..+1	1	0.0	76.9	unsafe	thin
-ITA-SB	priced	all	49	79.6	75.7	cautious	thin
+ITA-SB	priced	all	52	80.8	75.7	safe	pooled
 JPN-J1	athena	+1 up	330	90.0	89.4	safe	league
 JPN-J1	athena	−1..+1	259	87.3	88.4	safe	league
 JPN-J1	athena	−4..−1	146	87.7	86.3	safe	league
@@ -244,22 +244,22 @@ MLS	athena	−4..−1	239	79.1	80.5	safe	league
 NED-D2	athena	+1 up	503	83.1	83.1	safe	league
 NED-D2	athena	−1..+1	194	76.8	81.3	unsafe	league
 NED-D2	athena	−4..−1	13	69.2	80.2	safe	thin
-NED-D2	athena	−4 down	50	86.0	83.4	safe	league
-NED-ED	athena	+1 up	298	88.6	84.2	safe	league
-NED-ED	athena	−1..+1	54	81.5	81.1	safe	league
+NED-D2	athena	−4 down	51	86.3	83.4	safe	league
+NED-ED	athena	+1 up	302	88.1	84.2	safe	league
+NED-ED	athena	−1..+1	56	80.4	81.1	safe	league
 NED-ED	athena	−4..−1	2	100.0	79.8	safe	thin
-NED-ED	watch	+1 up	82	80.5	83.9	safe	league
-NED-ED	watch	−1..+1	32	93.8	81.4	safe	thin
+NED-ED	watch	+1 up	83	80.7	83.9	safe	league
+NED-ED	watch	−1..+1	31	93.5	81.3	safe	thin
 NED-ED	watch	−4..−1	4	50.0	80.3	safe	thin
-NED-ED	priced	+1 up	62	80.6	83.1	safe	league
+NED-ED	priced	+1 up	63	81.0	83.0	safe	league
 NED-ED	priced	−1..+1	17	76.5	81.5	unsafe	thin
-NED-ED	priced	all	79	79.7	82.7	safe	pooled
+NED-ED	priced	all	80	80.0	82.7	safe	pooled
 NGA-PL	athena	+1 up	287	88.5	86.3	safe	league
 NGA-PL	athena	−1..+1	91	90.1	84.9	safe	league
 NGA-PL	athena	−4..−1	181	94.5	91.5	safe	league
 NGA-PL	athena	−4 down	7	85.7	89.3	safe	thin
 NOR-EL	athena	+1 up	341	81.8	84.3	safe	league
-NOR-EL	athena	−1..+1	83	79.5	81.2	safe	league
+NOR-EL	athena	−1..+1	83	80.7	81.3	safe	league
 NOR-EL	athena	−4..−1	3	100.0	79.2	safe	thin
 NOR-EL	athena	−4 down	33	93.9	85.5	safe	thin
 PAR-D1	athena	+1 up	39	87.2	84.2	safe	thin
@@ -272,12 +272,12 @@ POL-EK	athena	+1 up	146	80.8	79.6	safe	league
 POL-EK	athena	−1..+1	342	87.4	85.9	safe	league
 POL-EK	athena	−4..−1	63	87.3	84.6	safe	league
 POL-EK	athena	−4 down	19	68.4	85.8	safe	thin
-POR-PL	athena	+1 up	310	82.6	79.7	safe	league
+POR-PL	athena	+1 up	304	82.2	79.7	safe	league
 POR-PL	athena	−1..+1	2	100.0	75.1	safe	thin
-POR-PL	athena	−4..−1	99	88.9	84.1	safe	league
+POR-PL	athena	−4..−1	102	89.2	84.1	safe	league
 POR-PL	watch	+1 up	36	72.2	78.4	safe	thin
 POR-PL	watch	−1..+1	3	66.7	76.1	safe	thin
-POR-PL	watch	−4..−1	20	95.0	84.1	safe	thin
+POR-PL	watch	−4..−1	19	94.7	84.1	safe	thin
 POR-PL	priced	+1 up	42	66.7	78.6	unsafe	thin
 POR-PL	priced	−1..+1	1	100.0	76.1	unsafe	thin
 POR-PL	priced	−4..−1	9	77.8	81.5	unsafe	thin
@@ -307,8 +307,8 @@ SCO-L2	athena	+1 up	171	77.2	77.7	cautious	league
 SCO-L2	athena	−1..+1	5	80.0	75.3	safe	thin
 SCO-L2	athena	−4..−1	15	93.3	81.4	safe	thin
 SCO-L2	athena	−4 down	108	88.0	82.7	safe	league
-SCO-PL	athena	+1 up	203	87.7	83.5	safe	league
-SCO-PL	athena	−1..+1	82	86.6	82.9	safe	league
+SCO-PL	athena	+1 up	208	87.5	83.5	safe	league
+SCO-PL	athena	−1..+1	80	88.8	82.8	safe	league
 SCO-PL	watch	+1 up	60	90.0	83.2	safe	league
 SCO-PL	watch	−1..+1	46	84.8	82.7	safe	thin
 SCO-PL	watch	−4..−1	2	100.0	76.4	safe	thin
@@ -321,12 +321,12 @@ SUI-SL	athena	−4..−1	5	100.0	77.0	safe	thin
 SWE-AL	athena	+1 up	197	78.7	80.3	cautious	league
 SWE-AL	athena	−1..+1	139	79.9	81.3	safe	league
 SWE-AL	athena	−4..−1	111	86.5	83.4	safe	league
-TUR-SL	athena	+1 up	241	88.8	84.1	safe	league
-TUR-SL	athena	−1..+1	163	90.8	84.2	safe	league
-TUR-SL	athena	−4..−1	60	88.3	81.8	safe	league
+TUR-SL	athena	+1 up	245	89.0	84.1	safe	league
+TUR-SL	athena	−1..+1	167	91.0	84.2	safe	league
+TUR-SL	athena	−4..−1	59	88.1	81.8	safe	league
 TUR-SL	watch	+1 up	51	80.4	84.0	safe	league
 TUR-SL	watch	−1..+1	29	89.7	84.0	safe	thin
-TUR-SL	watch	−4..−1	13	76.9	82.0	safe	thin
+TUR-SL	watch	−4..−1	12	83.3	82.1	safe	thin
 TUR-SL	priced	+1 up	36	55.6	83.9	unsafe	thin
 TUR-SL	priced	−1..+1	14	64.3	84.0	unsafe	thin
 TUR-SL	priced	−4..−1	9	55.6	82.3	unsafe	thin
@@ -358,38 +358,38 @@ UKR-PL	athena	+1 up	269	81.4	81.2	safe	league
 UKR-PL	athena	−1..+1	28	82.1	77.7	safe	thin
 UKR-PL	athena	−4..−1	2	50.0	84.3	safe	thin
 UKR-PL	athena	−4 down	108	90.7	84.3	safe	league
-flipbank	flip	unsafe tip3	223	78.5	69.1	flipped	bank
-flip	flip	unsafe tip3	74	75.7	77.0	hold	board
-flipbank	flip	unsafe tip2	420	60.0	69.3	hold	bank
-flip	flip	unsafe tip2	88	63.6	77.3	hold	board
-flipbank	flip	cautious tip3	179	77.7	74.3	hold	bank
-flip	flip	cautious tip3	89	69.7	77.5	hold	board
-flipbank	flip	cautious tip2	312	67.3	77.6	hold	bank
-flip	flip	cautious tip2	162	62.3	75.9	hold	board
-flipbank	flip	safe tip3	92	75.0	78.3	hold	bank
-flip	flip	safe tip3	10	70.0	60.0	hold	bank
-flipbank	flip	safe tip2	107	73.8	79.4	hold	bank
-flip	flip	safe tip2	11	72.7	81.8	hold	bank
-combobank	athena	clean	21910	84.6	83.1	keep	bank
-combo	athena	clean	1172	86.2	83.3	keep	board
-combobank	athena	score under 0	3835	82.0	82.1	keep	bank
-combo	athena	score under 0	129	79.1	82.3	keep	board
-combobank	athena	score under 0 + over lane	2764	81.4	79.9	keep	bank
-combo	athena	score under 0 + over lane	219	86.8	80.7	keep	board
-combobank	priced	priced play	540	73.5	82.4	decline	bank
-combo	priced	priced play	796	77.4	81.6	keep	board
-combobank	priced	score under 0 + priced play	218	74.3	81.8	decline	bank
-combo	priced	score under 0 + priced play	256	78.1	81.0	keep	board
-combobank	priced	score under 0 + priced play + over lane	304	73.0	78.9	decline	bank
-combo	priced	score under 0 + priced play + over lane	236	75.0	81.2	decline	board
-combobank	watch	score under 0 + watch card	391	81.6	82.1	keep	bank
-combo	watch	score under 0 + watch card	285	80.7	81.5	keep	board
-combobank	watch	score under 0 + watch card + over lane	371	83.8	80.1	keep	bank
-combo	watch	score under 0 + watch card + over lane	213	79.3	79.8	keep	board
-combobank	watch	watch card	968	83.9	83.5	keep	bank
-combo	watch	watch card	914	82.1	81.6	keep	board
+flipbank	flip	unsafe tip3	252	78.2	69.4	flipped	bank
+flip	flip	unsafe tip3	81	67.9	75.3	hold	board
+flipbank	flip	unsafe tip2	492	61.0	70.5	hold	bank
+flip	flip	unsafe tip2	96	62.5	77.1	hold	board
+flipbank	flip	cautious tip3	164	77.4	75.0	hold	bank
+flip	flip	cautious tip3	67	76.1	65.7	flipped	board
+flipbank	flip	cautious tip2	232	67.7	76.7	hold	bank
+flip	flip	cautious tip2	129	66.7	70.5	hold	board
+flipbank	flip	safe tip3	79	77.2	78.5	hold	bank
+flip	flip	safe tip3	14	71.4	85.7	hold	bank
+flipbank	flip	safe tip2	113	72.6	82.3	hold	bank
+flip	flip	safe tip2	13	53.8	84.6	hold	bank
+combobank	athena	clean	21963	84.5	83.1	keep	bank
+combo	athena	clean	1186	86.3	83.3	keep	board
+combobank	athena	score under 0	3809	82.1	82.1	keep	bank
+combo	athena	score under 0	132	78.8	82.3	keep	board
+combobank	athena	score under 0 + over lane	2801	81.5	79.9	keep	bank
+combo	athena	score under 0 + over lane	231	87.0	80.7	keep	board
+combobank	priced	priced play	549	73.2	82.3	decline	bank
+combo	priced	priced play	819	77.3	81.7	keep	board
+combobank	priced	score under 0 + priced play	209	75.1	81.8	decline	bank
+combo	priced	score under 0 + priced play	267	78.7	81.0	keep	board
+combobank	priced	score under 0 + priced play + over lane	302	73.5	78.9	decline	bank
+combo	priced	score under 0 + priced play + over lane	252	74.2	81.4	decline	board
+combobank	watch	score under 0 + watch card	384	82.3	82.2	keep	bank
+combo	watch	score under 0 + watch card	296	80.7	81.5	keep	board
+combobank	watch	score under 0 + watch card + over lane	379	84.2	80.1	keep	bank
+combo	watch	score under 0 + watch card + over lane	224	79.5	79.8	keep	board
+combobank	watch	watch card	956	83.4	83.5	keep	bank
+combo	watch	watch card	934	82.2	81.6	keep	board
 release	O1.0	under 75	23	87.0	12.0	declined	too few
-release	O1.5	under 75	331	82.2	51.8	released	halves 81.4/82.6
+release	O1.5	under 75	341	82.7	52.4	released	halves 82.1/83.0
 release	U2.75	under 75	1	0.0	62.6	declined	too few
-release	U3.0	under 75	224	75.9	74.2	declined	halves 73.9/83.3
+release	U3.0	under 75	223	75.8	74.2	declined	halves 73.3/85.1
 release	U4.25	under 75	1	100.0	64.3	declined	too few
