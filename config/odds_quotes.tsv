@@ -7,9 +7,9 @@
 Braga v Académico de Viseu	1	U4.5	1.12	1.16	TOTO	1.13	13	1.16 TOTO|1.15 Tipico|1.14 GTbets
 Braga v Académico de Viseu	3	DNB1	1.19	1.21	Winamax (FR)	1.20	18	1.21 Winamax (FR)|1.20 Winamax (DE)|1.20 Betclic (FR)
 Mansfield Town v Leyton Orient	1	O1.5	1.16	1.29	Coolbet	1.16	11	1.29 Coolbet|1.26 Pinnacle|1.22 BetOnline.ag
-Mansfield Town v Leyton Orient	2	U4.5	1.12	1.21	TOTO	1.12	11	1.21 TOTO|1.15 1xBet|1.15 Marathon Bet
-Sporting Lisbon v Estoril	1	O1.5	1.06	1.10	Pinnacle	1.05	12	1.10 Pinnacle|1.10 TOTO|1.07 Betsson
-Sporting Lisbon v Estoril	3	DNB1	1.10	1.11	Winamax (FR)	1.10	17	1.11 Winamax (FR)|1.11 BetOnline.ag|1.10 Winamax (DE)
+Mansfield Town v Leyton Orient	2	U4.5	1.12	1.21	TOTO	1.11	11	1.21 TOTO|1.15 1xBet|1.15 Marathon Bet
+Sporting Lisbon v Estoril	1	O1.5	1.07	1.10	Pinnacle	1.05	11	1.10 Pinnacle|1.10 TOTO|1.07 Coolbet
+Sporting Lisbon v Estoril	3	DNB1	1.10	1.11	Winamax (FR)	1.10	17	1.11 Winamax (FR)|1.10 Unibet (FR)|1.10 Winamax (DE)
 Olympiakos Piraeus v AEK Athens	1	O1.5	1.24	1.27	Pinnacle	1.24	11	1.27 Pinnacle|1.27 Betsson|1.27 TOTO
 Club Brugge v Charleroi	1	O1.5	1.07	1.11	TOTO	1.07	12	1.11 TOTO|1.10 Pinnacle|1.09 1xBet
 Club Brugge v Charleroi	3	12	1.12	1.17	1xBet	1.11	18	1.17 1xBet|1.15 Pinnacle|1.14 Betsson
@@ -92,8 +92,8 @@ Everton v Sunderland	1	U4.5	1.07	1.13	Pinnacle	1.06	16	1.13 Pinnacle|1.10 1xBet|
 Everton v Sunderland	2	U3.75	1.26	1.36	Pinnacle	1.25	16	1.36 Pinnacle|1.30 1xBet|1.27 Unibet (SE)
 Fulham v Brighton and Hove Albion	1	U4.5	1.13	1.16	1xBet	1.13	17	1.16 1xBet|1.15 Coolbet|1.15 BetAnything
 Fulham v Brighton and Hove Albion	2	U3.75	1.39	1.43	1xBet	1.39	16	1.43 1xBet|1.42 BetAnything|1.41 Coolbet
-Ipswich Town v Brentford	1	U4.5	1.16	1.22	1xBet	1.17	17	1.22 1xBet|1.20 TOTO|1.18 Marathon Bet
-Ipswich Town v Brentford	2	U3.75	1.46	1.54	1xBet	1.48	16	1.54 1xBet|1.50 Marathon Bet|1.50 Betsson
+Ipswich Town v Brentford	1	U4.5	1.17	1.22	1xBet	1.17	17	1.22 1xBet|1.20 TOTO|1.19 Betsson
+Ipswich Town v Brentford	2	U3.75	1.48	1.54	1xBet	1.48	16	1.54 1xBet|1.52 Betsson|1.51 Nordic Bet
 Tottenham Hotspur v Bournemouth	1	U4.5	1.13	1.17	1xBet	1.12	17	1.17 1xBet|1.15 Coolbet|1.15 TOTO
 Celtic v Motherwell	1	O1.5	1.05	1.09	TOTO	1.06	13	1.09 TOTO|1.07 Pinnacle|1.06 BetOnline.ag
 Celtic v Motherwell	3	DNB1	1.13	1.15	BetOnline.ag	1.14	16	1.15 BetOnline.ag|1.15 Unibet (FR)|1.14 LeoVegas (SE)
@@ -122,7 +122,7 @@ Newcastle United v Manchester City	1	O1.5	1.14	1.27	Pinnacle	1.13	17	1.27 Pinnac
 Modena v Palermo	1	O1.5	1.20	1.26	Pinnacle	1.17	13	1.26 Pinnacle|1.26 TOTO|1.22 BetOnline.ag
 Modena v Palermo	2	O2.25	1.74	1.85	Pinnacle	1.66	12	1.85 Pinnacle|1.79 BetOnline.ag|1.75 Nordic Bet
 Modena v Palermo	3	DNB1	1.67	1.72	LeoVegas (SE)	1.72	18	1.72 LeoVegas (SE)|1.72 888sport|1.72 William Hill
-Hearts v Hibernian	1	O1.5	1.13	1.30	Pinnacle	1.12	13	1.30 Pinnacle|1.26 BetOnline.ag|1.17 TOTO
+Hearts v Hibernian	1	O1.5	1.13	1.30	Pinnacle	1.12	13	1.30 Pinnacle|1.25 BetOnline.ag|1.17 TOTO
 Hearts v Hibernian	3	DNB1	1.31	1.33	Unibet (FR)	1.28	15	1.33 Unibet (FR)|1.32 Codere (IT)|1.32 Nordic Bet
 Anderlecht v Sint Truiden	1	O1.5	1.14	1.26	Pinnacle	1.14	12	1.26 Pinnacle|1.24 BetOnline.ag|1.17 TOTO
 Anderlecht v Sint Truiden	3	12	1.21	1.25	1xBet	1.21	17	1.25 1xBet|1.24 Pinnacle|1.24 Nordic Bet
