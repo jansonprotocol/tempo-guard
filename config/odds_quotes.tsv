@@ -5,11 +5,11 @@
 # top: the three best book prices, best first, as 'price book|...'
 # fixture	which	lane	consensus	best	book	unibet_nl	books	top
 Braga v Académico de Viseu	1	U4.5	1.13	1.20	Tipico	1.13	13	1.20 Tipico|1.20 TOTO|1.16 Nordic Bet
-Braga v Académico de Viseu	3	DNB1	1.22	1.24	Winamax (FR)	1.20	18	1.24 Winamax (FR)|1.23 Winamax (DE)|1.23 Nordic Bet
+Braga v Académico de Viseu	3	DNB1	1.22	1.24	Winamax (FR)	1.20	18	1.24 Winamax (FR)|1.23 Nordic Bet|1.23 Winamax (DE)
 Mansfield Town v Leyton Orient	1	O1.5	1.16	1.39	BetOnline.ag	1.16	10	1.39 BetOnline.ag|1.29 Coolbet|1.27 Pinnacle
-Mansfield Town v Leyton Orient	2	U4.5	1.12	1.23	TOTO	1.11	11	1.23 TOTO|1.16 1xBet|1.16 Marathon Bet
+Mansfield Town v Leyton Orient	2	U4.5	1.12	1.20	TOTO	1.11	11	1.20 TOTO|1.16 1xBet|1.16 Marathon Bet
 Sporting Lisbon v Estoril	1	O1.5	1.07	1.11	Pinnacle	1.04	11	1.11 Pinnacle|1.10 BetOnline.ag|1.10 TOTO
-Sporting Lisbon v Estoril	3	DNB1	1.09	1.11	Unibet (FR)	1.09	17	1.11 Unibet (FR)|1.10 Winamax (DE)|1.10 Betclic (FR)
+Sporting Lisbon v Estoril	3	DNB1	1.09	1.11	Winamax (DE)	1.09	17	1.11 Winamax (DE)|1.11 Unibet (FR)|1.10 Winamax (FR)
 Olympiakos Piraeus v AEK Athens	1	O1.5	1.24	1.28	Pinnacle	1.24	11	1.28 Pinnacle|1.27 Betsson|1.26 TOTO
 Club Brugge v Charleroi	1	O1.5	1.07	1.11	TOTO	1.07	12	1.11 TOTO|1.10 Pinnacle|1.09 1xBet
 Club Brugge v Charleroi	3	12	1.12	1.17	1xBet	1.11	18	1.17 1xBet|1.15 Pinnacle|1.14 Betsson
