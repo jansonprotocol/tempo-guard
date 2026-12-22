@@ -3,6 +3,5 @@
 # A fix is an alias in config/team_aliases.json where the club is stored under another
 # spelling, or nothing at all where the league has no store — then there is no history
 # to price it with and the refusal is the right answer.
-# as of 2026-12-21 12:54 UTC
+# as of 2026-12-22 12:37 UTC
 # code	fixture	why
-NOR-EL	HamKam v Kongsvinger	away name unresolved
