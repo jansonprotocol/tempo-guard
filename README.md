@@ -6,7 +6,7 @@
 ## CURRENT CONFIRMED HITRATE: 84.4%
 
     lane                        Tip 1              Tip 2
-    all matches            1751 / 2074  84.4%    1179 / 1681  70.1%
+    all matches            1751 / 2075  84.4%    1179 / 1681  70.1%
     played lanes  >+1%     699 / 828  84.4%    1172 / 1671  70.1%
     placed bets            281 / 362  77.6%    ROI -0.7%
 
@@ -4377,7 +4377,6 @@ that premium the book is keeping the insurance money.
 > [!NOTE]
 > Every fixture Athena has priced that has not finished, playable or not — this and the completed block are the ENGINE's record. The typed source is `config/fixtures.tsv`; grade a fixture there and re-render with `python scripts/board.py`. The numbers after each league are its **(hit gap)** over its last 200 replayed matches — read the gap before trusting a row.
 
-<table align="left"><tr><th align="left">🔴 LIVE 90'+4' 3-2 <b>Braga v Académico de Viseu</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Liga Portugal (79.6 −2.8)</td><td>U4.25 84.1% <b>−2.5%</b><br>buy≥1.23 (+5.9% margin)<br><i>U4.25 holding · ✗ gone</i></td><td>— none</td></tr><tr><td colspan="3"><sub>Tip 3 · DNB1 69.7% +12.8% · buy≥1.51 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">🔴 LIVE HT 1-0 <b>Mansfield Town v Leyton Orient</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>League One (80.1 −2.3)</td><td>O1.5 83.3% <b>−7.0%</b><br>buy≥1.25 (+6.2% margin)<br><i>O1.5 holding · needs 1 more · 84% · fair 1.20</i><br><i>also live: U2.5 flip 46% fair 2.17 · O2.5 tighter 54% fair 1.86</i></td><td>U4.25 74.8% +10.5%<br>buy≥1.45 (+5.0% margin) · floor −0.2 · <i>room for 3 · half from the 3rd</i></td></tr></table>
 <table align="left"><tr><th align="left">🔵 22-12 21:45 <b>Sporting Lisbon v Estoril</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Liga Portugal (79.6 −2.8)</td><td>O1.5 76.6% +1.9%<br>buy≥1.33 (+2.0% margin)</td><td><b>Sporting Lisbon O1.5</b> 63.6% +22.1%<br>buy≥1.63 (+3.5% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · DNB1 83.6% +26.7% · buy≥1.26 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">🔵 23-12 19:00 <b>Olympiakos Piraeus v AEK Athens</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Super League (79.5 −4.7)</td><td>O1.5 76.7% +2.8%<br>buy≥1.37 (+5.3% margin)</td><td>— none</td></tr></table>
@@ -4461,7 +4460,7 @@ that premium the book is keeping the insurance money.
 
 ## ⚪ Completed FUTURE match bettips
 
-**Tip 1 — 1751 / 2074   ·   84.4%**   ·   **Tip 2 — 1179 / 1681   ·   70.1%**
+**Tip 1 — 1751 / 2075   ·   84.4%**   ·   **Tip 2 — 1179 / 1681   ·   70.1%**
 
 <table align="left"><tr><th align="left">✅ 0-0 · 02-09 00:30 <b>Londrina v Juventude</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Brasileirão Série B (83.5 −3.7)</td><td>U3.0 82.0% <b>+0.6%</b><br>buy≥1.33 (+3.5% margin)</td><td>✅ <b>Londrina U1.5</b> 75.0% +13.3%<br>buy≥1.39 (+4.2% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">✅ 1-2 · 02-09 03:00 <b>Fortaleza CEIF v Once Caldas</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Categoría Primera A (88.9 capped)</td><td>U4.25 86.0% <b>−5.3%</b><br>buy≥1.19 (+5.4% margin)</td><td>— none</td></tr></table>
@@ -9510,6 +9509,7 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">✅ 0-2 · 21-12 21:00 <b>Chelsea v Aston Villa</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Premier League (86.1 +0.9)</td><td>O1.5 85.6% +6.2%<br>buy≥1.27 (+8.6% margin)</td><td>✅ <b>Aston Villa O1.5</b> 52.9% +13.7%<br>buy≥1.94 (+2.5% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ 12 79.0% +4.8% · buy≥1.33 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">✅ 2-1 · 21-12 21:00 <b>Athletic Bilbao v Real Betis</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>LaLiga (81.9 −2.6)</td><td>O1.5 77.4% +2.2%<br>buy≥1.31 (+1.6% margin)</td><td>— none</td></tr></table>
 <table align="left"><tr><th align="left">✅ 3-4 · 21-12 21:45 <b>Famalicão v FC Porto</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Liga Portugal (79.6 −2.8)</td><td>O1.5 78.3% +3.5%<br>buy≥1.36 (+6.6% margin)</td><td>✅ <b>FC Porto O1.5</b> 61.7% +26.3%<br>buy≥1.67 (+3.3% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ 12 78.6% +4.5% · buy≥1.34 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
+<table align="left"><tr><th align="left">❌ 3-2 · 22-12 19:45 <b>Braga v Académico de Viseu</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Liga Portugal (79.6 −2.8)</td><td>U4.25 84.1% <b>−2.5%</b><br>buy≥1.23 (+5.9% margin)</td><td>— none</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ DNB1 69.7% +12.8% · buy≥1.51 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">⚪ — postponed (Canceled), off the board until the fill re-adds it · 27-12 16:00 <b>Saudi Arabia v Qatar</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Friendlies (74.0 −1.7)</td><td>U3.0 75.3% +4.9%<br>buy≥1.59 (+8.7% margin)</td><td><b>Qatar U1.5</b> 73.2% +2.1%<br>buy≥1.42 (+4.3% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · DNB1 73.1% +8.4% · buy≥1.44 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 
 <br clear="all">
