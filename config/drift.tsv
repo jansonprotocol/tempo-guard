@@ -4,28 +4,28 @@
 # must not move on its own, or an improvement cannot be told from a
 # ruler that shifted. A flag is an invitation to look, not a verdict.
 # thresholds: label 2 points, side 2 points, bar 0.02, floor 200 cards
-# written	2026-12-23
+# written	2026-12-25
 # check	subject	n	measured	code_says	delta	flag
 label	green+	620	92.90	92.10	0.80	0
 label	green	9045	88.05	88.00	0.05	0
-label	orange	14996	83.34	82.90	0.44	0
+label	orange	14993	83.34	82.90	0.44	0
 label	released	341	82.70	80.90	1.80	0
-label	pink	6353	78.22	78.30	-0.08	0
+label	pink	6352	78.21	78.30	-0.09	0
 label	super red	311	74.60	77.05	-2.45	1
 label	red	1673	73.88	75.70	-1.82	0
 side	claim 70-76: over vs under	1960	76.76	73.24	3.52	1
-side	claim 76-80: over vs under	6210	78.88	77.14	1.75	0
-side	claim 80-85: over vs under	14690	81.93	83.62	-1.69	0
+side	claim 76-80: over vs under	6209	78.88	77.13	1.75	0
+side	claim 80-85: over vs under	14687	81.94	83.62	-1.68	0
 side	claim 85-90: over vs under	8831	88.36	87.79	0.57	0
 side	claim 90-101: over vs under	561	50.00	92.67	-42.67	0
 ladder	green+ over green	9665	92.90	88.05	4.85	0
-ladder	green over orange	24041	88.05	83.34	4.71	0
-ladder	orange over pink	21349	83.34	78.22	5.12	0
+ladder	green over orange	24038	88.05	83.34	4.71	0
+ladder	orange over pink	21345	83.34	78.21	5.13	0
 bar	85+ at 1.14	469	0.65	0.83	-0.05	1
 bar	80–85 at 1.18	1506	-2.87	-1.66	0.15	1
-bar	75–80 at 1.31	619	-1.61	1.52	-0.04	1
-strong	star at +6.34 vs the rest	63	69.84	74.00	-4.15	1
-strong	star ROI vs the rest	63	-11.71	-2.84	-8.87	1
+bar	75–80 at 1.31	618	-1.70	1.47	-0.04	1
+strong	star at +6.34 vs the rest	63	69.84	73.97	-4.13	1
+strong	star ROI vs the rest	63	-11.71	-2.90	-8.81	1
 cell	DEN-SL unders	183	77.05	83.52	-6.47	0
 cell	SUI-SL unders	173	76.88	83.22	-6.35	0
 cell	NOR-EL unders	195	77.95	83.99	-6.04	0
@@ -39,5 +39,5 @@ cell	BRA-SA unders	303	86.80	81.93	4.87	0
 cell	SCO-PL overs	169	85.21	80.33	4.88	0
 cell	COL-PA unders	349	91.12	85.91	5.21	0
 cell	ESP-LL overs	196	84.18	78.82	5.37	0
-cell	GRE-SL overs	192	86.46	80.66	5.79	0
+cell	GRE-SL overs	190	86.84	80.65	6.19	0
 cell	INT-UEFA overs	155	87.10	80.42	6.68	0

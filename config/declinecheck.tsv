@@ -5,30 +5,30 @@
 # BANK rows are the bank in two halves by date and pooled.
 # verdict: separates = declined landed 2+ under kept; BACKWARDS = 2+ over;
 # thin = under 15 declined cards, not judged.
-# written	2026-12-23
+# written	2026-12-25
 # source	window	rule	n	hit	kept_n	kept	verdict
-board	21d	tier red	64	76.6	287	82.9	separates
-board	21d	live unsafe · athena	3	33.3	287	82.9	thin
-board	21d	live unsafe · watch	0		287	82.9	thin
-board	21d	live unsafe · priced	110	74.5	287	82.9	separates
-board	21d	strike combo	289	80.6	287	82.9	separates
-board	all	tier red	448	72.8	2049	84.2	separates
-board	all	live unsafe · athena	121	76.9	2049	84.2	separates
-board	all	live unsafe · watch	0		2049	84.2	thin
-board	all	live unsafe · priced	365	76.2	2049	84.2	separates
-board	all	strike combo	1790	79.8	2049	84.2	separates
-bank	A	tier red	898	74.5	14177	85.0	separates
-bank	A	live unsafe · athena	1124	75.3	14177	85.0	separates
-bank	A	live unsafe · watch	0		14177	85.0	thin
-bank	A	live unsafe · priced	410	72.0	14177	85.0	separates
-bank	A	strike combo	58	82.8	14177	85.0	separates
-bank	B	tier red	1086	73.6	14235	84.0	separates
-bank	B	live unsafe · athena	1056	73.9	14235	84.0	separates
-bank	B	live unsafe · watch	0		14235	84.0	thin
-bank	B	live unsafe · priced	218	71.6	14235	84.0	separates
-bank	B	strike combo	77	68.8	14235	84.0	separates
-bank	all	tier red	1984	74.0	28412	84.5	separates
-bank	all	live unsafe · athena	2180	74.6	28412	84.5	separates
-bank	all	live unsafe · watch	0		28412	84.5	thin
-bank	all	live unsafe · priced	628	71.8	28412	84.5	separates
-bank	all	strike combo	135	74.8	28412	84.5	separates
+board	21d	tier red	62	75.8	271	83.0	separates
+board	21d	live unsafe · athena	2	50.0	271	83.0	thin
+board	21d	live unsafe · watch	0		271	83.0	thin
+board	21d	live unsafe · priced	104	74.0	271	83.0	separates
+board	21d	strike combo	276	80.4	271	83.0	separates
+board	all	tier red	448	72.8	2027	84.1	separates
+board	all	live unsafe · athena	121	76.9	2027	84.1	separates
+board	all	live unsafe · watch	0		2027	84.1	thin
+board	all	live unsafe · priced	365	76.2	2027	84.1	separates
+board	all	strike combo	1813	80.0	2027	84.1	separates
+bank	A	tier red	898	74.5	14173	85.0	separates
+bank	A	live unsafe · athena	1124	75.3	14173	85.0	separates
+bank	A	live unsafe · watch	0		14173	85.0	thin
+bank	A	live unsafe · priced	410	72.0	14173	85.0	separates
+bank	A	strike combo	57	82.5	14173	85.0	separates
+bank	B	tier red	1086	73.6	14236	84.0	separates
+bank	B	live unsafe · athena	1056	73.9	14236	84.0	separates
+bank	B	live unsafe · watch	0		14236	84.0	thin
+bank	B	live unsafe · priced	218	71.6	14236	84.0	separates
+bank	B	strike combo	77	68.8	14236	84.0	separates
+bank	all	tier red	1984	74.0	28409	84.5	separates
+bank	all	live unsafe · athena	2180	74.6	28409	84.5	separates
+bank	all	live unsafe · watch	0		28409	84.5	thin
+bank	all	live unsafe · priced	628	71.8	28409	84.5	separates
+bank	all	strike combo	134	74.6	28409	84.5	separates
