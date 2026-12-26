@@ -4448,6 +4448,7 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">🟢 01-01 16:00 <b>Wycombe Wanderers v Leicester City</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>League One (80.1 −2.4)</td><td>— under +1%</td><td>U4.25 68.5% +4.6%<br>buy≥1.59 (+3.8% margin) · floor −6.5</td></tr></table>
 <table align="left"><tr><th align="left">🟢 01-01 17:30 <b>Al-Nassr v Al-Hilal</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.5 +0.7)</td><td>O1.5 86.0% +6.3%<br>buy≥1.24 (+8.5% margin)</td><td><b>Al-Hilal O1.5</b> 57.5% +19.1%<br>buy≥1.79 (+3.0% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">🟢 01-01 18:30 <b>Burnley v Sheffield United</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Championship (77.8 −3.6)</td><td>O1.5 75.0% +2.0%<br>buy≥1.36 (+1.8% margin)</td><td><b>Sheffield United O0.5</b> 80.3% +10.5%<br>buy≥1.35 (+8.7% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · 12 75.4% +2.1% · buy≥1.39 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
+<table align="left"><tr><th align="left">🟢 02-01 13:30 <b>Dundee FC v Dundee United</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Premiership (87.5 +0.6)</td><td>U4.25 83.6% +1.4%<br>buy≥1.27 (+4.7% margin)</td><td><b>Dundee United O0.5</b> 82.1% +12.8%<br>buy≥1.30 (+6.9% margin) · team</td></tr></table>
 
 <br clear="all">
 
@@ -4613,6 +4614,7 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">🔵 01-01 16:00 <b>Wycombe Wanderers v Leicester City</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>League One (80.1 −2.4)</td><td>O1.5 83.0% <b>−7.5%</b><br>buy≥1.20 (+6.1% margin)</td><td>U4.25 68.5% +4.6%<br>buy≥1.59 (+3.8% margin) · floor −6.5</td></tr></table>
 <table align="left"><tr><th align="left">🔵 01-01 17:30 <b>Al-Nassr v Al-Hilal</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.5 +0.7)</td><td>O1.5 86.0% +6.3%<br>buy≥1.24 (+8.5% margin)</td><td><b>Al-Hilal O1.5</b> 57.5% +19.1%<br>buy≥1.79 (+3.0% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">🔵 01-01 18:30 <b>Burnley v Sheffield United</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Championship (77.8 −3.6)</td><td>O1.5 75.0% +2.0%<br>buy≥1.36 (+1.8% margin)</td><td><b>Sheffield United O0.5</b> 80.3% +10.5%<br>buy≥1.35 (+8.7% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · 12 75.4% +2.1% · buy≥1.39 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
+<table align="left"><tr><th align="left">🔵 02-01 13:30 <b>Dundee FC v Dundee United</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Premiership (87.5 +0.6)</td><td>U4.25 83.6% +1.4%<br>buy≥1.27 (+4.7% margin)</td><td><b>Dundee United O0.5</b> 82.1% +12.8%<br>buy≥1.30 (+6.9% margin) · team</td></tr></table>
 
 <br clear="all">
 
