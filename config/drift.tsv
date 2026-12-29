@@ -4,28 +4,28 @@
 # must not move on its own, or an improvement cannot be told from a
 # ruler that shifted. A flag is an invitation to look, not a verdict.
 # thresholds: label 2 points, side 2 points, bar 0.02, floor 200 cards
-# written	2026-12-27
+# written	2026-12-29
 # check	subject	n	measured	code_says	delta	flag
 label	green+	619	92.89	92.10	0.79	0
-label	green	9050	88.04	88.00	0.04	0
-label	orange	14984	83.38	82.90	0.48	0
-label	released	340	82.06	80.90	1.16	0
-label	pink	6346	78.22	78.30	-0.08	0
-label	super red	316	74.68	77.05	-2.37	1
-label	red	1663	73.84	75.70	-1.86	0
-side	claim 70-76: over vs under	1951	76.56	73.21	3.35	1
-side	claim 76-80: over vs under	6203	78.84	77.18	1.66	0
-side	claim 80-85: over vs under	14680	82.01	83.64	-1.63	0
-side	claim 85-90: over vs under	8836	88.33	87.79	0.54	0
+label	green	9048	88.02	88.00	0.02	0
+label	orange	14978	83.38	82.90	0.48	0
+label	released	342	81.87	80.90	0.97	0
+label	pink	6342	78.24	78.30	-0.06	0
+label	super red	319	75.24	77.05	-1.81	0
+label	red	1656	73.67	75.70	-2.03	1
+side	claim 70-76: over vs under	1949	76.50	73.10	3.40	1
+side	claim 76-80: over vs under	6199	78.87	77.19	1.68	0
+side	claim 80-85: over vs under	14674	82.02	83.64	-1.62	0
+side	claim 85-90: over vs under	8835	88.24	87.78	0.46	0
 side	claim 90-101: over vs under	560	50.00	92.65	-42.65	0
-ladder	green+ over green	9669	92.89	88.04	4.85	0
-ladder	green over orange	24034	88.04	83.38	4.67	0
-ladder	orange over pink	21330	83.38	78.22	5.15	0
-bar	85+ at 1.14	467	0.59	0.77	-0.05	1
-bar	80–85 at 1.18	1494	-2.69	-2.07	-0.09	1
-bar	75–80 at 1.31	617	-1.75	1.38	-0.04	1
-strong	star at +6.34 vs the rest	56	69.64	74.05	-4.41	1
-strong	star ROI vs the rest	56	-12.09	-2.80	-9.29	1
+ladder	green+ over green	9667	92.89	88.02	4.87	0
+ladder	green over orange	24026	88.02	83.38	4.64	0
+ladder	orange over pink	21320	83.38	78.24	5.14	0
+bar	85+ at 1.14	464	0.46	0.67	-0.05	1
+bar	80–85 at 1.18	1489	-2.70	-2.05	-0.09	1
+bar	75–80 at 1.31	611	-1.69	1.41	-0.04	1
+strong	star at +6.34 vs the rest	55	69.09	74.14	-5.05	1
+strong	star ROI vs the rest	55	-12.85	-2.70	-10.16	1
 cell	DEN-SL unders	183	77.05	83.52	-6.47	0
 cell	SUI-SL unders	173	76.88	83.22	-6.35	0
 cell	NOR-EL unders	195	77.95	83.99	-6.04	0
@@ -38,6 +38,5 @@ cell	UCL overs	268	84.70	79.92	4.78	0
 cell	BRA-SA unders	303	86.80	81.93	4.87	0
 cell	COL-PA unders	349	91.12	85.91	5.21	0
 cell	ESP-LL overs	196	84.18	78.81	5.38	0
-cell	SCO-PL overs	171	85.96	80.37	5.59	0
 cell	GRE-SL overs	190	86.84	80.65	6.19	0
 cell	INT-UEFA overs	155	87.10	80.42	6.68	0
