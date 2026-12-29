@@ -4,56 +4,56 @@
 # the cards fall back to the engine's own buy>= bar.
 # top: the three best book prices, best first, as 'price book|...'
 # fixture	which	lane	consensus	best	book	unibet_nl	books	top
-Wrexham AFC v Blackburn Rovers	1	U4.5	1.04	1.12	Pinnacle	1.04	14	1.12 Pinnacle|1.07 TOTO|1.06 BetOnline.ag
-Wrexham AFC v Blackburn Rovers	2	U3.75	1.21	1.34	Pinnacle	1.21	14	1.34 Pinnacle|1.24 BetOnline.ag|1.23 Betsson
-Wrexham AFC v Blackburn Rovers	3	DNB1	1.39	1.42	Winamax (FR)	1.41	20	1.42 Winamax (FR)|1.41 Winamax (DE)|1.41 PMU (FR)
-Casa Pia v Famalicão	1	U3.5	1.22	1.34	Pinnacle	1.22	13	1.34 Pinnacle|1.24 TOTO|1.23 GTbets
-Hull City v Leeds United	1	U4.5	1.07	1.11	Pinnacle	1.06	16	1.11 Pinnacle|1.11 1xBet|1.10 TOTO
-Hull City v Leeds United	2	U3.75	1.27	1.33	Pinnacle	1.25	16	1.33 Pinnacle|1.31 1xBet|1.28 Coolbet
-Tottenham Hotspur v Brighton and Hove Albion	1	U4.5	1.13	1.18	1xBet	1.12	17	1.18 1xBet|1.17 BetAnything|1.17 TOTO
-Tottenham Hotspur v Brighton and Hove Albion	2	U3.75	1.40	1.46	1xBet	1.37	16	1.46 1xBet|1.46 BetAnything|1.43 BetOnline.ag
-Bristol City v Stoke City	1	U3.5	1.24	1.37	Pinnacle	1.24	15	1.37 Pinnacle|1.28 TOTO|1.27 BetOnline.ag
+Wrexham AFC v Blackburn Rovers	1	U4.5	1.04	1.13	Pinnacle	1.04	14	1.13 Pinnacle|1.07 TOTO|1.06 BetOnline.ag
+Wrexham AFC v Blackburn Rovers	2	U3.75	1.21	1.37	Pinnacle	1.21	14	1.37 Pinnacle|1.24 BetOnline.ag|1.23 Betsson
+Wrexham AFC v Blackburn Rovers	3	DNB1	1.40	1.42	Winamax (FR)	1.41	20	1.42 Winamax (FR)|1.42 Unibet (FR)|1.41 Winamax (DE)
+Casa Pia v Famalicão	1	U3.5	1.21	1.34	Pinnacle	1.21	13	1.34 Pinnacle|1.23 GTbets|1.23 TOTO
+Hull City v Leeds United	1	U4.5	1.08	1.11	Pinnacle	1.07	16	1.11 Pinnacle|1.11 1xBet|1.10 Coolbet
+Hull City v Leeds United	2	U3.75	1.27	1.32	Pinnacle	1.26	16	1.32 Pinnacle|1.31 1xBet|1.30 Coolbet
+Tottenham Hotspur v Brighton and Hove Albion	1	U4.5	1.13	1.18	1xBet	1.12	17	1.18 1xBet|1.18 BetAnything|1.17 TOTO
+Tottenham Hotspur v Brighton and Hove Albion	2	U3.75	1.40	1.48	BetAnything	1.37	16	1.48 BetAnything|1.46 1xBet|1.44 Coolbet
+Bristol City v Stoke City	1	U3.5	1.24	1.37	Pinnacle	1.24	15	1.37 Pinnacle|1.27 BetOnline.ag|1.27 TOTO
 Bristol City v Stoke City	3	12	1.30	1.37	Pinnacle	1.25	20	1.37 Pinnacle|1.34 BetOnline.ag|1.34 Nordic Bet
-Burnley v Lincoln City	1	U3.5	1.30	1.34	TOTO	1.31	15	1.34 TOTO|1.33 BetOnline.ag|1.33 Pinnacle
+Burnley v Lincoln City	1	U3.5	1.30	1.34	TOTO	1.31	15	1.34 TOTO|1.33 BetOnline.ag|1.33 GTbets
 Derby County v Sheffield United	1	U4.5	1.06	1.13	Pinnacle	1.06	14	1.13 Pinnacle|1.09 TOTO|1.08 BetOnline.ag
 Middlesbrough v Bolton Wanderers	1	O1.5	1.10	1.15	TOTO	1.09	15	1.15 TOTO|1.13 BetOnline.ag|1.11 Betsson
 Middlesbrough v Bolton Wanderers	3	DNB1	1.22	1.25	Winamax (FR)	1.21	20	1.25 Winamax (FR)|1.23 Winamax (DE)|1.23 888sport
 Millwall v Portsmouth	1	U3.5	1.25	1.37	Pinnacle	1.25	15	1.37 Pinnacle|1.27 BetOnline.ag|1.27 TOTO
-Millwall v Portsmouth	2	U2.75	1.75	2.00	Pinnacle	1.77	14	2.00 Pinnacle|1.77 Unibet (SE)|1.77 Unibet (NL)
-Millwall v Portsmouth	3	1X	1.20	1.23	BetOnline.ag	1.18	20	1.23 BetOnline.ag|1.22 LeoVegas (SE)|1.22 Pinnacle
+Millwall v Portsmouth	2	U2.75	1.75	1.99	Pinnacle	1.77	14	1.99 Pinnacle|1.77 Unibet (SE)|1.77 Unibet (NL)
+Millwall v Portsmouth	3	1X	1.20	1.23	BetOnline.ag	1.18	20	1.23 BetOnline.ag|1.23 Pinnacle|1.22 LeoVegas (SE)
 Norwich City v Charlton Athletic	1	O1.5	1.16	1.35	BetOnline.ag	1.14	15	1.35 BetOnline.ag|1.31 Coolbet|1.27 Pinnacle
 Norwich City v Charlton Athletic	3	DNB1	1.27	1.32	Winamax (FR)	1.26	20	1.32 Winamax (FR)|1.31 Winamax (DE)|1.29 Unibet (FR)
 Swansea City v Queens Park Rangers	1	O1.5	1.18	1.30	Coolbet	1.18	15	1.30 Coolbet|1.26 Pinnacle|1.21 BetOnline.ag
 Swansea City v Queens Park Rangers	3	DNB1	1.56	1.61	PMU (FR)	1.61	20	1.61 PMU (FR)|1.61 Unibet (NL)|1.60 Unibet (SE)
 Watford v Wolverhampton Wanderers	1	U4.5	1.12	1.16	TOTO	1.12	15	1.16 TOTO|1.14 BetOnline.ag|1.14 Coolbet
-West Bromwich Albion v Preston North End	1	U4.5	1.12	1.18	BetOnline.ag	1.11	15	1.18 BetOnline.ag|1.16 TOTO|1.14 Betsson
+West Bromwich Albion v Preston North End	1	U4.5	1.12	1.18	BetOnline.ag	1.11	15	1.18 BetOnline.ag|1.18 TOTO|1.16 Betsson
 West Bromwich Albion v Preston North End	3	DNB1	1.19	1.23	Winamax (FR)	1.18	20	1.23 Winamax (FR)|1.22 Winamax (DE)|1.22 Unibet (FR)
 Barnsley v Burton Albion	1	O1.5	1.10	1.20	Coolbet	1.10	13	1.20 Coolbet|1.15 TOTO|1.11 Betsson
 Barnsley v Burton Albion	2	U4.5	1.23	1.36	Pinnacle	1.19	13	1.36 Pinnacle|1.32 BetOnline.ag|1.25 Tipico
-Blackpool v Bradford City	1	U4.5	1.08	1.14	TOTO	1.07	13	1.14 TOTO|1.12 Pinnacle|1.10 BetOnline.ag
-Blackpool v Bradford City	2	U3.75	1.31	1.35	Pinnacle	1.29	12	1.35 Pinnacle|1.33 BetOnline.ag|1.33 Coolbet
+Blackpool v Bradford City	1	U4.5	1.08	1.14	TOTO	1.07	13	1.14 TOTO|1.11 Pinnacle|1.09 Coolbet
+Blackpool v Bradford City	2	U3.75	1.31	1.34	Pinnacle	1.29	12	1.34 Pinnacle|1.33 Coolbet|1.32 BetOnline.ag
 Bromley FC v Oxford United	1	O1.5	1.18	1.33	Coolbet	1.17	13	1.33 Coolbet|1.27 Pinnacle|1.25 BetOnline.ag
 Bromley FC v Oxford United	3	12	1.21	1.24	Pinnacle	1.24	14	1.24 Pinnacle|1.24 Unibet (SE)|1.24 Unibet (NL)
 Cambridge United v Doncaster Rovers	1	O1.5	1.27	1.32	TOTO	1.23	13	1.32 TOTO|1.30 Coolbet|1.30 Nordic Bet
 Cambridge United v Doncaster Rovers	2	U4.5	1.06	1.14	Pinnacle	1.06	13	1.14 Pinnacle|1.11 BetOnline.ag|1.10 TOTO
 Leyton Orient v Leicester City	1	O1.5	1.12	1.22	Coolbet	1.12	13	1.22 Coolbet|1.20 BetOnline.ag|1.15 TOTO
-Leyton Orient v Leicester City	2	U4.5	1.22	1.35	Pinnacle	1.16	13	1.35 Pinnacle|1.26 TOTO|1.24 Tipico
+Leyton Orient v Leicester City	2	U4.5	1.22	1.34	Pinnacle	1.16	13	1.34 Pinnacle|1.26 TOTO|1.24 Tipico
 Plymouth Argyle v Milton Keynes Dons	1	O1.5	1.18	1.33	Coolbet	1.14	13	1.33 Coolbet|1.27 Pinnacle|1.24 BetOnline.ag
 Sheffield Wednesday v Mansfield Town	1	O1.5	1.16	1.29	Pinnacle	1.14	10	1.29 Pinnacle|1.27 BetOnline.ag|1.26 Coolbet
 Sheffield Wednesday v Mansfield Town	2	U4.5	1.16	1.24	TOTO	1.13	11	1.24 TOTO|1.20 LeoVegas (SE)|1.19 Codere (IT)
 Stockport County FC v Huddersfield Town	1	O1.5	1.18	1.28	Pinnacle	1.18	13	1.28 Pinnacle|1.26 BetOnline.ag|1.20 1xBet
-Stockport County FC v Huddersfield Town	2	U4.5	1.12	1.21	TOTO	1.09	13	1.21 TOTO|1.13 Tipico|1.12 Pinnacle
-Wigan Athletic v Notts County	1	O1.5	1.31	1.36	Betsson	1.27	13	1.36 Betsson|1.36 Nordic Bet|1.35 TOTO
-Wigan Athletic v Notts County	2	U4.5	1.04	1.11	Pinnacle	1.04	13	1.11 Pinnacle|1.09 BetOnline.ag|1.07 TOTO
-Wimbledon v Luton	1	O1.5	1.12	1.23	BetOnline.ag	1.12	13	1.23 BetOnline.ag|1.22 Coolbet|1.20 TOTO
+Stockport County FC v Huddersfield Town	2	U4.5	1.12	1.21	TOTO	1.09	13	1.21 TOTO|1.13 Tipico|1.12 1xBet
+Wigan Athletic v Notts County	1	O1.5	1.32	1.37	TOTO	1.27	13	1.37 TOTO|1.36 Betsson|1.36 Nordic Bet
+Wigan Athletic v Notts County	2	U4.5	1.04	1.11	Pinnacle	1.04	13	1.11 Pinnacle|1.08 BetOnline.ag|1.07 TOTO
+Wimbledon v Luton	1	O1.5	1.12	1.27	Pinnacle	1.12	13	1.27 Pinnacle|1.23 BetOnline.ag|1.22 Coolbet
 Wycombe Wanderers v Stevenage	1	O1.5	1.26	1.31	Pinnacle	1.25	13	1.31 Pinnacle|1.28 BetOnline.ag|1.28 TOTO
 Wycombe Wanderers v Stevenage	2	U4.5	1.07	1.12	TOTO	1.05	13	1.12 TOTO|1.11 Pinnacle|1.08 BetOnline.ag
 Wycombe Wanderers v Stevenage	3	DNB1	1.43	1.47	Unibet (NL)	1.47	14	1.47 Unibet (NL)|1.47 Unibet (SE)|1.43 LeoVegas (SE)
-Accrington Stanley v Rotherham United	1	O1.5	1.24	1.27	Pinnacle	1.23	14	1.27 Pinnacle|1.26 TOTO|1.25 Coolbet
-Accrington Stanley v Rotherham United	3	DNB1	1.52	1.62	Unibet (NL)	1.62	15	1.62 Unibet (NL)|1.62 Unibet (SE)|1.54 1xBet
+Accrington Stanley v Rotherham United	1	O1.5	1.23	1.27	Pinnacle	1.23	14	1.27 Pinnacle|1.26 TOTO|1.24 Nordic Bet
+Accrington Stanley v Rotherham United	3	DNB1	1.51	1.55	Unibet (NL)	1.55	15	1.55 Unibet (NL)|1.55 Unibet (SE)|1.53 LeoVegas (SE)
 Colchester United v Crawley Town	1	O1.5	1.24	1.29	Pinnacle	1.20	14	1.29 Pinnacle|1.28 BetOnline.ag|1.28 TOTO
 Colchester United v Crawley Town	2	U4.5	1.08	1.13	TOTO	1.08	14	1.13 TOTO|1.10 Pinnacle|1.09 Coolbet
-Crewe Alexandra v Tranmere Rovers	1	O1.5	1.18	1.27	Pinnacle	1.18	14	1.27 Pinnacle|1.24 BetOnline.ag|1.20 TOTO
+Crewe Alexandra v Tranmere Rovers	1	O1.5	1.18	1.27	Pinnacle	1.18	14	1.27 Pinnacle|1.25 BetOnline.ag|1.20 TOTO
 Gillingham v Barnet	1	O1.5	1.20	1.30	Pinnacle	1.19	14	1.30 Pinnacle|1.29 BetOnline.ag|1.22 TOTO
 Gillingham v Barnet	3	12	1.24	1.28	Pinnacle	1.23	15	1.28 Pinnacle|1.26 BetOnline.ag|1.26 MyBookie.ag
 Grimsby Town v Oldham Athletic	1	O1.5	1.14	1.29	Pinnacle	1.13	13	1.29 Pinnacle|1.26 BetOnline.ag|1.25 Coolbet
@@ -70,23 +70,23 @@ Rochdale v Salford City	3	12	1.22	1.25	Nordic Bet	1.21	15	1.25 Nordic Bet|1.25 B
 Swindon Town v Exeter City	1	U4.5	1.04	1.12	Pinnacle	1.04	14	1.12 Pinnacle|1.11 BetOnline.ag|1.09 TOTO
 Swindon Town v Exeter City	2	U3.75	1.23	1.37	Pinnacle	1.24	13	1.37 Pinnacle|1.35 BetOnline.ag|1.24 Coolbet
 Walsall v Chesterfield FC	1	O1.5	1.12	1.25	Pinnacle	1.14	14	1.25 Pinnacle|1.23 Coolbet|1.23 BetOnline.ag
-Walsall v Chesterfield FC	2	U4.5	1.19	1.28	TOTO	1.15	14	1.28 TOTO|1.21 1xBet|1.21 Marathon Bet
+Walsall v Chesterfield FC	2	U4.5	1.20	1.28	TOTO	1.15	14	1.28 TOTO|1.22 MyBookie.ag|1.21 1xBet
 Walsall v Chesterfield FC	3	12	1.25	1.27	Pinnacle	1.26	15	1.27 Pinnacle|1.26 Coolbet|1.26 Unibet (SE)
-York City v Fleetwood Town	1	O1.5	1.15	1.32	Pinnacle	1.15	13	1.32 Pinnacle|1.30 BetOnline.ag|1.27 Coolbet
+York City v Fleetwood Town	1	O1.5	1.15	1.32	Pinnacle	1.15	13	1.32 Pinnacle|1.29 BetOnline.ag|1.27 Coolbet
 York City v Fleetwood Town	2	U4.5	1.14	1.23	TOTO	1.13	14	1.23 TOTO|1.19 Tipico|1.17 Nordic Bet
-Birmingham City v Cardiff City	1	O1.5	1.30	1.36	BetOnline.ag	1.28	15	1.36 BetOnline.ag|1.34 TOTO|1.33 Betsson
+Birmingham City v Cardiff City	1	O1.5	1.30	1.36	BetOnline.ag	1.28	15	1.36 BetOnline.ag|1.36 TOTO|1.33 Betsson
 Birmingham City v Cardiff City	3	12	1.30	1.37	Pinnacle	1.25	20	1.37 Pinnacle|1.34 BetOnline.ag|1.34 Nordic Bet
 Reading v Peterborough United	1	O1.5	1.14	1.32	Pinnacle	1.10	13	1.32 Pinnacle|1.28 BetOnline.ag|1.25 Coolbet
-Southampton v West Ham United	1	O1.5	1.16	1.37	BetOnline.ag	1.16	15	1.37 BetOnline.ag|1.30 Coolbet|1.26 Pinnacle
+Southampton v West Ham United	1	O1.5	1.15	1.37	BetOnline.ag	1.14	15	1.37 BetOnline.ag|1.30 Coolbet|1.27 Pinnacle
 Southampton v West Ham United	3	12	1.26	1.32	Pinnacle	1.24	20	1.32 Pinnacle|1.31 BetOnline.ag|1.30 Nordic Bet
 Everton v Manchester City	1	U4.5	1.19	1.23	1xBet	1.21	17	1.23 1xBet|1.23 TOTO|1.22 Unibet (SE)
-Everton v Manchester City	3	12	1.23	1.28	1xBet	1.23	23	1.28 1xBet|1.26 Coolbet|1.26 Marathon Bet
+Everton v Manchester City	3	12	1.23	1.28	1xBet	1.23	23	1.28 1xBet|1.26 Marathon Bet|1.26 Pinnacle
 Benfica v Sporting Lisbon	1	O1.5	1.13	1.32	Pinnacle	1.11	12	1.32 Pinnacle|1.31 BetOnline.ag|1.28 Coolbet
-Benfica v Sporting Lisbon	3	12	1.21	1.28	Pinnacle	1.17	17	1.28 Pinnacle|1.27 BetOnline.ag|1.23 William Hill
+Benfica v Sporting Lisbon	3	12	1.22	1.28	Pinnacle	1.17	17	1.28 Pinnacle|1.27 BetOnline.ag|1.24 Coolbet
 Coventry City v Brentford	1	U4.5	1.18	1.23	1xBet	1.18	17	1.23 1xBet|1.21 TOTO|1.19 Betsson
 Coventry City v Brentford	2	U3.75	1.50	1.56	1xBet	1.50	16	1.56 1xBet|1.53 Tipico|1.52 Betsson
-Crystal Palace v Bournemouth	1	U4.5	1.15	1.20	1xBet	1.16	17	1.20 1xBet|1.19 TOTO|1.18 Unibet (SE)
-Crystal Palace v Bournemouth	3	12	1.28	1.32	1xBet	1.29	23	1.32 1xBet|1.31 Coolbet|1.30 Pinnacle
+Crystal Palace v Bournemouth	1	U4.5	1.15	1.20	1xBet	1.15	17	1.20 1xBet|1.19 TOTO|1.17 Betsson
+Crystal Palace v Bournemouth	3	12	1.28	1.32	1xBet	1.30	23	1.32 1xBet|1.31 Coolbet|1.30 Unibet (SE)
 Fulham v Arsenal	1	U4.5	1.13	1.19	1xBet	1.10	17	1.19 1xBet|1.15 BetAnything|1.15 Marathon Bet
 Fulham v Arsenal	2	U3.75	1.40	1.47	1xBet	1.35	16	1.47 1xBet|1.43 Marathon Bet|1.43 BetAnything
 Manchester United v Sunderland	1	U4.5	1.16	1.22	1xBet	1.15	17	1.22 1xBet|1.19 BetAnything|1.18 Marathon Bet
@@ -130,11 +130,11 @@ Bristol City v West Ham United	3	12	1.23	1.27	GTbets	1.20	16	1.27 GTbets|1.24 Le
 Derby County v Blackburn Rovers	1	U3.5	1.29	1.34	TOTO	1.27	11	1.34 TOTO|1.32 Betsson|1.31 GTbets
 Derby County v Blackburn Rovers	2	U2.75	1.85	1.90	Betsson	1.82	10	1.90 Betsson|1.88 Nordic Bet|1.88 GTbets
 Middlesbrough v Preston North End	1	U4.5	1.28	1.33	Unibet (NL)	1.33	11	1.33 Unibet (NL)|1.33 Unibet (SE)|1.31 TOTO
-Middlesbrough v Preston North End	3	DNB1	1.11	1.15	Winamax (FR)	1.11	16	1.15 Winamax (FR)|1.14 Winamax (DE)|1.13 Betclic (FR)
+Middlesbrough v Preston North End	3	DNB1	1.11	1.15	Winamax (FR)	1.11	16	1.15 Winamax (FR)|1.13 Winamax (DE)|1.13 Betclic (FR)
 Norwich City v Lincoln City	1	O1.5	1.17	1.20	TOTO	1.14	11	1.20 TOTO|1.19 Betsson|1.19 GTbets
-Norwich City v Lincoln City	3	DNB1	1.30	1.34	Winamax (FR)	1.28	16	1.34 Winamax (FR)|1.33 Winamax (DE)|1.32 888sport
+Norwich City v Lincoln City	3	DNB1	1.30	1.34	Winamax (FR)	1.28	16	1.34 Winamax (FR)|1.32 Winamax (DE)|1.32 888sport
 Southampton v Cardiff City	1	O1.5	1.05	1.09	TOTO	1.05	8	1.09 TOTO|1.06 GTbets|1.05 Unibet (NL)
-Southampton v Cardiff City	3	12	1.18	1.23	LeoVegas (SE)	1.18	14	1.23 LeoVegas (SE)|1.22 GTbets|1.21 1xBet
+Southampton v Cardiff City	3	12	1.18	1.22	GTbets	1.18	14	1.22 GTbets|1.22 LeoVegas (SE)|1.21 1xBet
 Swansea City v Charlton Athletic	1	O1.5	1.20	1.25	TOTO	1.20	9	1.25 TOTO|1.23 GTbets|1.22 1xBet
 Swansea City v Charlton Athletic	3	DNB1	1.34	1.37	Winamax (FR)	1.31	14	1.37 Winamax (FR)|1.36 Winamax (DE)|1.35 888sport
 Watford v Queens Park Rangers	1	U3.5	1.35	1.40	TOTO	1.37	11	1.40 TOTO|1.37 Unibet (SE)|1.37 Unibet (NL)
@@ -186,13 +186,13 @@ York City v Salford City	1	O2.25	1.60	1.97	Coolbet	1.60	8	1.97 Coolbet|1.61 Mara
 York City v Salford City	3	12	1.24	1.25	Coolbet	1.24	9	1.25 Coolbet|1.25 888sport|1.25 1xBet
 Al-Nassr v Al-Hilal	1	O1.5	1.10	1.25	Pinnacle	1.12	8	1.25 Pinnacle|1.18 TOTO|1.12 Unibet (SE)
 Burnley v Sheffield United	1	O1.5	1.23	1.28	TOTO	1.21	9	1.28 TOTO|1.25 GTbets|1.25 1xBet
-Burnley v Sheffield United	3	12	1.27	1.30	GTbets	1.27	13	1.30 GTbets|1.29 Unibet (SE)|1.28 888sport
+Burnley v Sheffield United	3	12	1.27	1.31	LeoVegas (SE)	1.27	13	1.31 LeoVegas (SE)|1.30 GTbets|1.29 Unibet (SE)
 Leeds United v Everton	1	U4.5	1.06	1.12	Pinnacle	1.06	14	1.12 Pinnacle|1.12 1xBet|1.09 TOTO
 Leeds United v Everton	3	DNB1	1.45	1.48	LeoVegas (SE)	1.43	21	1.48 LeoVegas (SE)|1.47 Betclic (FR)|1.47 MyBookie.ag
 Cagliari v Genoa	1	U3.5	1.14	1.21	1xBet	1.16	17	1.21 1xBet|1.18 TOTO|1.17 Marathon Bet
 Dundee FC v Dundee United	1	U4.5	1.14	1.18	Unibet (SE)	1.18	11	1.18 Unibet (SE)|1.18 Unibet (NL)|1.18 TOTO
 Brighton and Hove Albion v Manchester United	1	O1.5	1.14	1.25	Pinnacle	1.14	15	1.25 Pinnacle|1.25 BetAnything|1.24 BetOnline.ag
-Brighton and Hove Albion v Manchester United	3	DNB1	1.37	1.40	Winamax (FR)	1.35	21	1.40 Winamax (FR)|1.40 Winamax (DE)|1.39 LeoVegas (SE)
+Brighton and Hove Albion v Manchester United	3	DNB1	1.38	1.40	Winamax (FR)	1.35	21	1.40 Winamax (FR)|1.40 Winamax (DE)|1.39 LeoVegas (SE)
 SD Eibar v Real Sociedad B	1	O1.5	1.18	1.29	Pinnacle		13	1.29 Pinnacle|1.25 BetOnline.ag|1.21 1xBet
 SD Eibar v Real Sociedad B	3	DNB1	1.34	1.39	Winamax (FR)		17	1.39 Winamax (FR)|1.38 Winamax (DE)|1.37 BetOnline.ag
 Rayo Vallecano v Atlético Madrid	1	O1.5	1.20	1.31	Pinnacle	1.19	14	1.31 Pinnacle|1.25 1xBet|1.23 BetOnline.ag
@@ -202,7 +202,7 @@ Al-Faisaly KSA FC v Al-Riyadh	3	DNB1	1.56	1.64	Winamax (FR)	1.55	13	1.64 Winamax
 Fiorentina v Lazio	1	O1.5	1.18	1.32	Pinnacle	1.19	16	1.32 Pinnacle|1.30 BetAnything|1.29 Coolbet
 Fiorentina v Lazio	3	12	1.26	1.32	1xBet	1.29	22	1.32 1xBet|1.30 Unibet (SE)|1.29 Unibet (NL)
 Torino v Venezia	1	U4.5	1.07	1.12	1xBet	1.07	17	1.12 1xBet|1.10 Pinnacle|1.10 TOTO
-Torino v Venezia	3	DNB1	1.71	1.75	LeoVegas (SE)	1.75	23	1.75 LeoVegas (SE)|1.75 PMU (FR)|1.75 Unibet (NL)
+Torino v Venezia	3	DNB1	1.71	1.75	PMU (FR)	1.75	23	1.75 PMU (FR)|1.75 Unibet (NL)|1.74 LeoVegas (SE)
 Diriyah Club v Al-Shabab	1	O1.5	1.12	1.25	Pinnacle	1.12	7	1.25 Pinnacle|1.12 Unibet (SE)|1.12 Unibet (NL)
 Cambridge United v Mansfield Town	1	O1.5	1.26	1.33	TOTO	1.21	8	1.33 TOTO|1.29 1xBet|1.29 Marathon Bet
 Cambridge United v Mansfield Town	2	U4.5	1.06	1.11	TOTO	1.07	8	1.11 TOTO|1.07 Unibet (NL)|1.07 Unibet (SE)
@@ -223,11 +223,11 @@ Motherwell v St Johnstone	1	U4.5	1.13	1.17	TOTO	1.14	11	1.17 TOTO|1.15 Betsson|1
 Arsenal v Ipswich Town	1	U4.5	1.28	1.36	Pinnacle	1.28	15	1.36 Pinnacle|1.32 1xBet|1.30 BetAnything
 Arsenal v Ipswich Town	3	DNB1	1.09	1.10	Everygame	1.07	21	1.10 Everygame|1.10 Winamax (FR)|1.10 Betclic (FR)
 Brentford v Crystal Palace	1	O1.5	1.15	1.29	Pinnacle	1.15	15	1.29 Pinnacle|1.26 BetAnything|1.26 BetOnline.ag
-Brentford v Crystal Palace	3	DNB1	1.35	1.38	Winamax (FR)	1.30	21	1.38 Winamax (FR)|1.37 Winamax (DE)|1.36 888sport
+Brentford v Crystal Palace	3	DNB1	1.34	1.38	Winamax (FR)	1.30	21	1.38 Winamax (FR)|1.37 Winamax (DE)|1.36 888sport
 Liverpool v Coventry City	1	U4.5	1.38	1.42	1xBet	1.38	15	1.42 1xBet|1.39 Pinnacle|1.39 BetOnline.ag
 Liverpool v Coventry City	3	DNB1	1.14	1.16	Winamax (FR)	1.11	21	1.16 Winamax (FR)|1.15 Winamax (DE)|1.14 Unibet (FR)
 Nottingham Forest v Fulham	1	U4.5	1.07	1.12	1xBet	1.07	15	1.12 1xBet|1.10 TOTO|1.08 Marathon Bet
-Nottingham Forest v Fulham	3	DNB1	1.47	1.50	MyBookie.ag	1.44	21	1.50 MyBookie.ag|1.50 LeoVegas (SE)|1.50 GTbets
+Nottingham Forest v Fulham	3	DNB1	1.47	1.51	LeoVegas (SE)	1.44	21	1.51 LeoVegas (SE)|1.50 MyBookie.ag|1.50 GTbets
 Girona FC v Sabadell FC	1	O1.5	1.32	1.36	TOTO	1.32	11	1.36 TOTO|1.34 1xBet|1.34 Coolbet
 Girona FC v Sabadell FC	3	DNB1	1.46	1.49	Winamax (FR)	1.41	15	1.49 Winamax (FR)|1.49 Winamax (DE)|1.49 Pinnacle
 Levante v Valencia	1	U4.5	1.08	1.13	1xBet	1.08	14	1.13 1xBet|1.12 TOTO|1.11 Pinnacle
@@ -262,7 +262,7 @@ Espanyol v Barcelona	1	O1.5	1.05	1.10	1xBet	1.05	13	1.10 1xBet|1.09 Pinnacle|1.0
 Espanyol v Barcelona	3	12	1.08	1.12	Unibet (SE)	1.11	19	1.12 Unibet (SE)|1.12 1xBet|1.11 Unibet (NL)
 AS Monaco v Nice	1	O1.5	1.19	1.33	BetOnline.ag	1.18	15	1.33 BetOnline.ag|1.32 Coolbet|1.27 Pinnacle
 AS Monaco v Nice	3	12	1.26	1.33	1xBet	1.25	21	1.33 1xBet|1.30 Unibet (SE)|1.29 Marathon Bet
-Lorient v Auxerre	1	O1.5	1.30	1.35	Pinnacle	1.30	15	1.35 Pinnacle|1.35 1xBet|1.33 Betsson
+Lorient v Auxerre	1	O1.5	1.30	1.35	1xBet	1.29	15	1.35 1xBet|1.35 Pinnacle|1.33 Betsson
 Toulouse v Angers	1	O1.5	1.17	1.34	Pinnacle	1.15	15	1.34 Pinnacle|1.30 BetOnline.ag|1.29 Coolbet
 Troyes v Rennes	1	O1.5	1.17	1.30	BetOnline.ag	1.17	15	1.30 BetOnline.ag|1.29 Coolbet|1.24 Pinnacle
 Troyes v Rennes	3	12	1.25	1.33	1xBet	1.25	21	1.33 1xBet|1.31 Unibet (SE)|1.30 Marathon Bet
@@ -290,7 +290,7 @@ St Mirren v Aberdeen	1	U4.5	1.12	1.15	TOTO	1.13	11	1.15 TOTO|1.13 Unibet (NL)|1.
 St Mirren v Aberdeen	2	U3.75	1.38	1.41	Unibet (NL)	1.41	10	1.41 Unibet (NL)|1.41 Unibet (SE)|1.39 Nordic Bet
 Cádiz CF v Albacete	1	O1.5	1.23	1.27	Pinnacle	1.24	14	1.27 Pinnacle|1.26 TOTO|1.25 1xBet
 Cádiz CF v Albacete	3	12	1.28	1.33	Pinnacle	1.31	18	1.33 Pinnacle|1.33 1xBet|1.31 Coolbet
-Real Madrid v Getafe	1	O1.5	1.07	1.11	1xBet	1.06	13	1.11 1xBet|1.10 TOTO|1.09 Pinnacle
+Real Madrid v Getafe	1	O1.5	1.07	1.11	1xBet	1.06	13	1.11 1xBet|1.10 TOTO|1.08 Pinnacle
 Real Madrid v Getafe	3	DNB1	1.05	1.06	Tipico	1.04	19	1.06 Tipico|1.06 Everygame|1.05 PMU (FR)
 Moreirense FC v Académico de Viseu	1	U4.5	1.05	1.13	Pinnacle	1.03	11	1.13 Pinnacle|1.08 TOTO|1.06 Tipico
 Moreirense FC v Académico de Viseu	2	U3.75	1.24	1.39	Pinnacle	1.22	11	1.39 Pinnacle|1.26 Tipico|1.25 GTbets
@@ -306,7 +306,7 @@ Oviedo v CD Castellón	1	O1.5	1.24	1.29	Pinnacle	1.24	13	1.29 Pinnacle|1.28 Cool
 Oviedo v CD Castellón	3	12	1.26	1.30	1xBet	1.29	17	1.30 1xBet|1.30 Pinnacle|1.29 Coolbet
 Málaga v Elche CF	1	U3.5	1.40	1.44	1xBet	1.37	13	1.44 1xBet|1.44 TOTO|1.42 Tipico
 Málaga v Elche CF	2	U2.75	2.09	2.15	1xBet	2.02	12	2.15 1xBet|2.15 Tipico|2.13 Betsson
-Real Racing Club de Santander v Athletic Bilbao	1	O1.5	1.12	1.21	BetOnline.ag	1.12	14	1.21 BetOnline.ag|1.16 1xBet|1.14 Unibet (SE)
+Real Racing Club de Santander v Athletic Bilbao	1	O1.5	1.12	1.21	BetOnline.ag	1.12	14	1.21 BetOnline.ag|1.20 Coolbet|1.16 1xBet
 RC Lens v Paris Saint Germain	1	O1.5	1.10	1.13	1xBet	1.10	15	1.13 1xBet|1.13 TOTO|1.12 Unibet (SE)
 RC Lens v Paris Saint Germain	3	12	1.19	1.25	1xBet	1.19	21	1.25 1xBet|1.25 Unibet (SE)|1.23 Pinnacle
 Bologna v Juventus	1	U4.5	1.05	1.13	Pinnacle	1.04	16	1.13 Pinnacle|1.10 1xBet|1.08 TOTO
@@ -330,3 +330,6 @@ Real Betis v Alavés	1	O1.5	1.18	1.29	Coolbet	1.18	13	1.29 Coolbet|1.25 Pinnacle
 Real Betis v Alavés	3	12	1.22	1.29	Unibet (SE)	1.28	18	1.29 Unibet (SE)|1.28 Coolbet|1.28 Unibet (NL)
 Estoril v CS Maritimo	1	U3.5	1.29	1.33	TOTO	1.24	10	1.33 TOTO|1.32 Tipico|1.31 GTbets
 Estoril v CS Maritimo	2	U2.75	1.85	1.90	Tipico	1.75	9	1.90 Tipico|1.88 GTbets|1.87 Marathon Bet
+Genoa v Monza	1	U4.5	1.06	1.12	Pinnacle	1.06	11	1.12 Pinnacle|1.10 1xBet|1.09 TOTO
+Venezia v AS Roma	1	O1.5	1.14	1.29	Pinnacle	1.13	12	1.29 Pinnacle|1.20 1xBet|1.18 TOTO
+Venezia v AS Roma	3	12	1.18	1.25	1xBet	1.22	18	1.25 1xBet|1.23 Unibet (SE)|1.22 Unibet (NL)
