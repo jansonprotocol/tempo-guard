@@ -6,8 +6,8 @@
 ## CURRENT CONFIRMED HITRATE: 83.6%
 
     lane                        Tip 1              Tip 2
-    all matches            1834 / 2195  83.6%    1233 / 1789  68.9%
-    played lanes  >+1%     710 / 844  84.1%    1226 / 1779  68.9%
+    all matches            1835 / 2196  83.6%    1234 / 1790  68.9%
+    played lanes  >+1%     711 / 845  84.1%    1227 / 1780  68.9%
     placed bets            281 / 362  77.6%    ROI -0.7%
 
 **All matches** is the engine: every fixture priced, bet or not. **Played lanes** is the same count over the lanes with real edge — what was buyable, tracked in its own block below. **Placed bets** is the book. Rendered by `python scripts/board.py` from `config/fixtures.tsv`, never typed · over/under markets only · live tips, not backtests
@@ -121,7 +121,7 @@ that premium the book is keeping the insurance money.
 > [!TIP]
 > The block the bankroll follows: every lane carrying an edge above **+1%**, Tip 1 and Tip 2 alike. A tip at zero edge is the base rate wearing a probability — measured over 7,576 tips, lanes under +1% stated edge returned +0.3 points of real edge against +1.7 to +4.3 for everything above. A cell below the threshold says so instead of hiding; the counter counts lanes, not cards.
 
-**Playable — 1936 / 2623   ·   73.8%**   ·   **Tip 1 — 710 / 844   ·   84.1%**   ·   **Tip 2 — 1226 / 1779   ·   68.9%**
+**Playable — 1938 / 2625   ·   73.8%**   ·   **Tip 1 — 711 / 845   ·   84.1%**   ·   **Tip 2 — 1227 / 1780   ·   68.9%**
 
 <table align="left"><tr><th align="left">✅ 0-0 · 02-09 00:30 <b>Londrina v Juventude</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Brasileirão Série B (83.5 −3.7)</td><td>— under +1%</td><td>✅ <b>Londrina U1.5</b> 75.0% +13.3%<br>buy≥1.39 (+4.2% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">✅ 2-0 · 02-09 12:00 <b>Cerezo Osaka v Kashiwa</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (89.7 +1.6)</td><td>— under +1%</td><td>✅ O1.75 78.1% +5.6%<br>buy≥1.39 (+4.3% margin) · floor −3.9</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ 12 75.9% +2.5% · buy≥1.38 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
@@ -4407,7 +4407,7 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">✅ 1-2 · 29-12 21:00 <b>Reading v Peterborough United</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>League One (80.3 −2.4)</td><td>— under +1%</td><td>❌ <b>Reading O1.5</b> 56.5% +15.5%<br>buy≥1.82 (+2.9% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">✅ 0-3 · 29-12 21:15 <b>Southampton v West Ham United</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Championship (77.4 −3.8)</td><td>O1.5 78.1% +5.0%<br>buy≥1.38 (+7.6% margin)</td><td>❌ <b>Southampton O0.5</b> 82.4% +5.0%<br>buy≥1.33 (+9.3% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ 12 77.1% +3.8% · buy≥1.36 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">✅ 0-0 · 29-12 21:15 <b>Everton v Manchester City</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Premier League (86.4 +0.8)</td><td>— under +1%</td><td>❌ <b>Manchester City O0.5</b> 80.3% +5.9%<br>buy≥1.31 (+4.9% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · ❌ 12 76.0% +2.0% · buy≥1.38 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
-<table align="left"><tr><th align="left">🔴 LIVE 90'+5' 3-1 <b>Benfica v Sporting Lisbon</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Liga Portugal (80.4 −2.5)</td><td>O1.5 84.3% +9.5%<br>buy≥1.29 (+9.4% margin)<br><i>O1.5 holding · ✓ landed · as good as landed</i><br><i>also live: U4.5 flip 78% fair 1.28</i></td><td><b>Benfica O1.5</b> 64.3% +22.6%<br>buy≥1.61 (+3.5% margin) · team · <i>✓ landed</i></td></tr><tr><td colspan="3"><sub>Tip 3 · 12 80.2% +6.2% · buy≥1.31 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
+<table align="left"><tr><th align="left">✅ 3-1 · 29-12 21:45 <b>Benfica v Sporting Lisbon</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Liga Portugal (80.4 −2.5)</td><td>O1.5 84.3% +9.5%<br>buy≥1.29 (+9.4% margin)</td><td>✅ <b>Benfica O1.5</b> 64.3% +22.6%<br>buy≥1.61 (+3.5% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ 12 80.2% +6.2% · buy≥1.31 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">🟢 30-12 20:30 <b>Coventry City v Brentford</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Premier League (86.4 +0.8)</td><td>U4.25 84.6% +2.2%<br>buy≥1.26 (+4.9% margin)</td><td>U3.75 69.0% +3.0%<br>buy≥1.34 (+0.6% margin) · floor −6.0</td></tr></table>
 <table align="left"><tr><th align="left">🟢 30-12 20:30 <b>Crystal Palace v Bournemouth</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Premier League (86.4 +0.8)</td><td>— under +1%</td><td><b>Bournemouth O0.5</b> 82.9% +8.5%<br>buy≥1.29 (+7.0% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · 12 76.3% +2.4% · buy≥1.38 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">🟢 30-12 20:30 <b>Fulham v Arsenal</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Premier League (86.4 +0.8)</td><td>U4.25 85.2% +2.7%<br>buy≥1.25 (+5.1% margin)</td><td>U3.75 69.7% +3.8%<br>buy≥1.37 (+3.9% margin) · floor −5.3</td></tr></table>
@@ -4533,7 +4533,6 @@ that premium the book is keeping the insurance money.
 > [!NOTE]
 > Every fixture Athena has priced that has not finished, playable or not — this and the completed block are the ENGINE's record. The typed source is `config/fixtures.tsv`; grade a fixture there and re-render with `python scripts/board.py`. The numbers after each league are its **(hit gap)** over its last 200 replayed matches — read the gap before trusting a row.
 
-<table align="left"><tr><th align="left">🔴 LIVE 90'+5' 3-1 <b>Benfica v Sporting Lisbon</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Liga Portugal (80.4 −2.5)</td><td>O1.5 84.3% +9.5%<br>buy≥1.29 (+9.4% margin)<br><i>O1.5 holding · ✓ landed · as good as landed</i><br><i>also live: U4.5 flip 78% fair 1.28</i></td><td><b>Benfica O1.5</b> 64.3% +22.6%<br>buy≥1.61 (+3.5% margin) · team · <i>✓ landed</i></td></tr><tr><td colspan="3"><sub>Tip 3 · 12 80.2% +6.2% · buy≥1.31 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">🔵 30-12 20:30 <b>Coventry City v Brentford</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Premier League (86.4 +0.8)</td><td>U4.25 84.6% +2.2%<br>buy≥1.26 (+4.9% margin)</td><td>U3.75 69.0% +3.0%<br>buy≥1.34 (+0.6% margin) · floor −6.0</td></tr></table>
 <table align="left"><tr><th align="left">🔵 30-12 20:30 <b>Crystal Palace v Bournemouth</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Premier League (86.4 +0.8)</td><td>U4.25 82.7% <b>+0.2%</b><br>buy≥1.28 (+3.5% margin)</td><td><b>Bournemouth O0.5</b> 82.9% +8.5%<br>buy≥1.29 (+7.0% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · 12 76.3% +2.4% · buy≥1.38 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">🔵 30-12 20:30 <b>Fulham v Arsenal</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Premier League (86.4 +0.8)</td><td>U4.25 85.2% +2.7%<br>buy≥1.25 (+5.1% margin)</td><td>U3.75 69.7% +3.8%<br>buy≥1.37 (+3.9% margin) · floor −5.3</td></tr></table>
@@ -4669,7 +4668,7 @@ that premium the book is keeping the insurance money.
 
 ## ⚪ Completed FUTURE match bettips
 
-**Tip 1 — 1834 / 2195   ·   83.6%**   ·   **Tip 2 — 1233 / 1789   ·   68.9%**
+**Tip 1 — 1835 / 2196   ·   83.6%**   ·   **Tip 2 — 1234 / 1790   ·   68.9%**
 
 <table align="left"><tr><th align="left">✅ 0-0 · 02-09 00:30 <b>Londrina v Juventude</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Brasileirão Série B (83.5 −3.7)</td><td>U3.0 82.0% <b>+0.6%</b><br>buy≥1.33 (+3.5% margin)</td><td>✅ <b>Londrina U1.5</b> 75.0% +13.3%<br>buy≥1.39 (+4.2% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">✅ 1-2 · 02-09 03:00 <b>Fortaleza CEIF v Once Caldas</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Categoría Primera A (88.9 capped)</td><td>U4.25 86.0% <b>−5.3%</b><br>buy≥1.19 (+5.4% margin)</td><td>— none</td></tr></table>
@@ -9838,6 +9837,7 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">✅ 1-2 · 29-12 21:00 <b>Reading v Peterborough United</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>League One (80.3 −2.4)</td><td>O1.5 0.0% <b>−90.4%</b><br>buy≥0.23 (−100.0% margin)</td><td>❌ <b>Reading O1.5</b> 56.5% +15.5%<br>buy≥1.82 (+2.9% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">✅ 0-3 · 29-12 21:15 <b>Southampton v West Ham United</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Championship (77.4 −3.8)</td><td>O1.5 78.1% +5.0%<br>buy≥1.38 (+7.6% margin)</td><td>❌ <b>Southampton O0.5</b> 82.4% +5.0%<br>buy≥1.33 (+9.3% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ 12 77.1% +3.8% · buy≥1.36 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">✅ 0-0 · 29-12 21:15 <b>Everton v Manchester City</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Premier League (86.4 +0.8)</td><td>U4.25 82.8% <b>+0.4%</b><br>buy≥1.27 (+3.6% margin)</td><td>❌ <b>Manchester City O0.5</b> 80.3% +5.9%<br>buy≥1.31 (+4.9% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · ❌ 12 76.0% +2.0% · buy≥1.38 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
+<table align="left"><tr><th align="left">✅ 3-1 · 29-12 21:45 <b>Benfica v Sporting Lisbon</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Liga Portugal (80.4 −2.5)</td><td>O1.5 84.3% +9.5%<br>buy≥1.29 (+9.4% margin)</td><td>✅ <b>Benfica O1.5</b> 64.3% +22.6%<br>buy≥1.61 (+3.5% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ 12 80.2% +6.2% · buy≥1.31 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 
 <br clear="all">
 
