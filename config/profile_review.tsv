@@ -4,7 +4,7 @@
 # board; 'release' puts a declined one back; 'hold' does nothing.
 # Bar: n>=30, >=10 a half, |ROI|>=5%, both halves one side of zero, |t|>=2.33.
 # group	side	band	n	hit	roi	half_a	half_b	t	label
-counted	O	10%+ under	268	86.2	-6.3	-3.9	-8.7	-2.72	decline
+counted	O	10%+ under	269	86.2	-6.2	-3.9	-8.5	-2.71	decline
 counted	O	5–10% under	0						hold
 counted	O	3–5% under	26	92.3	+7.8	+18.2	-2.6	+1.24	hold
 counted	O	0–3% under	57	80.7	-0.0	-1.3	+1.3	-0.00	hold
@@ -14,26 +14,26 @@ counted	O	6–10% over	24	91.7	+19.2	+10.0	+28.3	+2.55	hold
 counted	O	10%+ over	0						hold
 counted	U	10%+ under	197	85.3	-7.6	-9.2	-6.0	-2.75	decline
 counted	U	5–10% under	0						hold
-counted	U	3–5% under	178	80.9	-7.6	-12.5	-2.8	-2.26	hold
-counted	U	0–3% under	200	83.0	+0.4	+1.9	-1.1	+0.13	hold
-counted	U	0–3% over	26	76.9	-5.0	-12.8	+2.9	-0.48	hold
-counted	U	3–6% over	71	81.7	+3.2	+0.4	+5.9	+0.54	hold
+counted	U	3–5% under	180	81.1	-7.4	-13.4	-1.3	-2.21	hold
+counted	U	0–3% under	202	83.2	+0.6	+2.0	-0.8	+0.19	hold
+counted	U	0–3% over	27	77.8	-4.0	-12.7	+4.1	-0.39	hold
+counted	U	3–6% over	72	81.9	+3.7	+1.1	+6.4	+0.64	hold
 counted	U	6–10% over	44	72.7	-2.8	-1.5	-4.1	-0.31	hold
 counted	U	10%+ over	0						hold
 rule	O	10%+ under	77	89.6	-0.3	-0.3	-0.3	-0.09	hold
 rule	O	5–10% under	0						hold
 rule	O	3–5% under	90	77.8	-3.3	-9.3	+2.6	-0.61	hold
-rule	O	0–3% under	117	76.1	-2.6	-2.7	-2.6	-0.52	hold
+rule	O	0–3% under	118	76.3	-2.4	-2.1	-2.7	-0.48	hold
 rule	O	0–3% over	166	71.1	-9.2	+3.9	-22.3	-2.04	hold
 rule	O	3–6% over	142	73.9	-4.6	-2.3	-7.0	-0.97	hold
 rule	O	6–10% over	88	70.5	-8.9	-2.0	-15.8	-1.40	hold
 rule	O	10%+ over	113	70.8	+73.7	+52.7	+94.3	+3.13	release
 rule	U	10%+ under	14	92.9	+3.3	-3.9	+10.4	+0.41	hold
 rule	U	5–10% under	0						hold
-rule	U	3–5% under	95	78.9	-1.5	-1.7	-1.4	-0.29	hold
+rule	U	3–5% under	96	79.2	-1.3	-3.7	+1.1	-0.25	hold
 rule	U	0–3% under	98	79.6	+3.3	+1.4	+5.1	+0.61	hold
-rule	U	0–3% over	129	80.6	+1.0	-2.2	+4.2	+0.23	hold
-rule	U	3–6% over	81	75.3	+1.0	+3.5	-1.5	+0.15	hold
+rule	U	0–3% over	130	80.8	+1.2	-3.7	+6.2	+0.28	hold
+rule	U	3–6% over	80	75.0	+0.5	+3.5	-2.6	+0.07	hold
 rule	U	6–10% over	81	74.1	+2.4	-0.9	+5.5	+0.35	hold
 rule	U	10%+ over	138	75.4	+11.0	+3.4	+18.6	+1.95	hold
 red	O	10%+ under	20	90.0	+1.0	+0.3	+1.7	+0.13	hold
@@ -45,7 +45,7 @@ red	O	3–6% over	6	66.7	-8.7	-9.0	-8.3	-0.30	hold
 red	O	6–10% over	2	100.0	+40.5	+40.0	+41.0	+81.00	hold
 red	O	10%+ over	5	40.0	-31.8	-15.0	-43.0	-0.76	hold
 red	U	10%+ under	54	70.4	-14.9	-15.7	-14.1	-1.95	hold
-red	U	5–10% under	52	69.2	-9.1	-3.2	-15.0	-1.07	hold
+red	U	5–10% under	53	69.8	-8.2	-3.2	-13.1	-0.98	hold
 red	U	3–5% under	14	71.4	-3.6	-4.4	-2.7	-0.21	hold
 red	U	0–3% under	32	59.4	-17.2	-5.1	-29.3	-1.40	hold
 red	U	0–3% over	13	61.5	-14.2	-7.3	-20.1	-0.73	hold
