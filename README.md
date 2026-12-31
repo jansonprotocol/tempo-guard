@@ -6,8 +6,8 @@
 ## CURRENT CONFIRMED HITRATE: 83.6%
 
     lane                        Tip 1              Tip 2
-    all matches            1857 / 2221  83.6%    1252 / 1814  69.0%
-    played lanes  >+1%     723 / 859  84.2%    1245 / 1804  69.0%
+    all matches            1858 / 2222  83.6%    1253 / 1815  69.0%
+    played lanes  >+1%     724 / 860  84.2%    1246 / 1805  69.0%
     placed bets            281 / 362  77.6%    ROI -0.7%
 
 **All matches** is the engine: every fixture priced, bet or not. **Played lanes** is the same count over the lanes with real edge — what was buyable, tracked in its own block below. **Placed bets** is the book. Rendered by `python scripts/board.py` from `config/fixtures.tsv`, never typed · over/under markets only · live tips, not backtests
@@ -121,7 +121,7 @@ that premium the book is keeping the insurance money.
 > [!TIP]
 > The block the bankroll follows: every lane carrying an edge above **+1%**, Tip 1 and Tip 2 alike. A tip at zero edge is the base rate wearing a probability — measured over 7,576 tips, lanes under +1% stated edge returned +0.3 points of real edge against +1.7 to +4.3 for everything above. A cell below the threshold says so instead of hiding; the counter counts lanes, not cards.
 
-**Playable — 1968 / 2663   ·   73.9%**   ·   **Tip 1 — 723 / 859   ·   84.2%**   ·   **Tip 2 — 1245 / 1804   ·   69.0%**
+**Playable — 1970 / 2665   ·   73.9%**   ·   **Tip 1 — 724 / 860   ·   84.2%**   ·   **Tip 2 — 1246 / 1805   ·   69.0%**
 
 <table align="left"><tr><th align="left">✅ 0-0 · 02-09 00:30 <b>Londrina v Juventude</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Brasileirão Série B (83.5 −3.7)</td><td>— under +1%</td><td>✅ <b>Londrina U1.5</b> 75.0% +13.3%<br>buy≥1.39 (+4.2% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">✅ 2-0 · 02-09 12:00 <b>Cerezo Osaka v Kashiwa</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>J1 League (89.7 +1.6)</td><td>— under +1%</td><td>✅ O1.75 78.1% +5.6%<br>buy≥1.39 (+4.3% margin) · floor −3.9</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ 12 75.9% +2.5% · buy≥1.38 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
@@ -4422,7 +4422,7 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">✅ 2-5 · 30-12 21:15 <b>Aston Villa v Liverpool</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Premier League (86.3 +0.7)</td><td>O1.5 80.9% +1.7%<br>buy≥1.26 (+2.1% margin)</td><td>✅ O2.25 58.9% +2.5%<br>buy≥1.51 (−0.1% margin) · floor −16.1</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ 12 76.3% +2.4% · buy≥1.38 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">✅ 0-4 · 30-12 21:15 <b>Ipswich Town v Chelsea</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Premier League (86.3 +0.7)</td><td>U4.25 83.5% +1.1%<br>buy≥1.27 (+4.1% margin)</td><td>✅ <b>Chelsea O1.5</b> 55.0% +16.1%<br>buy≥1.87 (+2.8% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ 12 76.8% +2.9% · buy≥1.37 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">✅ 1-1 · 30-12 21:15 <b>Estoril v Alverca</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Liga Portugal (80.1 −2.4)</td><td>U3.0 75.8% +4.3%<br>buy≥1.51 (+4.6% margin)</td><td>— none</td></tr></table>
-<table align="left"><tr><th align="left">🔴 LIVE 90'+6' 2-1 <b>Al-Ettifaq v Al-Fayha</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.5 +0.7)</td><td>U4.25 84.6% +2.6%<br>buy≥1.25 (+4.4% margin)<br><i>U4.25 holding · room for 1 · half from the 1st · 98% · fair 1.02</i></td><td>U3.75 68.9% +3.6%<br>buy≥1.39 (+3.8% margin) · floor −6.1 · <i>next goal hurts</i></td></tr></table>
+<table align="left"><tr><th align="left">✅ 2-1 · 31-12 14:10 <b>Al-Ettifaq v Al-Fayha</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.5 +0.7)</td><td>U4.25 84.6% +2.6%<br>buy≥1.25 (+4.4% margin)</td><td>✅ U3.75 68.9% +3.6%<br>buy≥1.39 (+3.8% margin) · floor −6.1</td></tr></table>
 <table align="left"><tr><th align="left">🟢 31-12 16:10 <b>Al-Kholood v Al-Hazem</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.5 +0.7)</td><td>— under +1%</td><td><b>Al-Hazem O0.5</b> 80.9% +7.6%<br>buy≥1.30 (+4.9% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">🟢 31-12 18:00 <b>Al-Ittihad v Al-Taawoun</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.5 +0.7)</td><td>— under +1%</td><td><b>Al-Ittihad O1.5</b> 58.3% +12.9%<br>buy≥1.77 (+3.1% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · DNB1 78.5% +23.1% · buy≥1.34 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">🟢 01-01 13:30 <b>Millwall v Wolverhampton Wanderers</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Championship (80.0 −5.8)</td><td>— under +1%</td><td>O1.75 74.2% +1.2%<br>buy≥1.43 (+1.1% margin) · floor −0.8</td></tr></table>
@@ -4547,7 +4547,6 @@ that premium the book is keeping the insurance money.
 > [!NOTE]
 > Every fixture Athena has priced that has not finished, playable or not — this and the completed block are the ENGINE's record. The typed source is `config/fixtures.tsv`; grade a fixture there and re-render with `python scripts/board.py`. The numbers after each league are its **(hit gap)** over its last 200 replayed matches — read the gap before trusting a row.
 
-<table align="left"><tr><th align="left">🔴 LIVE 90'+6' 2-1 <b>Al-Ettifaq v Al-Fayha</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.5 +0.7)</td><td>U4.25 84.6% +2.6%<br>buy≥1.25 (+4.4% margin)<br><i>U4.25 holding · room for 1 · half from the 1st · 98% · fair 1.02</i></td><td>U3.75 68.9% +3.6%<br>buy≥1.39 (+3.8% margin) · floor −6.1 · <i>next goal hurts</i></td></tr></table>
 <table align="left"><tr><th align="left">🔵 31-12 16:10 <b>Al-Kholood v Al-Hazem</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.5 +0.7)</td><td>O1.5 79.8% <b>+0.1%</b><br>buy≥1.27 (+1.2% margin)</td><td><b>Al-Hazem O0.5</b> 80.9% +7.6%<br>buy≥1.30 (+4.9% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">🔵 31-12 18:00 <b>Al-Ittihad v Al-Taawoun</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.5 +0.7)</td><td>U4.25 82.4% <b>+0.4%</b><br>buy≥1.27 (+2.8% margin)</td><td><b>Al-Ittihad O1.5</b> 58.3% +12.9%<br>buy≥1.77 (+3.1% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · DNB1 78.5% +23.1% · buy≥1.34 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">🔵 01-01 13:30 <b>Millwall v Wolverhampton Wanderers</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Championship (80.0 −5.8)</td><td>U4.25 83.7% <b>−4.2%</b><br>buy≥1.23 (+6.2% margin)</td><td>O1.75 74.2% +1.2%<br>buy≥1.43 (+1.1% margin) · floor −0.8</td></tr></table>
@@ -4683,7 +4682,7 @@ that premium the book is keeping the insurance money.
 
 ## ⚪ Completed FUTURE match bettips
 
-**Tip 1 — 1857 / 2221   ·   83.6%**   ·   **Tip 2 — 1252 / 1814   ·   69.0%**
+**Tip 1 — 1858 / 2222   ·   83.6%**   ·   **Tip 2 — 1253 / 1815   ·   69.0%**
 
 <table align="left"><tr><th align="left">✅ 0-0 · 02-09 00:30 <b>Londrina v Juventude</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Brasileirão Série B (83.5 −3.7)</td><td>U3.0 82.0% <b>+0.6%</b><br>buy≥1.33 (+3.5% margin)</td><td>✅ <b>Londrina U1.5</b> 75.0% +13.3%<br>buy≥1.39 (+4.2% margin) · team</td></tr></table>
 <table align="left"><tr><th align="left">✅ 1-2 · 02-09 03:00 <b>Fortaleza CEIF v Once Caldas</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Categoría Primera A (88.9 capped)</td><td>U4.25 86.0% <b>−5.3%</b><br>buy≥1.19 (+5.4% margin)</td><td>— none</td></tr></table>
@@ -9867,6 +9866,7 @@ that premium the book is keeping the insurance money.
 <table align="left"><tr><th align="left">✅ 2-5 · 30-12 21:15 <b>Aston Villa v Liverpool</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Premier League (86.3 +0.7)</td><td>O1.5 80.9% +1.7%<br>buy≥1.26 (+2.1% margin)</td><td>✅ O2.25 58.9% +2.5%<br>buy≥1.51 (−0.1% margin) · floor −16.1</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ 12 76.3% +2.4% · buy≥1.38 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">✅ 0-4 · 30-12 21:15 <b>Ipswich Town v Chelsea</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Premier League (86.3 +0.7)</td><td>U4.25 83.5% +1.1%<br>buy≥1.27 (+4.1% margin)</td><td>✅ <b>Chelsea O1.5</b> 55.0% +16.1%<br>buy≥1.87 (+2.8% margin) · team</td></tr><tr><td colspan="3"><sub>Tip 3 · ✅ 12 76.8% +2.9% · buy≥1.37 · probation — result lane, outside every tally until it earns in</sub></td></tr></table>
 <table align="left"><tr><th align="left">✅ 1-1 · 30-12 21:15 <b>Estoril v Alverca</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Liga Portugal (80.1 −2.4)</td><td>U3.0 75.8% +4.3%<br>buy≥1.51 (+4.6% margin)</td><td>— none</td></tr></table>
+<table align="left"><tr><th align="left">✅ 2-1 · 31-12 14:10 <b>Al-Ettifaq v Al-Fayha</b></th><th align="left">Tip 1</th><th align="left">Tip 2</th></tr><tr><td>Pro League (85.5 +0.7)</td><td>U4.25 84.6% +2.6%<br>buy≥1.25 (+4.4% margin)</td><td>✅ U3.75 68.9% +3.6%<br>buy≥1.39 (+3.8% margin) · floor −6.1</td></tr></table>
 
 <br clear="all">
 
