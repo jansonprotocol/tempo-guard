@@ -1,5 +1,5 @@
 # Tier floors and near-tier FROM bands, set by scripts/tier_optimize.py
-# (two-day bank refresh). Last run 2026-12-31 14:14 UTC on 2270 settled
+# (two-day bank refresh). Last run 2027-01-01 14:49 UTC on 2273 settled
 # counted cards at first-sight prices. Floors move on 100+ cards and a 0.02+ step;
 # a FROM band is on at 81%+ on 15+ cards. Read by webapp at import.
 # MEDIUM bands: good at 80%+ with a gain on 5+; skip on a loss under 70%;
@@ -13,18 +13,18 @@
 # move	profile	band	promote|decline|none	n	hit	roi	since
 # kind	tier	value/band	n|state	hit|n	break-even|hit	note
 # medband	band	state	n	hit	roi	hard since
-floor	strong	1.17	487	83.6	1.197	held by hand (the bettor, 11 Oct); measured 1.197 on 487
+floor	strong	1.17	488	83.6	1.196	held by hand (the bettor, 11 Oct); measured 1.196 on 488
 floor	medium	1.34	219	75.3	1.327	held: break-even 1.327 within 0.02 of 1.34
-floor	strong watch	1.16	993	85.2	1.174	held: break-even 1.174 within 0.02 of 1.16
+floor	strong watch	1.16	995	85.2	1.173	held: break-even 1.173 within 0.02 of 1.16
 from	strong	0–3% under	on	101	87.1	near strong: rules met, under the 1.17 floor
 from	strong	0–3% over	off	11	90.9	near strong: rules met, under the 1.17 floor
 from	strong watch	10%+ under	off	5	100.0	near strong watch: rules met, under the 1.16 floor
-from	strong watch	5–10% under	on	793	85.6	near strong watch: rules met, under the 1.16 floor
+from	strong watch	5–10% under	on	795	85.7	near strong watch: rules met, under the 1.16 floor
 medband	0–3% over	none	1	100.0	+35.0	
 medband	3–6% over	good	14	85.7	+16.4	
 medband	6–10% over	skip	40	65.0	-11.0	
 medband	10%+ over	hard	70	74.3	+59.0	2026-12-21
-move	★ STRONG	0–3% under	none	149	86.6	+4.7	
+move	★ STRONG	0–3% under	none	150	86.7	+4.8	
 move	★ STRONG	0–3% over	decline	51	78.4	-4.0	2026-11-23
 move	★ STRONG	6–10% over	none	44	81.8	+7.2	
 move	MILD	0–3% over	none	29	79.3	-2.0	
@@ -35,7 +35,7 @@ move	LIVE INPLAY GOOD	10%+ under	none	2	100.0	+17.5
 move	LIVE INPLAY GOOD	5–10% under	none	509	84.3	-6.1	
 move	STRONG WATCH	10%+ under	none	11	90.9	+6.8	
 move	STRONG WATCH	5–10% under	none	155	85.2	+1.0	
-move	STRONG WATCH FROM	5–10% under	none	311	86.2	-3.9	
+move	STRONG WATCH FROM	5–10% under	none	313	86.3	-3.8	
 move	WEAK	3–5% under	none	84	84.5	+1.4	
 move	WEAK	0–3% over	none	1	100.0	+35.0	
 move	WEAK	3–6% over	none	14	85.7	+16.4	

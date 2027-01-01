@@ -11,7 +11,7 @@
 # every INT-* code pooled under league 'INT' (source 'family'), read only
 # where the league's own row is thin, at the same floor.
 # Thresholds: safe >= 79, cautious >= 77, else unsafe.
-# written	2026-12-31
+# written	2027-01-01
 # The 'flip' rows: priced plays with that tag that also print that lane,
 # paired on the board's last 21 days — n cards where tip 1 graded and
 # that lane won or lost (a push on the lane is no bet), hit = THAT lane,
@@ -20,14 +20,14 @@
 # settled cards, red out; 'decline' under 77% on 15+ cards, else
 # 'keep', the seed under the floor. A declined combo files under Declined.
 # league	lane	band	n	hit	said	label	source
-*	athena	+1 up	14331	83.5	82.6	safe	global
-*	athena	−1..+1	6846	83.5	82.6	safe	global
+*	athena	+1 up	14333	83.5	82.6	safe	global
+*	athena	−1..+1	6848	83.5	82.6	safe	global
 *	athena	−4..−1	3723	86.4	84.3	safe	global
-*	athena	−4 down	3686	86.6	82.6	safe	global
-*	watch	+1 up	903	82.6	82.1	safe	global
+*	athena	−4 down	3687	86.6	82.6	safe	global
+*	watch	+1 up	902	82.6	82.1	safe	global
 *	watch	−1..+1	357	85.2	81.4	safe	global
 *	watch	−4..−1	247	86.2	84.4	safe	global
-*	watch	−4 down	192	79.7	84.0	safe	global
+*	watch	−4 down	191	79.6	84.0	safe	global
 *	priced	+1 up	602	72.4	81.1	unsafe	global
 *	priced	−1..+1	238	76.9	79.8	unsafe	global
 *	priced	−4..−1	116	75.0	83.5	unsafe	global
@@ -90,12 +90,12 @@ EGY-PL	athena	+1 up	234	82.5	82.2	safe	league
 EGY-PL	athena	−1..+1	27	70.4	79.2	safe	thin
 EGY-PL	athena	−4..−1	2	100.0	84.5	safe	thin
 EGY-PL	athena	−4 down	144	86.8	84.4	safe	league
-ENG-CH	athena	+1 up	341	76.8	78.3	unsafe	league
+ENG-CH	athena	+1 up	341	77.1	78.3	cautious	league
 ENG-CH	athena	−1..+1	2	100.0	74.1	safe	thin
-ENG-CH	athena	−4 down	177	90.4	83.6	safe	league
-ENG-CH	watch	+1 up	68	80.9	78.0	safe	league
+ENG-CH	athena	−4 down	178	90.4	83.6	safe	league
+ENG-CH	watch	+1 up	67	80.6	78.1	safe	league
 ENG-CH	watch	−1..+1	2	100.0	72.9	safe	thin
-ENG-CH	watch	−4 down	38	81.6	83.6	safe	thin
+ENG-CH	watch	−4 down	37	81.1	83.6	safe	thin
 ENG-CH	priced	+1 up	32	84.4	79.5	unsafe	thin
 ENG-CH	priced	−1..+1	2	50.0	72.4	unsafe	thin
 ENG-CH	priced	−4 down	7	85.7	83.6	unsafe	thin
@@ -293,8 +293,8 @@ RSA-PL	athena	−4 down	57	93.0	89.6	safe	league
 RUS-PL	athena	+1 up	137	83.9	79.9	safe	league
 RUS-PL	athena	−1..+1	203	87.7	86.8	safe	league
 RUS-PL	athena	−4..−1	68	85.3	85.0	safe	league
-SAU-PL	athena	+1 up	512	85.7	83.8	safe	league
-SAU-PL	athena	−1..+1	92	81.5	81.0	safe	league
+SAU-PL	athena	+1 up	514	85.8	83.8	safe	league
+SAU-PL	athena	−1..+1	94	81.9	81.1	safe	league
 SAU-PL	athena	−4..−1	6	83.3	76.5	safe	thin
 SCO-CH	athena	+1 up	203	90.6	89.1	safe	league
 SCO-CH	athena	−1..+1	98	81.6	87.3	safe	league
@@ -358,38 +358,38 @@ UKR-PL	athena	+1 up	269	81.4	81.2	safe	league
 UKR-PL	athena	−1..+1	28	82.1	77.7	safe	thin
 UKR-PL	athena	−4..−1	2	50.0	84.3	safe	thin
 UKR-PL	athena	−4 down	108	90.7	84.3	safe	league
-flipbank	flip	unsafe tip3	254	77.6	70.1	flipped	bank
-flip	flip	unsafe tip3	60	71.7	78.3	hold	board
-flipbank	flip	unsafe tip2	509	60.5	70.5	hold	bank
-flip	flip	unsafe tip2	74	64.9	78.4	hold	board
-flipbank	flip	cautious tip3	131	78.6	73.3	flipped	bank
-flip	flip	cautious tip3	50	84.0	76.0	flipped	board
-flipbank	flip	cautious tip2	150	72.0	74.7	hold	bank
-flip	flip	cautious tip2	103	69.9	74.8	hold	board
+flipbank	flip	unsafe tip3	240	77.9	70.4	flipped	bank
+flip	flip	unsafe tip3	59	71.2	78.0	hold	board
+flipbank	flip	unsafe tip2	471	60.9	70.7	hold	bank
+flip	flip	unsafe tip2	73	64.4	78.1	hold	board
+flipbank	flip	cautious tip3	145	77.9	72.4	flipped	bank
+flip	flip	cautious tip3	51	84.3	76.5	flipped	board
+flipbank	flip	cautious tip2	188	68.6	73.4	hold	bank
+flip	flip	cautious tip2	99	71.7	75.8	hold	board
 flipbank	flip	safe tip3	102	74.5	78.4	hold	bank
 flip	flip	safe tip3	14	78.6	71.4	hold	bank
 flipbank	flip	safe tip2	160	68.8	82.5	hold	bank
 flip	flip	safe tip2	15	40.0	73.3	hold	bank
-combobank	athena	clean	21906	84.6	83.1	keep	bank
-combo	athena	clean	1201	86.3	83.3	keep	board
-combobank	athena	score under 0	3807	82.0	82.1	keep	bank
+combobank	athena	clean	21907	84.6	83.1	keep	bank
+combo	athena	clean	1202	86.3	83.3	keep	board
+combobank	athena	score under 0	3809	82.0	82.1	keep	bank
 combo	athena	score under 0	137	79.6	82.1	keep	board
-combobank	athena	score under 0 + over lane	2873	81.5	80.0	keep	bank
+combobank	athena	score under 0 + over lane	2875	81.5	80.0	keep	bank
 combo	athena	score under 0 + over lane	241	86.7	80.7	keep	board
 combobank	priced	priced play	544	74.1	82.3	decline	bank
-combo	priced	priced play	843	77.7	81.8	keep	board
-combobank	priced	score under 0 + priced play	208	75.0	81.7	decline	bank
+combo	priced	priced play	844	77.7	81.8	keep	board
+combobank	priced	score under 0 + priced play	207	74.9	81.7	decline	bank
 combo	priced	score under 0 + priced play	269	78.8	81.0	keep	board
-combobank	priced	score under 0 + priced play + over lane	285	71.9	78.9	decline	bank
+combobank	priced	score under 0 + priced play + over lane	286	72.0	78.8	decline	bank
 combo	priced	score under 0 + priced play + over lane	286	74.1	81.7	decline	board
-combobank	watch	score under 0 + watch card	373	82.0	82.1	keep	bank
+combobank	watch	score under 0 + watch card	374	82.1	82.1	keep	bank
 combo	watch	score under 0 + watch card	304	80.6	81.4	keep	board
-combobank	watch	score under 0 + watch card + over lane	366	83.6	80.1	keep	bank
+combobank	watch	score under 0 + watch card + over lane	365	83.6	80.1	keep	bank
 combo	watch	score under 0 + watch card + over lane	242	80.6	79.9	keep	board
-combobank	watch	watch card	960	83.5	83.4	keep	bank
-combo	watch	watch card	969	82.1	81.7	keep	board
+combobank	watch	watch card	958	83.5	83.4	keep	bank
+combo	watch	watch card	972	82.2	81.7	keep	board
 release	O1.0	under 75	23	87.0	12.0	declined	too few
-release	O1.5	under 75	341	81.8	52.4	released	halves 81.0/82.2
+release	O1.5	under 75	340	81.8	52.4	released	halves 80.9/82.2
 release	U2.75	under 75	1	0.0	62.6	declined	too few
-release	U3.0	under 75	219	74.9	74.2	declined	halves 72.2/86.0
+release	U3.0	under 75	219	74.9	74.2	declined	halves 71.8/86.7
 release	U4.25	under 75	2	100.0	63.2	declined	too few

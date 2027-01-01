@@ -4,28 +4,28 @@
 # must not move on its own, or an improvement cannot be told from a
 # ruler that shifted. A flag is an invitation to look, not a verdict.
 # thresholds: label 2 points, side 2 points, bar 0.02, floor 200 cards
-# written	2026-12-31
+# written	2027-01-01
 # check	subject	n	measured	code_says	delta	flag
 label	green+	618	92.72	92.10	0.62	0
 label	green	9053	87.98	88.00	-0.02	0
-label	orange	14987	83.40	82.90	0.50	0
-label	released	341	81.82	80.90	0.92	0
-label	pink	6323	78.25	78.30	-0.05	0
-label	super red	328	75.91	77.05	-1.14	0
-label	red	1655	73.60	75.70	-2.10	1
+label	orange	14989	83.40	82.90	0.50	0
+label	released	340	81.76	80.90	0.86	0
+label	pink	6325	78.28	78.30	-0.02	0
+label	super red	332	75.90	77.05	-1.15	0
+label	red	1652	73.61	75.70	-2.09	1
 side	claim 70-76: over vs under	1952	76.55	73.13	3.42	1
-side	claim 76-80: over vs under	6180	78.88	77.20	1.68	0
-side	claim 80-85: over vs under	14684	82.07	83.65	-1.59	0
+side	claim 76-80: over vs under	6182	78.89	77.24	1.65	0
+side	claim 80-85: over vs under	14686	82.07	83.66	-1.59	0
 side	claim 85-90: over vs under	8839	88.13	87.76	0.37	0
 side	claim 90-101: over vs under	559	33.33	92.63	-59.29	0
 ladder	green+ over green	9671	92.72	87.98	4.74	0
-ladder	green over orange	24040	87.98	83.40	4.58	0
-ladder	orange over pink	21310	83.40	78.25	5.14	0
+ladder	green over orange	24042	87.98	83.40	4.58	0
+ladder	orange over pink	21314	83.40	78.28	5.12	0
 bar	85+ at 1.14	460	0.23	0.54	-0.05	1
-bar	80–85 at 1.18	1485	-2.79	-2.10	-0.09	1
-bar	75–80 at 1.31	606	-1.55	1.46	-0.04	1
-strong	star at +6.34 vs the rest	52	67.31	74.11	-6.80	1
-strong	star ROI vs the rest	52	-15.23	-2.76	-12.47	1
+bar	80–85 at 1.18	1485	-2.79	-2.11	-0.09	1
+bar	75–80 at 1.31	605	-1.38	1.57	-0.04	1
+strong	star at +6.34 vs the rest	53	66.04	74.19	-8.15	1
+strong	star ROI vs the rest	53	-16.83	-2.66	-14.17	1
 cell	DEN-SL unders	183	77.05	83.52	-6.47	0
 cell	SUI-SL unders	166	77.11	83.21	-6.11	0
 cell	NOR-EL unders	195	77.95	83.99	-6.04	0
